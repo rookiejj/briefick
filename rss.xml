@@ -6,8 +6,15 @@
     <description>한국·미국 주식, AI 기업, 원자재·크립토, 유니콘 5개 도메인의 일일 헤드라인. 매일 KST 07시·19시 자동 업데이트.</description>
     <language>ko-KR</language>
     <atom:link href="https://briefick.com/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 29 Nov 2026 10:07:25 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 22:13:55 GMT</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title>2026년 11월 30일 (월) 시황 — 미국·한국 주식·AI·원자재·유니콘</title>
+      <link>https://briefick.com/daily/2026-11-30</link>
+      <guid isPermaLink="true">https://briefick.com/daily/2026-11-30</guid>
+      <pubDate>Sun, 29 Nov 2026 22:00:00 GMT</pubDate>
+      <description>코스피 주말 휴장 - 금요일 랠리 뒤 월요일 외국인 수급 연속성이 분수령 · 사이버먼데이 12/1 D-1 카운트다운 - 연말 소비 피크 윈도우, 월요일 소비주 리더십 분수령 · 귀금속 바스켓 랠리 - 은 +8% 폭등, 중앙은행 매수 cadence 8주 연속 지속</description>
+    </item>
     <item>
       <title>2026년 11월 28일 (토) 시황 — 미국·한국 주식·AI·원자재·유니콘</title>
       <link>https://briefick.com/daily/2026-11-28</link>
@@ -420,13 +427,6 @@
       <guid isPermaLink="true">https://briefick.com/daily/2026-09-22</guid>
       <pubDate>Mon, 21 Sep 2026 22:00:00 GMT</pubDate>
       <description>코스피 7,017.91 강보합 - 초반 +2.2% 급등 후 상승분 대부분 반납 · 나스닥 사상 최고가 마감 - AI·반도체 랠리 지속, 위험선호 확장 · 비트코인 86,460달러 +5.77% - 크립토 관련주 전방위 강세 확산</description>
-    </item>
-    <item>
-      <title>2026년 9월 21일 (월) 시황 — 미국·한국 주식·AI·원자재·유니콘</title>
-      <link>https://briefick.com/daily/2026-09-21</link>
-      <guid isPermaLink="true">https://briefick.com/daily/2026-09-21</guid>
-      <pubDate>Sun, 20 Sep 2026 22:00:00 GMT</pubDate>
-      <description>코스피 +1.65% 상승 - 7거래일 만에 7,000선 재탈환, 기관 대량 순매수 견인 · S&amp;P 500 선물 +0.5% - 트럼프·시진핑 정상회담 기대에 위험선호 회복 · 브렌트유 4거래일 연속 하락 - 3개월 최장, 사우디 공급 우려 완화</description>
     </item>
   </channel>
 </rss>
