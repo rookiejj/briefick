@@ -311,6 +311,9 @@ const fixed = [
   { cat:'macro', impact:3, title:'미국 11월 CPI', date:'2026-12-10', desc:'BLS 8:30 ET·근원 CPI MoM 컨센·12월 FOMC 결정 직전 핵심 지표·25bp 인하 공식화 분수령' },
   { cat:'macro', impact:2, title:'미국 11월 PPI', date:'2026-12-11', desc:'근원 PPI 동반 발표·PCE 선행·공급체인 인플레 재점검' },
   { cat:'macro', impact:3, title:'12월 FOMC 결과·점도표·SEP', date:'2026-12-10', desc:'KST 오전 4시·기준금리 결정·2027 점도표·SEP 분기 경제전망·25bp 인하 공식화 분수령' },
+  { cat:'macro', impact:3, title:'미국 11월 NFP 비농업 고용', date:'2026-12-04', desc:'BLS 8:30 ET·12월 첫째 금요일·12월 FOMC 결정 직전 노동시장 최종 확인대' },
+  { cat:'macro', impact:2, title:'FOMC 1일차 정책회의 시작', date:'2026-12-09', desc:'12월 9~10일 2일 정책회의 개시·점도표·SEP·25bp 인하 선반영 공방 분수령' },
+  { cat:'macro', impact:2, title:'중국 11월 수출입', date:'2026-12-07', desc:'해관총서 발표·Q4 수출 모멘텀·대중 반도체 수출 규제 영향 재점검' },
 ];
 
 // 외부에서 접근할 변수명 (다른 update.js와 일관성)
