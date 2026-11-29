@@ -351,6 +351,7 @@ const fixed = [
 
 
 
+
 // === AUTO-EARNINGS (scripts/fetch-earnings-calendar.js 자동 생성 — 손대지 말 것) ===
 const autoEarnings = [
   {
@@ -471,6 +472,17 @@ const autoEarnings = [
     "desc": "실적 발표 예정",
     "tickers": [
       "MU"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "Delta Air Lines 실적",
+    "date": "2027-01-13",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "DAL"
     ],
     "src": "auto-earnings"
   }
