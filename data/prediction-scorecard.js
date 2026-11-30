@@ -16,8 +16,8 @@ const PREDICTION_SCORECARD = [
         "market": "KR",
         "direction": "up",
         "rationale": "직전 거래일 185,700원 +5.0% 급등 - 한중 훈풍·한한령 완화 기대에 엔터 바스켓 외국인 순매수 복귀, 2027 글로벌 투어 가이던스 레버리지가 upside 축.",
-        "result": null,
-        "actual": null
+        "result": "hit",
+        "actual": -0.4
       },
       {
         "label": "한화시스템",
@@ -25,8 +25,8 @@ const PREDICTION_SCORECARD = [
         "market": "KR",
         "direction": "up",
         "rationale": "직전 거래일 49,050원 +3.8% 강세 - 방산·우주 수주 모멘텀 재점화, 쎄트렉아이·켄코아 동반 급등 테마 전파가 upside 축.",
-        "result": null,
-        "actual": null
+        "result": "hit",
+        "actual": 1.4
       },
       {
         "label": "LMT",
@@ -34,8 +34,8 @@ const PREDICTION_SCORECARD = [
         "market": "US",
         "direction": "up",
         "rationale": "직전 종가 599.24달러 +2.1% 강세 - 방산 바스켓 재매수 지속, F-35 Lot 20·FY27 가이던스 중기 레버리지가 upside 축.",
-        "result": null,
-        "actual": null
+        "result": "hit",
+        "actual": 1.1
       }
     ]
   },
@@ -238,3 +238,4 @@ const PREDICTION_SCORECARD = [
     ]
   }
 ];
+채점 완료: 2026-11-30 기준 변경된 항목 있음
