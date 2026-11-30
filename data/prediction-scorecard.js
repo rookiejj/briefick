@@ -7,6 +7,39 @@
 //   miss — 예측 방향 반대 (|actual| ≥ 0.5%)
 const PREDICTION_SCORECARD = [
   {
+    "date": "2026-12-01",
+    "made": "2026-12-01 07:25 KST",
+    "predictions": [
+      {
+        "label": "삼성전기",
+        "ticker": "009150",
+        "market": "KR",
+        "direction": "up",
+        "rationale": "직전 거래일 종가 915,000원 +11.4% - MLCC·애플 공급망 리더십 지속, 외국인 반도체 바스켓 집중 매수 cadence, HBM4 PCB 수주 레버리지가 upside 축.",
+        "result": null,
+        "actual": null
+      },
+      {
+        "label": "두산에너빌리티",
+        "ticker": "034020",
+        "market": "KR",
+        "direction": "up",
+        "rationale": "직전 거래일 종가 46,800원 +6.6% - AI DC 전력 수요 cadence, SMR 설계 승인 모멘텀, 美 전력 CAPEX 가이던스 상향이 upside 축.",
+        "result": null,
+        "actual": null
+      },
+      {
+        "label": "NVDA",
+        "ticker": "NVDA",
+        "market": "US",
+        "direction": "up",
+        "rationale": "직전 거래일 151.09달러 +0.4% - 12/10 분기 실적 D-9, Vera Rubin 선적 cadence, HBM4 공급체인 다변화, AI 가속기 바스켓 매수 복귀가 upside 축.",
+        "result": null,
+        "actual": null
+      }
+    ]
+  },
+  {
     "date": "2026-11-30",
     "made": "2026-11-27 07:10 KST",
     "predictions": [
@@ -203,39 +236,5 @@ const PREDICTION_SCORECARD = [
         "actual": -3.3
       }
     ]
-  },
-  {
-    "date": "2026-11-19",
-    "made": "2026-11-19 07:35 KST",
-    "predictions": [
-      {
-        "label": "LG이노텍",
-        "ticker": "011070",
-        "market": "KR",
-        "direction": "up",
-        "rationale": "직전 거래일 종가 283,000원 +5.6% 반등. 애플 공급망 바스켓 저가매수 유입·FC-BGA·아이폰 폴드 cadence 지지 서사 확대.",
-        "result": "miss",
-        "actual": -2.5
-      },
-      {
-        "label": "PANW",
-        "ticker": "PANW",
-        "market": "US",
-        "direction": "up",
-        "rationale": "직전 거래일 종가 327.40달러 +5.9% 급반등. 사이버보안 바스켓 과매도 되돌림 개시·CyberArk 시너지·Q3 가이던스 레버리지.",
-        "result": "hit",
-        "actual": 9.9
-      },
-      {
-        "label": "AVGO",
-        "ticker": "AVGO",
-        "market": "US",
-        "direction": "up",
-        "rationale": "직전 거래일 종가 351.60달러 +2.9% 상승. 커스텀 ASIC 바스켓 저가매수 유입·엔비디아 실적 전야 AI 칩 리더십 재편 서사.",
-        "result": "hit",
-        "actual": 3.6
-      }
-    ]
   }
 ];
-채점 완료: 2026-11-30 기준 변경된 항목 있음
