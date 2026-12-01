@@ -7,6 +7,39 @@
 //   miss — 예측 방향 반대 (|actual| ≥ 0.5%)
 const PREDICTION_SCORECARD = [
   {
+    "date": "2026-12-02",
+    "made": "2026-12-02 07:35 KST",
+    "predictions": [
+      {
+        "label": "삼성중공업",
+        "ticker": "010140",
+        "market": "KR",
+        "direction": "up",
+        "rationale": "직전 거래일 종가 16,130원 +6.8% 급등 - LNG 컨테이너선·美 함정 수주 cadence 재점화, 조선 바스켓 외국인 매수 복귀 2거래일이 upside 축.",
+        "result": null,
+        "actual": null
+      },
+      {
+        "label": "한화",
+        "ticker": "000880",
+        "market": "KR",
+        "direction": "up",
+        "rationale": "직전 거래일 종가 76,900원 +5.6% 강세 - 방산·조선·에너지 자회사 재평가로 지주 할인 축소, 한화시스템·한화오션·한화에어로 자회사 상승 레버리지가 upside 축.",
+        "result": null,
+        "actual": null
+      },
+      {
+        "label": "ANET",
+        "ticker": "ANET",
+        "market": "US",
+        "direction": "up",
+        "rationale": "직전 거래일 종가 182.13달러 +4.2% - AI 클러스터 스위칭 수주 재확인, ESUN 오픈 이더넷 표준화·Jericho3-AI Broadcom 실리콘 cadence가 upside 축.",
+        "result": null,
+        "actual": null
+      }
+    ]
+  },
+  {
     "date": "2026-12-01",
     "made": "2026-12-01 07:25 KST",
     "predictions": [
@@ -203,39 +236,5 @@ const PREDICTION_SCORECARD = [
         "actual": -13.2
       }
     ]
-  },
-  {
-    "date": "2026-11-20",
-    "made": "2026-11-20 07:40 KST",
-    "predictions": [
-      {
-        "label": "삼성전자",
-        "ticker": "005930",
-        "market": "KR",
-        "direction": "up",
-        "rationale": "직전 거래일 종가 196,900원 +1.1% 반등 - 반도체 바스켓 리더십 복원·외국인 재진입·HBM4 양산 cadence 지지·11/26 금통위 D-6 금리 인하 기대 가치주 로테이션 수혜가 upside 축.",
-        "result": "miss",
-        "actual": -5.9
-      },
-      {
-        "label": "CRWD",
-        "ticker": "CRWD",
-        "market": "US",
-        "direction": "up",
-        "rationale": "직전 거래일 종가 251.22달러 +6% 랠리 - 사이버보안 바스켓 로테이션 리더십 재확인·Q2 FY27 어닝 분기점 임박·OKTA +8.3%·PANW +4.7% 동반 강세가 upside 축.",
-        "result": "hit",
-        "actual": 2.7
-      },
-      {
-        "label": "NVDA",
-        "ticker": "NVDA",
-        "market": "US",
-        "direction": "up",
-        "rationale": "직전 거래일 종가 153.44달러 +1.6% 반등 - Q3 FY27 호실적 모멘텀 소화·Q4 가이던스 1,300억달러 서프라이즈·Kress CEO 체제 안착·Rubin 2027 상반기 양산 cadence가 upside 축.",
-        "result": "miss",
-        "actual": -3.3
-      }
-    ]
   }
 ];
-채점 완료: 2026-12-01 기준 변경된 항목 있음
