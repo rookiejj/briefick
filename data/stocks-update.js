@@ -1,25 +1,25 @@
 const updates = [
   {
-    "date": "2026-12-01 07:15 KST",
-    "summary": "사이버보안 바스켓 폭등 - PANW +10.9%·NET +10.7% 사상 최고가 동반 돌파\n마이크론 701달러 +8.4% - HBM4 양산 수주, AI 메모리 사이클 리더십 심화\n알파벳 292달러 +6.3% - Gemini 3 Deep Think Ultra 전개, 테크 로테이션 수혜\n우주 바스켓 랠리 - ASTS +10%·LUNR +10.3% 두 자릿수 급등\n브로드컴 328달러 +4.9% - 맞춤형 AI ASIC CAPEX 가속, 하이퍼스케일러 LTA",
+    "date": "2026-12-01 19:10 KST",
+    "summary": "크립토 바스켓 월요일 폭등 - MSTR +8.7%·COIN +6.7% BTC 복원 레버리지\nANET 182달러 +4.2% - AI 네트워킹 수주 재확인, 데이터센터 CAPEX 수혜\nAI DC 전력 바스켓 상승 - BE +4.4%·TLN +3.5% 수급 집중\nFOMC·NVDA 12/10 이중 분수령 D-9 - 선반영 피로 확대\n사이버먼데이 소비 데이터 - 리테일 바스켓 변동성 확대 윈도우",
     "changes": [
       {
-        "time": "2026-12-01 07:15 KST",
-        "type": "사이버보안 폭등",
-        "sector": "사이버보안",
-        "detail": "Palo Alto Networks(PANW)·Cloudflare(NET)·CrowdStrike(CRWD). 406.61달러 +10.9%·328.68달러 +10.7%·233.18달러 +7.4% 월요일 폭등 마감·PANW Q1 FY27 매출 344억달러 +39% YoY·NGS ARR 97.3억달러 +66%·Applied Compute 45억달러 인수 공식화·NET Q3 매출 7.82억달러 +39%·OpenAI 토큰 비용 절감 공식화·Evercore ISI 채널 서베이 사이버 수주 강세가 축. 에이전틱 AI 보안 수요·AI 트래픽 엣지 라우팅·제로트러스트 ARR cadence·사이버보안 플랫폼 통합 가이던스가 중기 서사, PANW forward P/E 85 과열 공방·사이버보안 바스켓 디레이팅 리스크·AI 수주 선반영 공방·연말 유동성 공백이 반대 서사. 밸류 렌즈로는 PANW 85·NET 220·CRWD 75 forward P/E 재검증 축, 플로우 렌즈로는 사이버보안 바스켓 집중 매수 축, 시나리오 렌즈로는 Applied Compute 클로징·Q4 가이던스·AI 쇼핑 에이전트 침투가 사이버 리더십 분수령."
+        "time": "2026-12-01 19:10 KST",
+        "type": "크립토 바스켓",
+        "sector": "핀테크·결제",
+        "detail": "MicroStrategy(MSTR)·Coinbase(COIN)·Marathon(MARA)·HUT 8. 84.58달러 +8.7%·110.92달러 +6.7%·6.03달러 +4.5%·56.35달러 +7.4% 월요일 폭등·BTC 61,000달러대 회복·사이버먼데이 리스크온 유동성·spot ETF 월간 유출 둔화·12월 FOMC 인하 선반영 모멘텀이 축. BTC spot ETF 월간 cadence·비트코인 트레저리 디스카운트 완화·ETH 스테이킹 ETF 승인 cadence·크립토 마이닝 해시프라이스·사이버먼데이 결제 cadence가 중기 서사, 거시 리스크온 되돌림·연말 유동성 공백·12월 FOMC 매파 서프라이즈·크립토 바스켓 밸류 디레이팅이 반대 서사. 밸류 렌즈로는 MSTR BTC 기준가 할인률·COIN forward P/E 24 재검증 축, 플로우 렌즈로는 크립토 바스켓 매수 복귀 축, 시나리오 렌즈로는 12/9~10 FOMC·spot ETF 월간 cadence·ETH 스테이킹 ETF 결정이 크립토 리더십 분수령."
       },
       {
-        "time": "2026-12-01 07:15 KST",
-        "type": "메모리 리더십",
-        "sector": "반도체",
-        "detail": "Micron(MU)·Broadcom(AVGO)·TSMC(TSM). 701.54달러 +8.4%·327.60달러 +4.9%·366.65달러 +3.8% 월요일 마감·HBM4 LTA 추가 수주·메모리 수퍼사이클 리더십 심화·NVDA 12/10 분기 실적 D-9·맞춤형 AI ASIC CAPEX 가속·하이퍼스케일러 연간 LTA cadence가 축. HBM4 2라운드 양산 cadence·Vera Rubin 선적·AI ASIC 수주 확대·N2·N3E 파운드리 수주·AI 메모리 사이클 지속이 중기 서사, 메모리 사이클 피크아웃 공방·12월 FOMC 선반영 피로·China 수출 규제 재심화·AI 가속기 디레이팅 공방이 반대 서사. 밸류 렌즈로는 MU forward P/E 15·AVGO 43·TSM 24 재검증 축, 시나리오 렌즈로는 12/10 NVDA 분기·HBM4 양산 cadence·AVGO 1월 분기 가이던스가 반도체 리더십 분수령."
+        "time": "2026-12-01 19:10 KST",
+        "type": "AI 전력 인프라",
+        "sector": "원자력·SMR",
+        "detail": "Bloom Energy(BE)·Talen Energy(TLN)·Brookfield Renewable(BEP). 202달러 +4.4%·372.40달러 +3.5%·32.87달러 +4.8% 월요일 마감·AI DC 전력 공급체인 수급 집중·SOFC 수주 cadence·원전 PPA 수요 재점화·탈탄소 전환이 축. AI DC 전력 수요·SOFC·원전 PPA·재생에너지 LTA·CAPEX 가이던스 상향이 중기 서사, AI CAPEX 공방·원가 상승 공방·연말 유동성 공백·전력 바스켓 밸류 과열 공방이 반대 서사. 밸류 렌즈로는 BE forward P/E 55·TLN 25·BEP 18 재검증 축, 플로우 렌즈로는 AI DC 전력 바스켓 매수 복귀 축, 시나리오 렌즈로는 PJM 용량 입찰 결과·SOFC 수주 cadence·원전 가이던스가 전력 리더십 분수령."
       },
       {
-        "time": "2026-12-01 07:15 KST",
-        "type": "우주·AI 인프라",
-        "sector": "우주",
-        "detail": "AST SpaceMobile(ASTS)·Intuitive Machines(LUNR)·Rocket Lab(RKLB)·CoreWeave(CRWV). 29.53달러 +10.0%·11.03달러 +10.3%·54.56달러 +7.2%·47.86달러 +8.4% 월요일 마감·우주 바스켓 두 자릿수 랠리·AI 인프라 바스켓 반등·SpaceX 상장發 우주 섹터 자금 재평가·T-Mobile 상업 서비스 2027 로드맵·NASA CLPS 달 착륙선 4분기 발사 예정이 축. 위성 상업 서비스 cadence·NASA CLPS 수주·AI DC GPU 클라우드 수주·우주 섹터 밸류 재평가·Neutron 로드맵이 중기 서사, 우주 바스켓 변동성 리스크·CRWV AI 인프라 CAPEX 재조정 공방·연말 유동성 공백·스페큘러티브 디레이팅이 반대 서사. 플로우 렌즈로는 우주·AI 인프라 바스켓 매수 복귀 축, 시나리오 렌즈로는 ASTS 2027 론칭·LUNR 4분기 발사·CRWV AI 인프라 수주 가이던스가 우주·AI 인프라 리더십 분수령."
+        "time": "2026-12-01 19:10 KST",
+        "type": "D-9 이중 분수령",
+        "sector": "AI 플랫폼",
+        "detail": "FOMC 12/9~10·NVIDIA 12/10 분기 실적. D-9 윈도우 돌입·사이버먼데이 리테일 데이터·Vera Rubin 선적 cadence·HBM4 공급체인 Samsung·SK Hynix·Micron 다변화·12월 FOMC 25bp 인하 선반영·dot plot 2027 인하 경로 재평가가 축. NVDA Q3 매출 가이던스·Blackwell GB300 램프업·Vera Rubin 선적·FOMC 25bp 인하 공식화·dot plot 2027 인하 경로·고용·물가 바스켓 재평가가 중기 서사, AI 가속기 수요 포화 공방·메모리 사이클 피크아웃·FOMC 매파 서프라이즈·크리스마스·연말 유동성 공백이 반대 서사. 밸류 렌즈로는 NVDA forward P/E 32·AI 가속기 바스켓 재검증 축, 플로우 렌즈로는 AI 인프라 바스켓 매수 복귀 축, 시나리오 렌즈로는 12/9~10 FOMC·12/10 NVDA 분기·HBM4 양산 cadence가 D-9 이중 분수령."
       }
     ]
   }
