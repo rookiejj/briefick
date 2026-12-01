@@ -314,6 +314,10 @@ const fixed = [
   { cat:'macro', impact:3, title:'미국 11월 NFP 비농업 고용', date:'2026-12-04', desc:'BLS 8:30 ET·12월 첫째 금요일·12월 FOMC 결정 직전 노동시장 최종 확인대' },
   { cat:'macro', impact:2, title:'FOMC 1일차 정책회의 시작', date:'2026-12-09', desc:'12월 9~10일 2일 정책회의 개시·점도표·SEP·25bp 인하 선반영 공방 분수령' },
   { cat:'macro', impact:2, title:'중국 11월 수출입', date:'2026-12-07', desc:'해관총서 발표·Q4 수출 모멘텀·대중 반도체 수출 규제 영향 재점검' },
+  { cat:'macro', impact:2, title:'미국 11월 ISM 서비스업 PMI', date:'2026-12-03', desc:'ISM 발표·서비스 경기 모멘텀·12월 FOMC 결정 선행 지표' },
+  { cat:'macro', impact:2, title:'미국 10월 도매재고·소비자신용', date:'2026-12-08', desc:'도매재고 월간 변동·소비자 신용 증감·연말 소비 수요 선행' },
+  { cat:'macro', impact:2, title:'미국 12월 미시간 소비자심리 예비치', date:'2026-12-12', desc:'미시간대 조사·소비자 기대 인플레이션·FOMC 결정 직후 심리 재확인' },
+  { cat:'macro', impact:2, title:'미국 12월 엠파이어 제조업 지수', date:'2026-12-15', desc:'뉴욕 연준 발표·12월 제조업 모멘텀·Q4 산업생산 선행' },
 ];
 
 // 외부에서 접근할 변수명 (다른 update.js와 일관성)

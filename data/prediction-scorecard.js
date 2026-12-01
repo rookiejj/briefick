@@ -16,8 +16,8 @@ const PREDICTION_SCORECARD = [
         "market": "KR",
         "direction": "up",
         "rationale": "직전 거래일 종가 915,000원 +11.4% - MLCC·애플 공급망 리더십 지속, 외국인 반도체 바스켓 집중 매수 cadence, HBM4 PCB 수주 레버리지가 upside 축.",
-        "result": null,
-        "actual": null
+        "result": "hit",
+        "actual": 2.8
       },
       {
         "label": "두산에너빌리티",
@@ -25,8 +25,8 @@ const PREDICTION_SCORECARD = [
         "market": "KR",
         "direction": "up",
         "rationale": "직전 거래일 종가 46,800원 +6.6% - AI DC 전력 수요 cadence, SMR 설계 승인 모멘텀, 美 전력 CAPEX 가이던스 상향이 upside 축.",
-        "result": null,
-        "actual": null
+        "result": "hit",
+        "actual": 3.6
       },
       {
         "label": "NVDA",
@@ -34,8 +34,8 @@ const PREDICTION_SCORECARD = [
         "market": "US",
         "direction": "up",
         "rationale": "직전 거래일 151.09달러 +0.4% - 12/10 분기 실적 D-9, Vera Rubin 선적 cadence, HBM4 공급체인 다변화, AI 가속기 바스켓 매수 복귀가 upside 축.",
-        "result": null,
-        "actual": null
+        "result": "hit",
+        "actual": 0.6
       }
     ]
   },
@@ -238,3 +238,4 @@ const PREDICTION_SCORECARD = [
     ]
   }
 ];
+채점 완료: 2026-12-01 기준 변경된 항목 있음
