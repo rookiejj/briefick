@@ -1,25 +1,25 @@
 const updates = [
   {
-    "date": "2026-12-01 07:30 KST",
-    "summary": "안두릴 1,000억달러 라운드 클로징 임박 - Replicator Phase 2 수주 모멘텀\n피규어 AI 480억달러 - BotQ 시간당 1대 양산, 누적 1,000대 출하 돌파\n스트라이프 1,590억달러 - 사이버먼데이 결제량 레버리지, PayPal 인수 제안 공방\n레볼루트 1,150억달러 - 美 은행 인가 심사 최종 단계, 2027 론칭 윈도우 접근\n퍼플렉시티 300억달러 라운드 협상 - NVIDIA 참여 설, 연간 매출 7.5억달러 cadence",
+    "date": "2026-12-01 19:25 KST",
+    "summary": "데이터브릭스 1,030억달러 - AI Lakehouse 수주 cadence, 2027 IPO 윈도우 접근\n캔바 420억달러 - Magic Studio AI 침투, 엔터프라이즈 매출 20억달러 돌파\n헬싱 180억달러 - EU 방산 AI 수주, Tempest 6세대 전투기 참여 확대\n컨스텔레이션 AI 조달 - 사이버먼데이 인프라 수요, 150억달러 밸류 재검증\n쉐인 IPO 재추진 - 500억달러 밸류 재조정, 2027 1분기 상장 윈도우",
     "changes": [
       {
-        "time": "2026-12-01 07:30 KST",
-        "type": "방산 AI",
-        "sector": "우주·모빌리티·방산",
-        "detail": "Anduril. 1,000억달러 밸류 라운드 클로징 임박·Replicator Phase 2 수주 모멘텀 유지·사이버먼데이 국방 CAPEX 가이던스·연말 국방 예산 집행 윈도우·방산 AI 바스켓 자금 유입이 축. Lattice OS·Fury·Ghost 드론·Dive-LD 자율 수중정·CCA·Collaborative Combat Aircraft 수주 cadence·Replicator Phase 2 생산 램프업·우크라이나·대만 수출 cadence가 중기 서사, 국방 예산 FY27 공방·단일 고객 의존도·개발 지연 리스크·IPO 지연 공방이 반대 서사. 밸류 렌즈로는 Anduril forward P/S 20·방산 AI 프리미엄 재검증 축, 시나리오 렌즈로는 Replicator Phase 2 클로징·FY27 예산 공식화·CCA 수주 결정이 방산 AI 리더십 분수령."
-      },
-      {
-        "time": "2026-12-01 07:30 KST",
-        "type": "휴머노이드 로봇",
+        "time": "2026-12-01 19:25 KST",
+        "type": "AI 데이터",
         "sector": "엔터프라이즈 SW",
-        "detail": "Figure AI. 480억달러 밸류 유지·BotQ 시간당 1대 양산 cadence 도달·누적 1,000대 출하 돌파·70,000 유닛 백로그 레버리지·사이버먼데이 물류 자동화 수요 cadence가 축. BotQ 월간 출하 가속·BMW·GM·Figure 02 배포 cadence·물류·제조 자율 수요·Helix AI 멀티태스킹 강화·휴머노이드 바스켓 레퍼런스가 중기 서사, 휴머노이드 상용화 리스크·안전 규제·단가 체감 공방·연말 유동성 공백·휴머노이드 바스켓 디레이팅이 반대 서사. 밸류 렌즈로는 Figure 48B forward P/S 재검증 축, 시나리오 렌즈로는 BotQ 월간 출하 cadence·BMW·GM 수주 공식화·2027 양산 가이던스가 휴머노이드 리더십 분수령."
+        "detail": "Databricks. 1,030억달러 밸류 유지·AI Lakehouse 수주 cadence 가속·Mosaic AI Platform 침투·Agent Bricks 공식 전개·사이버먼데이 엔터프라이즈 AI 수주 모멘텀·2027 IPO 윈도우 접근이 축. Agent Bricks 침투·Mosaic AI 도입 cadence·AWS·Azure·GCP 멀티클라우드 레퍼런스·Snowflake 경쟁·금융·헬스케어 산업 수주·2027 IPO 가이던스가 중기 서사, Snowflake·Palantir 경쟁·엔터프라이즈 AI CAPEX 공방·IPO 지연 리스크·연말 유동성 공백이 반대 서사. 밸류 렌즈로는 Databricks 1,030억달러 forward P/S 15 재검증 축, 시나리오 렌즈로는 Agent Bricks 침투 cadence·2027 IPO 윈도우·엔터프라이즈 수주 가이던스가 데이터브릭스 리더십 분수령."
       },
       {
-        "time": "2026-12-01 07:30 KST",
-        "type": "결제·뱅킹",
-        "sector": "핀테크",
-        "detail": "Stripe·Revolut. 1,590억달러·1,150억달러 세컨더리 밸류 유지·사이버먼데이 결제량 레버리지·Stripe PayPal 53억달러 인수 제안 공방·Revolut 美 은행 인가 심사 최종 단계·2027 美 뱅킹 공식 론칭 윈도우가 축. Tempo L1 2026 롤아웃·Stripe Link 결제 생태계·사이버먼데이 결제 cadence·Revolut 2027 美 뱅킹 론칭·네오뱅크 수익화 가이던스가 중기 서사, 핀테크 밸류 재검증·美 은행 인가 지연 리스크·결제 수수료 공방·연말 유동성 공백이 반대 서사. 플로우 렌즈로는 핀테크 바스켓 매수 복귀 축, 시나리오 렌즈로는 PayPal 인수 공방 결말·美 은행 인가 공식화·Tempo L1 메인넷·사이버먼데이 결제량 cadence가 핀테크 리더십 분수령."
+        "time": "2026-12-01 19:25 KST",
+        "type": "크리에이티브 AI",
+        "sector": "엔터프라이즈 SW",
+        "detail": "Canva. 420억달러 세컨더리 밸류·Magic Studio AI 침투 가속·엔터프라이즈 매출 연간 20억달러 돌파·Affinity 인수 통합 완료·사이버먼데이 크리에이티브 SaaS 수주 레버리지가 축. Magic Studio AI 침투·Canva Enterprise ARR cadence·Affinity Suite 통합·ADK 오프소스 레퍼런스·중소기업 침투·교육 시장 점유율 가이던스가 중기 서사, Adobe Firefly·Figma AI 경쟁·크리에이티브 AI 바스켓 밸류 디레이팅·IPO 지연 공방·연말 유동성 공백이 반대 서사. 밸류 렌즈로는 Canva 420억달러 forward P/S 18 재검증 축, 시나리오 렌즈로는 Magic Studio AI 침투·Enterprise ARR cadence·IPO 가이던스가 캔바 리더십 분수령."
+      },
+      {
+        "time": "2026-12-01 19:25 KST",
+        "type": "EU 방산 AI",
+        "sector": "우주·모빌리티·방산",
+        "detail": "Helsing. 180억달러 밸류 유지·EU 방산 AI 수주 cadence 가속·Tempest 6세대 전투기 AI 참여 확대·우크라이나 전장 AI 레퍼런스·EU NATO 국방 CAPEX 가이던스가 축. HX-2 자율 공격 드론·Tempest AI 통합·우크라이나 전장 AI·EU 방산 조달·NATO 국방 CAPEX cadence·일본·호주 수출 가이던스가 중기 서사, EU 국방 예산 FY27 공방·개발 지연 리스크·Anduril 경쟁·IPO 지연 공방·연말 유동성 공백이 반대 서사. 밸류 렌즈로는 Helsing 180억달러 forward P/S 20 재검증 축, 시나리오 렌즈로는 Tempest 6세대 공식화·EU 국방 CAPEX 가이던스·우크라이나 전장 레퍼런스가 Helsing 리더십 분수령."
       }
     ]
   }
