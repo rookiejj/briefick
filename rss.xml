@@ -6,8 +6,15 @@
     <description>한국·미국 주식, AI 기업, 원자재·크립토, 유니콘 5개 도메인의 일일 헤드라인. 매일 KST 07시·19시 자동 업데이트.</description>
     <language>ko-KR</language>
     <atom:link href="https://briefick.com/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 01 Dec 2026 10:16:56 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 22:15:38 GMT</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title>2026년 12월 2일 (수) 시황 — 미국·한국 주식·AI·원자재·유니콘</title>
+      <link>https://briefick.com/daily/2026-12-02</link>
+      <guid isPermaLink="true">https://briefick.com/daily/2026-12-02</guid>
+      <pubDate>Tue, 01 Dec 2026 22:00:00 GMT</pubDate>
+      <description>삼성중공업 16,130원 +6.8% 급등 - 셰니어 컨선·美 함정 수주 cadence 재점화 · 루브릭 94.70달러 -19% 급락 - Q2 FY27 가이던스 보수화, 사이버보안 차익실현 매도 · 비트코인 61,500달러대 - 사이버먼데이 리스크온 유동성, 크립토 마이닝 바스켓 폭등 연장</description>
+    </item>
     <item>
       <title>2026년 12월 1일 (화) 시황 — 미국·한국 주식·AI·원자재·유니콘</title>
       <link>https://briefick.com/daily/2026-12-01</link>
@@ -420,13 +427,6 @@
       <guid isPermaLink="true">https://briefick.com/daily/2026-09-24</guid>
       <pubDate>Wed, 23 Sep 2026 22:00:00 GMT</pubDate>
       <description>코스피 7,080 - 추석 4일 휴장 진입, 9/29 재개장 대기 · S&amp;P 500 -0.75% 조정 - 10년물 5.135%로 2007년 이후 최고, 성장주 리레이팅 · 비트코인 85,600달러 - 8개월래 고점 부근에서 조정, 채권 발작이 카운터</description>
-    </item>
-    <item>
-      <title>2026년 9월 23일 (수) 시황 — 미국·한국 주식·AI·원자재·유니콘</title>
-      <link>https://briefick.com/daily/2026-09-23</link>
-      <guid isPermaLink="true">https://briefick.com/daily/2026-09-23</guid>
-      <pubDate>Tue, 22 Sep 2026 22:00:00 GMT</pubDate>
-      <description>KOSPI 7,080 +0.9% 마감 - 추석 4일 휴장 앞 매물 소화 · 애플 시총 5조달러 첫 진입 - 엔비디아 이어 두 번째 5조 클럽 · 비트코인 86,000달러 안착 - 미 국채금리 진정에 크립토 반등 지속</description>
     </item>
   </channel>
 </rss>
