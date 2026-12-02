@@ -6,8 +6,15 @@
     <description>한국·미국 주식, AI 기업, 원자재·크립토, 유니콘 5개 도메인의 일일 헤드라인. 매일 KST 07시·19시 자동 업데이트.</description>
     <language>ko-KR</language>
     <atom:link href="https://briefick.com/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 01 Dec 2026 22:15:38 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 22:18:07 GMT</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title>2026년 12월 3일 (목) 시황 — 미국·한국 주식·AI·원자재·유니콘</title>
+      <link>https://briefick.com/daily/2026-12-03</link>
+      <guid isPermaLink="true">https://briefick.com/daily/2026-12-03</guid>
+      <pubDate>Wed, 02 Dec 2026 22:00:00 GMT</pubDate>
+      <description>효성중공업 212만원 +6.6% 급등 - AI 데이터센터 변압기 수주 가이던스 재점화 · 엔비디아 151달러 -3.2% 조정 - 12/10 분기 실적 D-7, AI 가속기 바스켓 매물 소화 · BTC 61,500달러대 - 크립토 바스켓 매수 복귀, spot ETF 월간 cadence 공방</description>
+    </item>
     <item>
       <title>2026년 12월 2일 (수) 시황 — 미국·한국 주식·AI·원자재·유니콘</title>
       <link>https://briefick.com/daily/2026-12-02</link>
@@ -420,13 +427,6 @@
       <guid isPermaLink="true">https://briefick.com/daily/2026-09-25</guid>
       <pubDate>Thu, 24 Sep 2026 22:00:00 GMT</pubDate>
       <description>코스피 7,080 휴장 3일차 - 9/28 월요일 재개장까지 2일 남음 · 나스닥 선물 +0.58% 반등 - 채권 발작 하루 만에 되돌림, 실적 대기 위험선호 회복 · 리플 1.53달러 +2.3% 반등 - 알트 재매수, XRP·SOL ETF 승인 후속 진전</description>
-    </item>
-    <item>
-      <title>2026년 9월 24일 (목) 시황 — 미국·한국 주식·AI·원자재·유니콘</title>
-      <link>https://briefick.com/daily/2026-09-24</link>
-      <guid isPermaLink="true">https://briefick.com/daily/2026-09-24</guid>
-      <pubDate>Wed, 23 Sep 2026 22:00:00 GMT</pubDate>
-      <description>코스피 7,080 - 추석 4일 휴장 진입, 9/29 재개장 대기 · S&amp;P 500 -0.75% 조정 - 10년물 5.135%로 2007년 이후 최고, 성장주 리레이팅 · 비트코인 85,600달러 - 8개월래 고점 부근에서 조정, 채권 발작이 카운터</description>
     </item>
   </channel>
 </rss>
