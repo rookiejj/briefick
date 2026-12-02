@@ -7,6 +7,39 @@
 //   miss — 예측 방향 반대 (|actual| ≥ 0.5%)
 const PREDICTION_SCORECARD = [
   {
+    "date": "2026-12-03",
+    "made": "2026-12-03 07:35 KST",
+    "predictions": [
+      {
+        "label": "효성중공업",
+        "ticker": "298040",
+        "market": "KR",
+        "direction": "up",
+        "rationale": "2,116,000원 +6.6% 급등 - AI 데이터센터 변압기 수주 가이던스 재점화, LS일렉트릭·일진전기 동반 전력기기 트리오 리더십, 외국인 매수 복귀 cadence가 upside 축.",
+        "result": null,
+        "actual": null
+      },
+      {
+        "label": "CJ ENM",
+        "ticker": "035760",
+        "market": "KR",
+        "direction": "up",
+        "rationale": "55,000원 +8.7% 급등 - 엔터·콘텐츠 바스켓 매수 복귀, 피프스시즌·티빙 모멘텀 재점화, 와이지엔터 동반 K-팝 바스켓 매수 cadence가 upside 축.",
+        "result": null,
+        "actual": null
+      },
+      {
+        "label": "PWR",
+        "ticker": "PWR",
+        "market": "US",
+        "direction": "up",
+        "rationale": "680.44달러 +4.3% 랠리 - 전력·그리드 바스켓 매수 복귀, AI 데이터센터 전력 수요 레버리지, 美 그리드 노후 대체 CAPEX·원자력 PPA 체결 cadence가 upside 축.",
+        "result": null,
+        "actual": null
+      }
+    ]
+  },
+  {
     "date": "2026-12-02",
     "made": "2026-12-02 07:35 KST",
     "predictions": [
@@ -16,8 +49,8 @@ const PREDICTION_SCORECARD = [
         "market": "KR",
         "direction": "up",
         "rationale": "직전 거래일 종가 16,130원 +6.8% 급등 - LNG 컨테이너선·美 함정 수주 cadence 재점화, 조선 바스켓 외국인 매수 복귀 2거래일이 upside 축.",
-        "result": null,
-        "actual": null
+        "result": "hit",
+        "actual": 0.4
       },
       {
         "label": "한화",
@@ -25,8 +58,8 @@ const PREDICTION_SCORECARD = [
         "market": "KR",
         "direction": "up",
         "rationale": "직전 거래일 종가 76,900원 +5.6% 강세 - 방산·조선·에너지 자회사 재평가로 지주 할인 축소, 한화시스템·한화오션·한화에어로 자회사 상승 레버리지가 upside 축.",
-        "result": null,
-        "actual": null
+        "result": "hit",
+        "actual": 4.2
       },
       {
         "label": "ANET",
@@ -34,8 +67,8 @@ const PREDICTION_SCORECARD = [
         "market": "US",
         "direction": "up",
         "rationale": "직전 거래일 종가 182.13달러 +4.2% - AI 클러스터 스위칭 수주 재확인, ESUN 오픈 이더넷 표준화·Jericho3-AI Broadcom 실리콘 cadence가 upside 축.",
-        "result": null,
-        "actual": null
+        "result": "hit",
+        "actual": -0.2
       }
     ]
   },
@@ -201,39 +234,6 @@ const PREDICTION_SCORECARD = [
         "rationale": "직전 종가 335.70달러 +20.7% 폭등 뒤 AI 서버 바스켓 랠리 모멘텀 지속 - AI 서버 수주 백로그·엔비디아 급반등 연동·하이퍼스케일러 CAPEX cadence가 upside 축.",
         "result": "hit",
         "actual": 20.5
-      }
-    ]
-  },
-  {
-    "date": "2026-11-23",
-    "made": "2026-11-21 07:35 KST",
-    "predictions": [
-      {
-        "label": "크래프톤",
-        "ticker": "259960",
-        "market": "KR",
-        "direction": "up",
-        "rationale": "금요일 종가 202,500원 +2.7% 상대 강세 - 반도체 투매 속 게임·엔터 방어주 로테이션·PUBG 모바일 중국 매출 가속·2027 상반기 신작 파이프라인 가이던스가 upside 축.",
-        "result": "miss",
-        "actual": -4.9
-      },
-      {
-        "label": "GOOGL",
-        "ticker": "GOOGL",
-        "market": "US",
-        "direction": "up",
-        "rationale": "금요일 종가 277.97달러 +1.9% 상대 강세 - 반도체 투매 속 AI 광고·클라우드 매출 가이던스 재부각·Gemini 3 Pro 엔터프라이즈 ARR cadence·앤트로픽 상장 레퍼런스 생태계 수혜가 upside 축.",
-        "result": "miss",
-        "actual": -2.7
-      },
-      {
-        "label": "AMD",
-        "ticker": "AMD",
-        "market": "US",
-        "direction": "down",
-        "rationale": "금요일 종가 444.91달러 -9.1% 급락 - AI 칩 바스켓 매물 심화·NVDA 루빈 cadence 선반영 피로·커스텀 ASIC 바스켓 분화 공방·MI350X OpenAI 공급 재검증이 downside 축.",
-        "result": "hit",
-        "actual": -13.2
       }
     ]
   }
