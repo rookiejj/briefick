@@ -6,8 +6,15 @@
     <description>한국·미국 주식, AI 기업, 원자재·크립토, 유니콘 5개 도메인의 일일 헤드라인. 매일 KST 07시·19시 자동 업데이트.</description>
     <language>ko-KR</language>
     <atom:link href="https://briefick.com/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 03 Dec 2026 10:14:22 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 22:19:27 GMT</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title>2026년 12월 4일 (금) 시황 — 미국·한국 주식·AI·원자재·유니콘</title>
+      <link>https://briefick.com/daily/2026-12-04</link>
+      <guid isPermaLink="true">https://briefick.com/daily/2026-12-04</guid>
+      <pubDate>Thu, 03 Dec 2026 22:00:00 GMT</pubDate>
+      <description>홈디포현대일렉 592,000원 +20.1% - AI DC 변압기 수요 대장주 부상 · 사이버보안 바스켓 폭발 - 팔로알토 +14.3%·크라우드스트라이크 +13.3% ARR 모멘텀 · BTC 52,195달러 -11.3% 급락 - 크립토 레버리지 청산 집중</description>
+    </item>
     <item>
       <title>2026년 12월 3일 (목) 시황 — 미국·한국 주식·AI·원자재·유니콘</title>
       <link>https://briefick.com/daily/2026-12-03</link>
@@ -420,13 +427,6 @@
       <guid isPermaLink="true">https://briefick.com/daily/2026-09-26</guid>
       <pubDate>Fri, 25 Sep 2026 22:00:00 GMT</pubDate>
       <description>코스피 7,080 재개장 D-1 - 9/28 월요일 09시 개장까지 주말 대기 · 다우 +0.93% 나스닥 +0.5% - 금요일 3대 지수 위닝위크로 마감 · 리플 1.60달러 +4.3% - 알트 강세 재점화, XRP ETF 후속 프리미엄</description>
-    </item>
-    <item>
-      <title>2026년 9월 25일 (금) 시황 — 미국·한국 주식·AI·원자재·유니콘</title>
-      <link>https://briefick.com/daily/2026-09-25</link>
-      <guid isPermaLink="true">https://briefick.com/daily/2026-09-25</guid>
-      <pubDate>Thu, 24 Sep 2026 22:00:00 GMT</pubDate>
-      <description>코스피 7,080 휴장 3일차 - 9/28 월요일 재개장까지 2일 남음 · 나스닥 선물 +0.58% 반등 - 채권 발작 하루 만에 되돌림, 실적 대기 위험선호 회복 · 리플 1.53달러 +2.3% 반등 - 알트 재매수, XRP·SOL ETF 승인 후속 진전</description>
     </item>
   </channel>
 </rss>
