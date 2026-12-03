@@ -7,6 +7,39 @@
 //   miss — 예측 방향 반대 (|actual| ≥ 0.5%)
 const PREDICTION_SCORECARD = [
   {
+    "date": "2026-12-07",
+    "made": "2026-12-04 07:30 KST",
+    "predictions": [
+      {
+        "label": "HD현대일렉트릭",
+        "ticker": "267260",
+        "market": "KR",
+        "direction": "up",
+        "rationale": "직전 거래일 종가 592,000원 +20.1% 폭등 - 전력기기 바스켓 리더십, AI DC 변압기 수요 분수령, 외국인 5거래일 매수 집중·美 초고압 LTA 공식화·HVDC 해외 수주 가이던스가 upside 축.",
+        "result": null,
+        "actual": null
+      },
+      {
+        "label": "PANW",
+        "ticker": "PANW",
+        "market": "US",
+        "direction": "up",
+        "rationale": "직전 거래일 종가 462.52달러 +14.3% 급등 - 사이버보안 바스켓 리더십, Applied Compute 통합 ARR 재평가, 제로트러스트 침투·AI 에이전트 보안 수요가 upside 축.",
+        "result": null,
+        "actual": null
+      },
+      {
+        "label": "BIIB",
+        "ticker": "BIIB",
+        "market": "US",
+        "direction": "down",
+        "rationale": "직전 거래일 종가 308.97달러 +19% 급등 뒤 mean reversion 압력 - 바이오 바스켓 랠리 뒤 차익실현·연말 유동성 공백·알츠하이머 파이프라인 선반영 매물 소화가 downside 축.",
+        "result": null,
+        "actual": null
+      }
+    ]
+  },
+  {
     "date": "2026-12-03",
     "made": "2026-12-03 07:35 KST",
     "predictions": [
@@ -203,39 +236,5 @@ const PREDICTION_SCORECARD = [
         "actual": 3.2
       }
     ]
-  },
-  {
-    "date": "2026-11-24",
-    "made": "2026-11-24 07:35 KST",
-    "predictions": [
-      {
-        "label": "삼성SDS",
-        "ticker": "018260",
-        "market": "KR",
-        "direction": "up",
-        "rationale": "직전 거래일 종가 177,200원 -15.4% 폭락 뒤 기술적 반등 기대 - 클라우드 매출 YoY 18% 성장·엔터프라이즈 ARR cadence·forward P/E 14 저점 매수 유입이 upside 축.",
-        "result": "hit",
-        "actual": 4.9
-      },
-      {
-        "label": "SK하이닉스",
-        "ticker": "000660",
-        "market": "KR",
-        "direction": "up",
-        "rationale": "직전 거래일 종가 1,085,000원 -2.5% 종가 - 미국 AI 랠리 동조·HBM4 공급 cadence·외국인 반도체 바스켓 매도 축소·금통위 D-2 유동성 기대가 upside 축.",
-        "result": "hit",
-        "actual": 8.9
-      },
-      {
-        "label": "DELL",
-        "ticker": "DELL",
-        "market": "US",
-        "direction": "up",
-        "rationale": "직전 종가 335.70달러 +20.7% 폭등 뒤 AI 서버 바스켓 랠리 모멘텀 지속 - AI 서버 수주 백로그·엔비디아 급반등 연동·하이퍼스케일러 CAPEX cadence가 upside 축.",
-        "result": "hit",
-        "actual": 20.5
-      }
-    ]
   }
 ];
-채점 완료: 2026-12-03 기준 변경된 항목 있음
