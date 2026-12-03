@@ -16,8 +16,8 @@ const PREDICTION_SCORECARD = [
         "market": "KR",
         "direction": "up",
         "rationale": "2,116,000원 +6.6% 급등 - AI 데이터센터 변압기 수주 가이던스 재점화, LS일렉트릭·일진전기 동반 전력기기 트리오 리더십, 외국인 매수 복귀 cadence가 upside 축.",
-        "result": null,
-        "actual": null
+        "result": "hit",
+        "actual": 13.6
       },
       {
         "label": "CJ ENM",
@@ -25,8 +25,8 @@ const PREDICTION_SCORECARD = [
         "market": "KR",
         "direction": "up",
         "rationale": "55,000원 +8.7% 급등 - 엔터·콘텐츠 바스켓 매수 복귀, 피프스시즌·티빙 모멘텀 재점화, 와이지엔터 동반 K-팝 바스켓 매수 cadence가 upside 축.",
-        "result": null,
-        "actual": null
+        "result": "miss",
+        "actual": -1.6
       },
       {
         "label": "PWR",
@@ -34,8 +34,8 @@ const PREDICTION_SCORECARD = [
         "market": "US",
         "direction": "up",
         "rationale": "680.44달러 +4.3% 랠리 - 전력·그리드 바스켓 매수 복귀, AI 데이터센터 전력 수요 레버리지, 美 그리드 노후 대체 CAPEX·원자력 PPA 체결 cadence가 upside 축.",
-        "result": null,
-        "actual": null
+        "result": "hit",
+        "actual": 4.2
       }
     ]
   },
@@ -238,3 +238,4 @@ const PREDICTION_SCORECARD = [
     ]
   }
 ];
+채점 완료: 2026-12-03 기준 변경된 항목 있음
