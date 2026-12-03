@@ -359,30 +359,9 @@ const fixed = [
 
 
 
+
 // === AUTO-EARNINGS (scripts/fetch-earnings-calendar.js 자동 생성 — 손대지 말 것) ===
 const autoEarnings = [
-  {
-    "cat": "earnings",
-    "impact": 2,
-    "title": "Okta 실적",
-    "date": "2026-12-01",
-    "desc": "실적 발표 예정",
-    "tickers": [
-      "OKTA"
-    ],
-    "src": "auto-earnings"
-  },
-  {
-    "cat": "earnings",
-    "impact": 2,
-    "title": "Salesforce 실적",
-    "date": "2026-12-02",
-    "desc": "실적 발표 예정",
-    "tickers": [
-      "CRM"
-    ],
-    "src": "auto-earnings"
-  },
   {
     "cat": "earnings",
     "impact": 2,
@@ -464,7 +443,7 @@ const autoEarnings = [
     "cat": "earnings",
     "impact": 2,
     "title": "Heico 실적",
-    "date": "2026-12-17",
+    "date": "2026-12-15",
     "desc": "실적 발표 예정",
     "tickers": [
       "HEI"
@@ -490,6 +469,72 @@ const autoEarnings = [
     "desc": "실적 발표 예정",
     "tickers": [
       "DAL"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "BlackRock 실적",
+    "date": "2027-01-14",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "BLK"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "JPMorgan 실적",
+    "date": "2027-01-14",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "JPM"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "Morgan Stanley 실적",
+    "date": "2027-01-14",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "MS"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "TSMC 실적",
+    "date": "2027-01-14",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "TSM"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "Wells Fargo 실적",
+    "date": "2027-01-14",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "WFC"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "Bank of America 실적",
+    "date": "2027-01-15",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "BAC"
     ],
     "src": "auto-earnings"
   }
