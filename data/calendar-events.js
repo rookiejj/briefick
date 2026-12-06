@@ -321,6 +321,9 @@ const fixed = [
   { cat:'macro', impact:2, title:'미국 11월 소매판매·산업생산', date:'2026-12-17', desc:'연말 쇼핑 시즌 소비 데이터·산업생산 동반 발표·FOMC 결정 직후 체크' },
   { cat:'macro', impact:2, title:'미국 12월 필라델피아 연준 제조업', date:'2026-12-18', desc:'필라델피아 연준 조사·12월 제조업 모멘텀·엠파이어 지수와 교차 검증' },
   { cat:'macro', impact:2, title:'중국 11월 산업생산·소매판매·고정자산투자', date:'2026-12-16', desc:'NBS 월간 매크로 3종·Q4 경기부양 효과·대외 수요 재점검' },
+  { cat:'policy', impact:3, title:'NVIDIA 10-Q Q3 FY27 재제출 윈도우', date:'2026-12-18', desc:'12/4 10-Q 제출 지연·material weakness 자인·이사회 수출통제 조사 결론 윈도우·수출통제 공방 분수령' },
+  { cat:'macro', impact:2, title:'BOJ 12월 금융정책결정회의', date:'2026-12-18', desc:'KST 오후·단기금리 0.75% 수준 유지 공방·장기국채 매입 테이퍼링·엔화 흐름 분수령' },
+  { cat:'macro', impact:2, title:'미국 선물·옵션 쿼드러플 위칭', date:'2026-12-18', desc:'주식 옵션·지수 옵션·지수 선물·개별주 선물 동시 만기·연말 변동성 피크' },
 ];
 
 // 외부에서 접근할 변수명 (다른 update.js와 일관성)
