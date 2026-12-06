@@ -363,30 +363,9 @@ const fixed = [
 
 
 
+
 // === AUTO-EARNINGS (scripts/fetch-earnings-calendar.js 자동 생성 — 손대지 말 것) ===
 const autoEarnings = [
-  {
-    "cat": "earnings",
-    "impact": 2,
-    "title": "SentinelOne 실적",
-    "date": "2026-12-03",
-    "desc": "실적 발표 예정",
-    "tickers": [
-      "S"
-    ],
-    "src": "auto-earnings"
-  },
-  {
-    "cat": "earnings",
-    "impact": 2,
-    "title": "UiPath 실적",
-    "date": "2026-12-03",
-    "desc": "실적 발표 예정",
-    "tickers": [
-      "PATH"
-    ],
-    "src": "auto-earnings"
-  },
   {
     "cat": "earnings",
     "impact": 2,
@@ -538,6 +517,28 @@ const autoEarnings = [
     "desc": "실적 발표 예정",
     "tickers": [
       "BAC"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "Goldman Sachs 실적",
+    "date": "2027-01-19",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "GS"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "삼성바이오로직스 실적",
+    "date": "2027-01-20",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "207940"
     ],
     "src": "auto-earnings"
   }
