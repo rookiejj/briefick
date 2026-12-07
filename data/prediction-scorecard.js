@@ -7,6 +7,39 @@
 //   miss — 예측 방향 반대 (|actual| ≥ 0.5%)
 const PREDICTION_SCORECARD = [
   {
+    "date": "2026-12-08",
+    "made": "2026-12-08 07:25 KST",
+    "predictions": [
+      {
+        "label": "삼성전자",
+        "ticker": "005930",
+        "market": "KR",
+        "direction": "up",
+        "rationale": "직전 거래일 종가 185,500원 -1.7% 숨고르기 - 메모리 바스켓 2주 조정 후 mean reversion, 美 Monday Close NVDA -6.2% 전염에도 외국인 매도 완화 cadence, HBM4 LTA·FOMC 12/9~10 통과 기대가 upside 축.",
+        "result": null,
+        "actual": null
+      },
+      {
+        "label": "삼성SDS",
+        "ticker": "018260",
+        "market": "KR",
+        "direction": "down",
+        "rationale": "직전 거래일 종가 262,000원 +10.1% 사상 최고 - AI 클라우드 급등 뒤 mean reversion 압력, 연말 리밸런싱·美 데이터센터 CAPEX 공방·VRT -8.8% 전염 가능성이 downside 축.",
+        "result": null,
+        "actual": null
+      },
+      {
+        "label": "NVDA",
+        "ticker": "NVDA",
+        "market": "US",
+        "direction": "down",
+        "rationale": "직전 거래일 종가 130.24달러 -6.2% 급락 - 10-Q 공시 지연·material weakness 자인·SEC 조사 보도가 12/10 Q3 FY27 실적 D-2 분수령 전 downside 압력, 연말 리밸런싱이 downside 축.",
+        "result": null,
+        "actual": null
+      }
+    ]
+  },
+  {
     "date": "2026-12-07",
     "made": "2026-12-04 07:30 KST",
     "predictions": [
@@ -204,38 +237,5 @@ const PREDICTION_SCORECARD = [
       }
     ]
   },
-  {
-    "date": "2026-11-25",
-    "made": "2026-11-25 07:15 KST",
-    "predictions": [
-      {
-        "label": "삼성전자",
-        "ticker": "005930",
-        "market": "KR",
-        "direction": "down",
-        "rationale": "직전 거래일 189,400원 +6.7% 폭등 마감 뒤 미국 반도체 야간 급락 여진 - NVDA -7.3%·MU -10.5%·AMD -9.9% 조정 전파·외국인 반도체 바스켓 차익실현 매물 유입 가능성이 downside 축.",
-        "result": "hit",
-        "actual": -9.1
-      },
-      {
-        "label": "현대자동차",
-        "ticker": "005380",
-        "market": "KR",
-        "direction": "up",
-        "rationale": "직전 거래일 275,000원 +11.1% 폭등 마감 뒤 자동차 바스켓 외국인 순매수 복귀 모멘텀 지속 - 반도체 조정 내 비반도체 섹터 로테이션·금통위 D-1 유동성 기대·북미 하이브리드 판매가 upside 축.",
-        "result": "miss",
-        "actual": -1.8
-      },
-      {
-        "label": "LLY",
-        "ticker": "LLY",
-        "market": "US",
-        "direction": "up",
-        "rationale": "직전 종가 1,411.97달러 +3.5% 상승 - 반도체 조정 내 방어주 로테이션 복원·릴리·오젬픽 매출 가이던스·11/25 PCE 발표 소프트 시 안전자산 선호가 upside 축.",
-        "result": "hit",
-        "actual": 3.2
-      }
-    ]
-  }
 ];
-채점 완료: 2026-12-07 기준 변경된 항목 있음
+
