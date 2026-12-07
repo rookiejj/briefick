@@ -106,10 +106,10 @@ const data = [
       },
       {
         "nm": "Cursor",
-        "rs": "SpaceX·xAI 통합 상장 첫 주 $2T 돌파로 $60B 옵션 가치 재확장·인도 Emergent $1.5B 카운터·코딩 카테고리 3파전 (Anthropic·xAI·Google)",
-        "ipo": "SpaceX 인수 검토",
-        "val": "$60B (SpaceX 옵션)",
-        "round": "SpaceX 옵션 계약 (2026-04)",
+        "rs": "TSLA-SpaceX 합병 결렬 여파에 SpaceX 인수 옵션 재검토 공방·ARR·개발자 침투 cadence·코딩 카테고리 3파전 (Anthropic·xAI·Google)",
+        "ipo": "독립 라운드 검토",
+        "val": "$60B 공방",
+        "round": "SpaceX 옵션 재검토 (2026-12)",
         "sector": "AI 코딩"
       },
       {
