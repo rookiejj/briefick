@@ -16,8 +16,8 @@ const PREDICTION_SCORECARD = [
         "market": "KR",
         "direction": "up",
         "rationale": "직전 거래일 종가 592,000원 +20.1% 폭등 - 전력기기 바스켓 리더십, AI DC 변압기 수요 분수령, 외국인 5거래일 매수 집중·美 초고압 LTA 공식화·HVDC 해외 수주 가이던스가 upside 축.",
-        "result": null,
-        "actual": null
+        "result": "hit",
+        "actual": 4.7
       },
       {
         "label": "PANW",
@@ -25,8 +25,8 @@ const PREDICTION_SCORECARD = [
         "market": "US",
         "direction": "up",
         "rationale": "직전 거래일 종가 462.52달러 +14.3% 급등 - 사이버보안 바스켓 리더십, Applied Compute 통합 ARR 재평가, 제로트러스트 침투·AI 에이전트 보안 수요가 upside 축.",
-        "result": null,
-        "actual": null
+        "result": "hit",
+        "actual": 1
       },
       {
         "label": "BIIB",
@@ -34,8 +34,8 @@ const PREDICTION_SCORECARD = [
         "market": "US",
         "direction": "down",
         "rationale": "직전 거래일 종가 308.97달러 +19% 급등 뒤 mean reversion 압력 - 바이오 바스켓 랠리 뒤 차익실현·연말 유동성 공백·알츠하이머 파이프라인 선반영 매물 소화가 downside 축.",
-        "result": null,
-        "actual": null
+        "result": "hit",
+        "actual": -2.2
       }
     ]
   },
@@ -238,3 +238,4 @@ const PREDICTION_SCORECARD = [
     ]
   }
 ];
+채점 완료: 2026-12-07 기준 변경된 항목 있음
