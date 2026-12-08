@@ -16,8 +16,8 @@ const PREDICTION_SCORECARD = [
         "market": "KR",
         "direction": "up",
         "rationale": "직전 거래일 종가 185,500원 -1.7% 숨고르기 - 메모리 바스켓 2주 조정 후 mean reversion, 美 Monday Close NVDA -6.2% 전염에도 외국인 매도 완화 cadence, HBM4 LTA·FOMC 12/9~10 통과 기대가 upside 축.",
-        "result": null,
-        "actual": null
+        "result": "hit",
+        "actual": 0.8
       },
       {
         "label": "삼성SDS",
@@ -25,8 +25,8 @@ const PREDICTION_SCORECARD = [
         "market": "KR",
         "direction": "down",
         "rationale": "직전 거래일 종가 262,000원 +10.1% 사상 최고 - AI 클라우드 급등 뒤 mean reversion 압력, 연말 리밸런싱·美 데이터센터 CAPEX 공방·VRT -8.8% 전염 가능성이 downside 축.",
-        "result": null,
-        "actual": null
+        "result": "miss",
+        "actual": 5.2
       },
       {
         "label": "NVDA",
@@ -34,8 +34,8 @@ const PREDICTION_SCORECARD = [
         "market": "US",
         "direction": "down",
         "rationale": "직전 거래일 종가 130.24달러 -6.2% 급락 - 10-Q 공시 지연·material weakness 자인·SEC 조사 보도가 12/10 Q3 FY27 실적 D-2 분수령 전 downside 압력, 연말 리밸런싱이 downside 축.",
-        "result": null,
-        "actual": null
+        "result": "hit",
+        "actual": -5.7
       }
     ]
   },
@@ -236,6 +236,6 @@ const PREDICTION_SCORECARD = [
         "actual": 3.4
       }
     ]
-  },
+  }
 ];
-
+채점 완료: 2026-12-08 기준 변경된 항목 있음
