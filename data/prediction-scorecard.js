@@ -7,6 +7,39 @@
 //   miss — 예측 방향 반대 (|actual| ≥ 0.5%)
 const PREDICTION_SCORECARD = [
   {
+    "date": "2026-12-09",
+    "made": "2026-12-09 07:22 KST",
+    "predictions": [
+      {
+        "label": "SK하이닉스",
+        "ticker": "000660",
+        "market": "KR",
+        "direction": "up",
+        "rationale": "직전 거래일 종가 1,270,000원 +2.9% - 외국인 코스피 4거래일 연속 순매수·HBM4 LTA cadence·FOMC 12/10 D-1 리스크온·美 메가캡 overnight 복원이 upside 축.",
+        "result": null,
+        "actual": null
+      },
+      {
+        "label": "ORCL",
+        "ticker": "ORCL",
+        "market": "US",
+        "direction": "up",
+        "rationale": "직전 거래일 종가 96.60달러 +1.9% - 12/9 Q2 FY27 분기 실적 D-데이 OCI ARR cadence·Stargate 3,000억달러 커미트먼트·메가캡 바스켓 복원 동행이 upside 축.",
+        "result": null,
+        "actual": null
+      },
+      {
+        "label": "FTNT",
+        "ticker": "FTNT",
+        "market": "US",
+        "direction": "down",
+        "rationale": "직전 거래일 종가 182.21달러 +8.2% 급반등 - 전날 사이버보안 바스켓 디레이팅 되돌림 폭 과대, FOMC D-1 변동성·연말 리밸런싱이 mean reversion downside 축.",
+        "result": null,
+        "actual": null
+      }
+    ]
+  },
+  {
     "date": "2026-12-08",
     "made": "2026-12-08 07:25 KST",
     "predictions": [
@@ -203,39 +236,5 @@ const PREDICTION_SCORECARD = [
         "actual": 1.1
       }
     ]
-  },
-  {
-    "date": "2026-11-26",
-    "made": "2026-11-26 07:35 KST",
-    "predictions": [
-      {
-        "label": "삼성바이오로직스",
-        "ticker": "207940",
-        "market": "KR",
-        "direction": "up",
-        "rationale": "직전 거래일 1,363,000원 +5.7% 방어 매수 - 반도체 투매 내 CDMO 리더십 복원·금통위 D-day 25bp 인하 공식화 윈도우·바이오 바스켓 로테이션 지속이 upside 축.",
-        "result": "miss",
-        "actual": -1
-      },
-      {
-        "label": "코스맥스",
-        "ticker": "192820",
-        "market": "KR",
-        "direction": "up",
-        "rationale": "직전 거래일 327,000원 +12.2% 급등 뒤 방어 로테이션 모멘텀 지속 - 중국 신규 수주·K뷰티 글로벌 수출·연말 소비 시즌 cadence가 upside 축.",
-        "result": "hit",
-        "actual": 1.8
-      },
-      {
-        "label": "META",
-        "ticker": "META",
-        "market": "US",
-        "direction": "up",
-        "rationale": "직전 종가 595.47달러 +1.0% 상대 강세 - AI 바스켓 중 메가캡 방어 리더십·추수감사절 전 리스크오프 자금 선호·광고 매출 가이던스 안정이 upside 축.",
-        "result": "hit",
-        "actual": 3.4
-      }
-    ]
   }
 ];
-채점 완료: 2026-12-08 기준 변경된 항목 있음
