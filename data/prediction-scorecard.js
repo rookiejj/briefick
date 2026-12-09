@@ -7,6 +7,39 @@
 //   miss — 예측 방향 반대 (|actual| ≥ 0.5%)
 const PREDICTION_SCORECARD = [
   {
+    "date": "2026-12-10",
+    "made": "2026-12-10 07:25 KST",
+    "predictions": [
+      {
+        "label": "삼성전자",
+        "ticker": "005930",
+        "market": "KR",
+        "direction": "up",
+        "rationale": "직전 거래일 종가 182,400원 -2.5% - 메모리 바스켓 3거래일 조정 소진, HBM4 LTA·DDR5 상단 가이던스·Micron Q1 FY26 실적 D-1 기대·외국인 저점 매수 복귀가 upside 축.",
+        "result": null,
+        "actual": null
+      },
+      {
+        "label": "COIN",
+        "ticker": "COIN",
+        "market": "US",
+        "direction": "up",
+        "rationale": "직전 거래일 종가 107.63달러 +0.2% - 비트코인 50,069달러 +5.9% 5만달러 돌파·크립토 바스켓 리스크온 전염·spot ETF 월간 유입 재점화·거래대금·스테이킹 ARR 레버리지가 upside 축.",
+        "result": null,
+        "actual": null
+      },
+      {
+        "label": "삼성바이오로직스",
+        "ticker": "207940",
+        "market": "KR",
+        "direction": "up",
+        "rationale": "직전 거래일 종가 1,430,000원 +4.8% - CDMO 수주 cadence 가속·4공장 가동률 상향·5공장 램프업 가이던스·바이오시밀러 신규 승인·외국인 바이오 바스켓 매수 복귀가 upside 축.",
+        "result": null,
+        "actual": null
+      }
+    ]
+  },
+  {
     "date": "2026-12-09",
     "made": "2026-12-09 07:22 KST",
     "predictions": [
@@ -201,39 +234,6 @@ const PREDICTION_SCORECARD = [
         "rationale": "직전 거래일 151.09달러 +0.4% - 12/10 분기 실적 D-9, Vera Rubin 선적 cadence, HBM4 공급체인 다변화, AI 가속기 바스켓 매수 복귀가 upside 축.",
         "result": "hit",
         "actual": 0.6
-      }
-    ]
-  },
-  {
-    "date": "2026-11-30",
-    "made": "2026-11-27 07:10 KST",
-    "predictions": [
-      {
-        "label": "하이브",
-        "ticker": "352820",
-        "market": "KR",
-        "direction": "up",
-        "rationale": "직전 거래일 185,700원 +5.0% 급등 - 한중 훈풍·한한령 완화 기대에 엔터 바스켓 외국인 순매수 복귀, 2027 글로벌 투어 가이던스 레버리지가 upside 축.",
-        "result": "hit",
-        "actual": -0.4
-      },
-      {
-        "label": "한화시스템",
-        "ticker": "272210",
-        "market": "KR",
-        "direction": "up",
-        "rationale": "직전 거래일 49,050원 +3.8% 강세 - 방산·우주 수주 모멘텀 재점화, 쎄트렉아이·켄코아 동반 급등 테마 전파가 upside 축.",
-        "result": "hit",
-        "actual": 1.4
-      },
-      {
-        "label": "LMT",
-        "ticker": "LMT",
-        "market": "US",
-        "direction": "up",
-        "rationale": "직전 종가 599.24달러 +2.1% 강세 - 방산 바스켓 재매수 지속, F-35 Lot 20·FY27 가이던스 중기 레버리지가 upside 축.",
-        "result": "hit",
-        "actual": 1.1
       }
     ]
   }
