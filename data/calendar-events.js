@@ -367,19 +367,9 @@ const fixed = [
 
 
 
+
 // === AUTO-EARNINGS (scripts/fetch-earnings-calendar.js 자동 생성 — 손대지 말 것) ===
 const autoEarnings = [
-  {
-    "cat": "earnings",
-    "impact": 2,
-    "title": "Lululemon 실적",
-    "date": "2026-12-08",
-    "desc": "실적 발표 예정",
-    "tickers": [
-      "LULU"
-    ],
-    "src": "auto-earnings"
-  },
   {
     "cat": "earnings",
     "impact": 2,
@@ -542,6 +532,50 @@ const autoEarnings = [
     "desc": "실적 발표 예정",
     "tickers": [
       "207940"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "Charles Schwab 실적",
+    "date": "2027-01-21",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "SCHW"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "Intuitive Surgical 실적",
+    "date": "2027-01-21",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "ISRG"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "삼성전기 실적",
+    "date": "2027-01-21",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "009150"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "Schlumberger 실적",
+    "date": "2027-01-22",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "SLB"
     ],
     "src": "auto-earnings"
   }
