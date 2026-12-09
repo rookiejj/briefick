@@ -4,11 +4,11 @@ const data = [
     "title": "💳 핀테크",
     "stocks": [
       {
-        "rs": "PayPal $53B 인수 제안(Advent 공동)·주당 $60.50 프리미엄 28%·자체 tender $159B·2025 결제 $1.9T +34%·Tempo L1 2026 롤아웃",
+        "rs": "1,650억달러 세컨더리 밸류 유지 - 사이버먼데이·블랙프라이데이 결제 신기록 cadence, Link 월렛·USDB 스테이블코인 침투",
         "nm": "Stripe",
         "ipo": "2026 말~2027 후보",
-        "val": "$159B",
-        "round": "텐더오퍼 (2026-06)",
+        "val": "$165B",
+        "round": "세컨더리 (2026-11)",
         "sector": "결제"
       },
       {
@@ -168,10 +168,10 @@ const data = [
       },
       {
         "nm": "Anduril",
-        "rs": "1,000억달러 밸류 라운드 클로징 임박 - Replicator Phase 2 수주 모멘텀, 사이버먼데이 국방 CAPEX 가이던스",
+        "rs": "460억달러 밸류 유지 - CCA 차세대 전투기 수주 가이던스, Pentagon FY27 CAPEX 집행 레버리지·Lattice OS 침투 가속",
         "ipo": "단기 아닐(Luckey)",
-        "val": "$100B",
-        "round": "신규 라운드 $100B val 협상 (2026-11)",
+        "val": "$46B",
+        "round": "신규 라운드 (2026-11)",
         "sector": "방산 AI"
       },
       {
