@@ -16,8 +16,8 @@ const PREDICTION_SCORECARD = [
         "market": "KR",
         "direction": "up",
         "rationale": "직전 거래일 종가 1,270,000원 +2.9% - 외국인 코스피 4거래일 연속 순매수·HBM4 LTA cadence·FOMC 12/10 D-1 리스크온·美 메가캡 overnight 복원이 upside 축.",
-        "result": null,
-        "actual": null
+        "result": "miss",
+        "actual": -2
       },
       {
         "label": "ORCL",
@@ -25,8 +25,8 @@ const PREDICTION_SCORECARD = [
         "market": "US",
         "direction": "up",
         "rationale": "직전 거래일 종가 96.60달러 +1.9% - 12/9 Q2 FY27 분기 실적 D-데이 OCI ARR cadence·Stargate 3,000억달러 커미트먼트·메가캡 바스켓 복원 동행이 upside 축.",
-        "result": null,
-        "actual": null
+        "result": "hit",
+        "actual": 2.5
       },
       {
         "label": "FTNT",
@@ -34,8 +34,8 @@ const PREDICTION_SCORECARD = [
         "market": "US",
         "direction": "down",
         "rationale": "직전 거래일 종가 182.21달러 +8.2% 급반등 - 전날 사이버보안 바스켓 디레이팅 되돌림 폭 과대, FOMC D-1 변동성·연말 리밸런싱이 mean reversion downside 축.",
-        "result": null,
-        "actual": null
+        "result": "miss",
+        "actual": 9.6
       }
     ]
   },
