@@ -16,8 +16,8 @@ const PREDICTION_SCORECARD = [
         "market": "KR",
         "direction": "up",
         "rationale": "직전 거래일 종가 182,400원 -2.5% - 메모리 바스켓 3거래일 조정 소진, HBM4 LTA·DDR5 상단 가이던스·Micron Q1 FY26 실적 D-1 기대·외국인 저점 매수 복귀가 upside 축.",
-        "result": null,
-        "actual": null
+        "result": "hit",
+        "actual": 2.5
       },
       {
         "label": "COIN",
@@ -25,8 +25,8 @@ const PREDICTION_SCORECARD = [
         "market": "US",
         "direction": "up",
         "rationale": "직전 거래일 종가 107.63달러 +0.2% - 비트코인 50,069달러 +5.9% 5만달러 돌파·크립토 바스켓 리스크온 전염·spot ETF 월간 유입 재점화·거래대금·스테이킹 ARR 레버리지가 upside 축.",
-        "result": null,
-        "actual": null
+        "result": "miss",
+        "actual": -4.3
       },
       {
         "label": "삼성바이오로직스",
@@ -34,8 +34,8 @@ const PREDICTION_SCORECARD = [
         "market": "KR",
         "direction": "up",
         "rationale": "직전 거래일 종가 1,430,000원 +4.8% - CDMO 수주 cadence 가속·4공장 가동률 상향·5공장 램프업 가이던스·바이오시밀러 신규 승인·외국인 바이오 바스켓 매수 복귀가 upside 축.",
-        "result": null,
-        "actual": null
+        "result": "hit",
+        "actual": 2.1
       }
     ]
   },
