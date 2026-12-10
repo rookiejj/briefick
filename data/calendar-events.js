@@ -324,6 +324,11 @@ const fixed = [
   { cat:'policy', impact:3, title:'NVIDIA 10-Q Q3 FY27 재제출 윈도우', date:'2026-12-18', desc:'12/4 10-Q 제출 지연·material weakness 자인·이사회 수출통제 조사 결론 윈도우·수출통제 공방 분수령' },
   { cat:'macro', impact:2, title:'BOJ 12월 금융정책결정회의', date:'2026-12-18', desc:'KST 오후·단기금리 0.75% 수준 유지 공방·장기국채 매입 테이퍼링·엔화 흐름 분수령' },
   { cat:'macro', impact:2, title:'미국 선물·옵션 쿼드러플 위칭', date:'2026-12-18', desc:'주식 옵션·지수 옵션·지수 선물·개별주 선물 동시 만기·연말 변동성 피크' },
+  { cat:'macro', impact:3, title:'미국 11월 PCE 물가·개인소득·소비지출', date:'2026-12-19', desc:'연준 선호 인플레이션 지표·core PCE 전월대비 모멘텀·FOMC 결과 소화 뒤 분기점' },
+  { cat:'macro', impact:2, title:'미국 12월 컨퍼런스보드 소비자심리', date:'2026-12-22', desc:'12월 소비자심리·기대 지수·고용 전망·연말 소비 모멘텀 체크' },
+  { cat:'macro', impact:2, title:'미국 Q3 GDP 최종치·11월 내구재 주문', date:'2026-12-23', desc:'Q3 경제성장률 최종·11월 내구재 수주·자본재 수주·CAPEX 대리 지표' },
+  { cat:'policy', impact:2, title:'미국 증시 조기 폐장 (크리스마스 이브)', date:'2026-12-24', desc:'NYSE·나스닥 13시(현지) 조기 폐장·연말 거래 유동성 공백' },
+  { cat:'policy', impact:3, title:'미국·한국 증시 휴장 (크리스마스)', date:'2026-12-25', desc:'NYSE·나스닥·KRX 전면 휴장·크리스마스 공휴일' },
 ];
 
 // 외부에서 접근할 변수명 (다른 update.js와 일관성)

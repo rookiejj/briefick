@@ -7,6 +7,39 @@
 //   miss — 예측 방향 반대 (|actual| ≥ 0.5%)
 const PREDICTION_SCORECARD = [
   {
+    "date": "2026-12-14",
+    "made": "2026-12-11 07:17 KST",
+    "predictions": [
+      {
+        "label": "삼성전자",
+        "ticker": "005930",
+        "market": "KR",
+        "direction": "up",
+        "rationale": "직전 거래일 종가 186,900원 +2.5% - 메모리 바스켓 반등 지속·외국인 순매수 복귀·HBM4 양산 cadence·DDR5 ASP 상단 재확인·Micron Q1 FY27 실적 12/17 D-day 기대가 upside 축.",
+        "result": null,
+        "actual": null
+      },
+      {
+        "label": "MU",
+        "ticker": "MU",
+        "market": "US",
+        "direction": "up",
+        "rationale": "직전 거래일 종가 716.53달러 -3.1% - 메모리 바스켓 소화 뒤 Q1 FY27 실적 12/17 D-3 기대·HBM4 LTA 가이던스·Blackwell GB300 램프업 레버리지가 upside 축.",
+        "result": null,
+        "actual": null
+      },
+      {
+        "label": "MSTR",
+        "ticker": "MSTR",
+        "market": "US",
+        "direction": "down",
+        "rationale": "직전 거래일 종가 65.85달러 -6.1% - BTC 47,596달러 5만달러 하회 확인·레버리지 청산 지속·BTC 트레저리 디스카운트 재확대 공방이 downside 축.",
+        "result": null,
+        "actual": null
+      }
+    ]
+  },
+  {
     "date": "2026-12-10",
     "made": "2026-12-10 07:25 KST",
     "predictions": [
@@ -201,39 +234,6 @@ const PREDICTION_SCORECARD = [
         "rationale": "직전 거래일 종가 182.13달러 +4.2% - AI 클러스터 스위칭 수주 재확인, ESUN 오픈 이더넷 표준화·Jericho3-AI Broadcom 실리콘 cadence가 upside 축.",
         "result": "hit",
         "actual": -0.2
-      }
-    ]
-  },
-  {
-    "date": "2026-12-01",
-    "made": "2026-12-01 07:25 KST",
-    "predictions": [
-      {
-        "label": "삼성전기",
-        "ticker": "009150",
-        "market": "KR",
-        "direction": "up",
-        "rationale": "직전 거래일 종가 915,000원 +11.4% - MLCC·애플 공급망 리더십 지속, 외국인 반도체 바스켓 집중 매수 cadence, HBM4 PCB 수주 레버리지가 upside 축.",
-        "result": "hit",
-        "actual": 2.8
-      },
-      {
-        "label": "두산에너빌리티",
-        "ticker": "034020",
-        "market": "KR",
-        "direction": "up",
-        "rationale": "직전 거래일 종가 46,800원 +6.6% - AI DC 전력 수요 cadence, SMR 설계 승인 모멘텀, 美 전력 CAPEX 가이던스 상향이 upside 축.",
-        "result": "hit",
-        "actual": 3.6
-      },
-      {
-        "label": "NVDA",
-        "ticker": "NVDA",
-        "market": "US",
-        "direction": "up",
-        "rationale": "직전 거래일 151.09달러 +0.4% - 12/10 분기 실적 D-9, Vera Rubin 선적 cadence, HBM4 공급체인 다변화, AI 가속기 바스켓 매수 복귀가 upside 축.",
-        "result": "hit",
-        "actual": 0.6
       }
     ]
   }
