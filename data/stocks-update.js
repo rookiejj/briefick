@@ -1,31 +1,37 @@
 const updates = [
   {
-    "date": "2026-12-11 19:10 KST",
-    "summary": "전력·냉각 바스켓 -5~8% 폭락 - HUBB·TLN·GNRC·AAON 동반 급락, AI 데이터센터 CAPEX 둔화 공방\n관측·사이버보안 디레이팅 - DDOG·QLYS·ZS 동반 하락, 엔터프라이즈 IT 성장주 재조정 지속\n아날로그 반도체 차익실현 - TXN -5.2%·NXPI -4.1%, 전주 반등 뒤 되돌림\n메가캡 숨고르기 - 엔비디아·마이크로소프트·구글 보합, Oracle Q2 FY27 실적 12/15 접근\nGlobal Payments 86.48달러 -6.2% - 결제 가맹점 바스켓 디레이팅 연장, Q4 가이던스 공방",
+    "date": "2026-12-12 07:08 KST",
+    "summary": "에너지 섹터 -2~3% 조정 - 엑손·셰브론·옥시 동반 약세, OPEC+ 수급 공방·WTI 70달러 하단 공방\n결제 플랫폼 디레이팅 - MA·PYPL -2~4% 급락, 가맹점 수수료 공방·스테이블코인 침투 공방\n리테일 소비재 약세 - TGT·LOW -3% 급락, 연말 소비 가이던스 공방·오프라인 리테일 재조정\nQCOM 151.96달러 -5.6% - AI 스마트폰 칩 로드맵 공방, Apple 자체 모뎀 cadence 압박\nFOMC 12/16 경계 - 25bp 인하 선반영, dot plot·파월 톤이 금리 경로 분수령",
     "changes": [
       {
-        "time": "2026-12-11 19:10 KST",
-        "type": "AI 전력·냉각 디레이팅",
-        "sector": "전력·그리드",
-        "detail": "Hubbell(HUBB)·Talen Energy(TLN)·Generac(GNRC)·AAON·Carrier(CARR)·WESCO(WCC). Thursday Close 418.48달러 -5.4%·357.98달러 -5.4%·203.26달러 -8.4%·82.69달러 -8.1%·51.20달러 -5.5%·298.46달러 -7.1%로 AI 전력·냉각·그리드 바스켓 동반 급락·AI 데이터센터 CAPEX 둔화 공방·전력 바스켓 밸류 피크아웃 공방·AAON HVAC 가이던스 하향·AI 팩토리 전력 모멘텀 되돌림이 축. 그리드 변압기 공급 병목·북미 데이터센터 CAPEX·원전 PPA 수요·전력 CAPEX cadence·히트펌프·냉각 CAPEX가 중기 서사, AI CAPEX 둔화 공방·OpenAI 매출 정체·Stargate 집행 지연·연말 리밸런싱·전력 밸류 피크아웃 공방이 반대 서사. 밸류 렌즈로는 HUBB forward P/E 20·TLN 25·CARR 22 재검증 축, 플로우 렌즈로는 AI 전력·냉각 바스켓 기관 매도 확대 축, 시나리오 렌즈로는 Oracle Q2 FY27 OCI 가이던스·CARR Q4·AAON Q4가 전력·냉각 리더십 분수령."
+        "time": "2026-12-12 07:08 KST",
+        "type": "에너지 섹터 조정",
+        "sector": "에너지",
+        "detail": "Exxon(XOM)·Chevron(CVX)·Occidental(OXY)·ConocoPhillips(COP). 최근 세션 157.20달러 -2.4%·210.08달러 -1.1%·51.00달러 -3.0%·135.20달러 -0.7%로 에너지 섹터 조정·WTI 70달러 하단 공방·OPEC+ 감산 집행 공방·미국 셰일 생산 가이던스·중동 수급 cadence가 축. 프리미엄 유가·셰일 자본 효율·LNG 수출 cadence·주주환원 성향 70% 상단·배당·자사주 레버리지가 중기 서사, WTI 70달러 하단 공방·수요 둔화·OPEC+ 집행·중국 수요·연말 리밸런싱이 반대 서사. 밸류 렌즈로는 XOM forward P/E 13·CVX 14·OXY 15 재검증 축, 플로우 렌즈로는 에너지 바스켓 기관 매도 전환 축, 시나리오 렌즈로는 OPEC+ 1월 회의·FY27 CAPEX 가이던스·WTI 레인지가 에너지 리더십 분수령."
       },
       {
-        "time": "2026-12-11 19:10 KST",
-        "type": "엔터프라이즈 IT 디레이팅",
-        "sector": "사이버보안",
-        "detail": "Datadog(DDOG)·Qualys(QLYS)·Zscaler(ZS)·Ingersoll Rand(IR)·Flowserve(FLS)·Zebra(ZBRA). Thursday Close 174.41달러 -5.6%·228.33달러 -5.7%·262.33달러 -4.6%·83.11달러 -5.7%·81.01달러 -5.6%·305.84달러 -5.5%로 관측·사이버보안·산업 자동화 바스켓 동반 디레이팅·엔터프라이즈 IT 성장주 재조정·구독 성장률 둔화 공방·연말 밸류 리밸런싱이 축. 관측 ARR·SASE·XDR·Identity SaaS·AI 보안 CAPEX·산업 자동화 레퍼런스가 중기 서사, 엔터프라이즈 IT 재조정·구독 성장률 둔화·연말 리밸런싱·사이버보안 밸류 디레이팅 공방이 반대 서사. 밸류 렌즈로는 DDOG forward P/S 18·QLYS 10·ZS 12 재검증 축, 플로우 렌즈로는 엔터프라이즈 IT 바스켓 기관 매도 확대 축, 시나리오 렌즈로는 Q4 분기 실적·FY27 ARR 가이던스·AI 보안 monetization이 엔터프라이즈 IT 리더십 분수령."
-      },
-      {
-        "time": "2026-12-11 19:10 KST",
-        "type": "아날로그 반도체 차익실현",
-        "sector": "반도체",
-        "detail": "Texas Instruments(TXN)·NXP(NXPI)·Applied Materials(AMAT)·Micron(MU)·NVIDIA(NVDA). Thursday Close 269.79달러 -5.2%·251.26달러 -4.1%·299.00달러 +0.7%·709.00달러 -0.1%·125.21달러 -0.3%로 아날로그 반도체 바스켓 차익실현·전주 반등 뒤 되돌림·AMAT 장비 바스켓 방어·NVDA·MU 메가캡 숨고르기·HBM4 LTA 집행 cadence 유지가 축. 아날로그 사이클 반등·장비 바스켓 2나노·HBM4 LTA·Blackwell GB300 램프업·Vera Rubin cadence가 중기 서사, 아날로그 재고 조정·메모리 ASP 피크아웃·美中 기술 공방·연말 리밸런싱·AI CAPEX 둔화 공방이 반대 서사. 밸류 렌즈로는 TXN forward P/E 28·NXPI 18·AMAT 20·NVDA 32 재검증 축, 플로우 렌즈로는 반도체 바스켓 섹터 로테이션 축, 시나리오 렌즈로는 Micron Q1 FY27 12/17·TXN Q4·NVDA FY27 가이던스가 반도체 리더십 분수령."
-      },
-      {
-        "time": "2026-12-11 19:10 KST",
-        "type": "결제 바스켓 하락 연장",
+        "time": "2026-12-12 07:08 KST",
+        "type": "결제 플랫폼 디레이팅",
         "sector": "핀테크·결제",
-        "detail": "Global Payments(GPN)·Fiserv(FIS). Thursday Close 86.48달러 -6.2%·23.47달러 +0.7%로 결제 가맹점 바스켓 디레이팅 연장·GPN Q4 가이던스 공방·Q3 실적 가이던스 하향 후폭풍·마진 압박 보도·FIS 되돌림·핀테크 결제 수수료 공방이 축. 가맹점 결제 TAM·크로스보더 결제 레퍼런스·스테이블코인 제도 분수령·결제 ARPU cadence가 중기 서사, 가맹점 결제 수수료 공방·Visa·Mastercard 경쟁·AI 사기 방지 CAPEX·연말 리밸런싱이 반대 서사. 밸류 렌즈로는 GPN forward P/E 7·FIS 10 재검증 축, 플로우 렌즈로는 결제 바스켓 기관 매도 확대 축, 시나리오 렌즈로는 GPN Q4·FIS Q4·Visa·Mastercard Q1 2027이 결제 리더십 분수령."
+        "detail": "Mastercard(MA)·PayPal(PYPL)·Visa(V). 최근 세션 663.34달러 -2.0%·54.56달러 -4.0%·430.00달러 -0.1%로 결제 플랫폼 바스켓 디레이팅·가맹점 수수료 공방·스테이블코인 침투 공방·크로스보더 결제 TAM 재검증이 축. 가맹점 결제 TAM·크로스보더 결제 레퍼런스·스테이블코인 제도 분수령·결제 ARPU cadence·BNPL 침투가 중기 서사, 가맹점 결제 수수료 공방·스테이블코인 침투·규제 공방·AI 사기 방지 CAPEX·연말 리밸런싱이 반대 서사. 밸류 렌즈로는 MA forward P/E 32·V 28·PYPL 12 재검증 축, 플로우 렌즈로는 결제 바스켓 기관 차익실현 축, 시나리오 렌즈로는 Q4 분기 실적·스테이블코인 침투·AI 결제 cadence가 결제 리더십 분수령."
+      },
+      {
+        "time": "2026-12-12 07:08 KST",
+        "type": "리테일 소비 약세",
+        "sector": "소비·리테일",
+        "detail": "Target(TGT)·Lowe's(LOW)·Costco(COST)·Home Depot(HD). 최근 세션 164.99달러 -3.9%·228.39달러 -2.9%·1,062.18달러 -0.4%·347.00달러 +0.5%로 리테일 바스켓 디버전스·TGT·LOW 급락·COST·HD 방어·연말 소비 가이던스 공방·오프라인 리테일 재조정이 축. 연말 쇼핑 cadence·오프라인 리테일 재편·창고형 모델·DIY 수요·소비자 지출 레버리지가 중기 서사, 소비 가이던스 둔화·관세 공방·오프라인 리테일 디레이팅·연말 리밸런싱·인건비 공방이 반대 서사. 밸류 렌즈로는 TGT forward P/E 13·LOW 17·COST 48·HD 25 재검증 축, 플로우 렌즈로는 리테일 바스켓 섹터 로테이션 축, 시나리오 렌즈로는 Q4 분기 실적·연말 홀리데이 결과·FY27 소비 가이던스가 리테일 리더십 분수령."
+      },
+      {
+        "time": "2026-12-12 07:08 KST",
+        "type": "통신·스마트폰 반도체 급락",
+        "sector": "반도체",
+        "detail": "Qualcomm(QCOM)·Apple(AAPL)·MediaTek(MDTKF). 최근 세션 151.96달러 -5.6%로 통신·스마트폰 반도체 바스켓 급락·AI 스마트폰 칩 로드맵 공방·Apple 자체 모뎀 cadence 압박·QCOM Q1 FY27 가이던스 공방·Snapdragon 8 Elite cadence가 축. AI 스마트폰 칩·자동차 반도체·IoT·엣지 AI·XR 플랫폼이 중기 서사, Apple 모뎀 자체 cadence·AI 스마트폰 공방·중국 리스크·연말 리밸런싱·Snapdragon 8 Elite 가격 공방이 반대 서사. 밸류 렌즈로는 QCOM forward P/E 14 재검증 축, 플로우 렌즈로는 통신 반도체 바스켓 기관 매도 확대 축, 시나리오 렌즈로는 Q1 FY27 실적·Apple A20 양산·자동차 반도체 cadence가 통신 반도체 리더십 분수령."
+      },
+      {
+        "time": "2026-12-12 07:08 KST",
+        "type": "FOMC 경계 지속",
+        "sector": "금융·은행",
+        "detail": "JPM·BAC·GS·MS·WFC. 최근 세션 304.00달러 +0.3%·45.33달러 보합·789.90달러 -0.1%·162.40달러 보합·76.83달러 보합으로 금융·은행 바스켓 FOMC 12/16 경계 지속·25bp 인하 선반영·dot plot 공방·파월 톤이 금리 경로 분수령이 축. NII 가이던스·자본비율·투자은행 cadence·주주환원 성향·자사주 레버리지·웰스매니지먼트 ARR가 중기 서사, Fed funds path 공방·yield curve 재검증·크레딧 공방·AI CAPEX 둔화 후폭풍·연말 리밸런싱이 반대 서사. 밸류 렌즈로는 JPM forward P/E 13·GS 14·MS 16 재검증 축, 플로우 렌즈로는 은행 바스켓 섹터 로테이션 축, 시나리오 렌즈로는 FOMC 12/16·Q4 실적·FY27 NII 가이던스가 금융 리더십 분수령."
       }
     ]
   }
