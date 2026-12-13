@@ -374,41 +374,9 @@ const fixed = [
 
 
 
+
 // === AUTO-EARNINGS (scripts/fetch-earnings-calendar.js 자동 생성 — 손대지 말 것) ===
 const autoEarnings = [
-  {
-    "cat": "earnings",
-    "impact": 2,
-    "title": "Broadcom 실적",
-    "date": "2026-12-09",
-    "desc": "실적 발표 예정",
-    "tickers": [
-      "AVGO"
-    ],
-    "src": "auto-earnings"
-  },
-  {
-    "cat": "earnings",
-    "impact": 2,
-    "title": "Costco 실적",
-    "date": "2026-12-10",
-    "desc": "실적 발표 예정",
-    "tickers": [
-      "COST"
-    ],
-    "src": "auto-earnings"
-  },
-  {
-    "cat": "earnings",
-    "impact": 2,
-    "title": "Planet Labs 실적",
-    "date": "2026-12-10",
-    "desc": "실적 발표 예정",
-    "tickers": [
-      "PL"
-    ],
-    "src": "auto-earnings"
-  },
   {
     "cat": "earnings",
     "impact": 2,
@@ -582,6 +550,314 @@ const autoEarnings = [
     "desc": "실적 발표 예정",
     "tickers": [
       "SLB"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "LG이노텍 실적",
+    "date": "2027-01-25",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "011070"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "Boeing 실적",
+    "date": "2027-01-26",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "BA"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "Lockheed Martin 실적",
+    "date": "2027-01-26",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "LMT"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "Northrop Grumman 실적",
+    "date": "2027-01-26",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "NOC"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "Roper Tech 실적",
+    "date": "2027-01-26",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "ROP"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "RTX Corp 실적",
+    "date": "2027-01-26",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "RTX"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "Visa 실적",
+    "date": "2027-01-26",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "V"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "ASML 실적",
+    "date": "2027-01-27",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "ASML"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "GE Vernova 실적",
+    "date": "2027-01-27",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "GEV"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "General Dynamics 실적",
+    "date": "2027-01-27",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "GD"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "General Motors 실적",
+    "date": "2027-01-27",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "GM"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "Kinder Morgan 실적",
+    "date": "2027-01-27",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "KMI"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "Lam Research 실적",
+    "date": "2027-01-27",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "LRCX"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "LG디스플레이 실적",
+    "date": "2027-01-27",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "034220"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "LS일렉트릭 실적",
+    "date": "2027-01-27",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "010120"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "Meta 실적",
+    "date": "2027-01-27",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "META"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "Microsoft 실적",
+    "date": "2027-01-27",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "MSFT"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "NextEra 실적",
+    "date": "2027-01-27",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "NEE"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "ServiceNow 실적",
+    "date": "2027-01-27",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "NOW"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "SK아이이테크놀로지 실적",
+    "date": "2027-01-27",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "361610"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "SK하이닉스 실적",
+    "date": "2027-01-27",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "000660"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "Starbucks 실적",
+    "date": "2027-01-27",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "SBUX"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "Teradyne 실적",
+    "date": "2027-01-27",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "TER"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "Tesla 실적",
+    "date": "2027-01-27",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "TSLA"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "기아 실적",
+    "date": "2027-01-27",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "000270"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "삼성물산 실적",
+    "date": "2027-01-27",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "028260"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "삼성전자 실적",
+    "date": "2027-01-27",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "005930"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "현대모비스 실적",
+    "date": "2027-01-27",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "012330"
     ],
     "src": "auto-earnings"
   }
