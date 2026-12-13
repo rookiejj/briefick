@@ -98,7 +98,8 @@ const data = [
         "sector": "소셜"
       },
       {
-        "rs": "8/13 Coatue 리드 50억달러 클로징 - 1,900억달러 밸류 확정·ARR 70억달러+·YoY 80%+·Higgsfield 54억달러 4배 스텝업 병존",
+        "nm": "Databricks",
+        "rs": "$190B 밸류 - Coatue 리드 50억달러 전략 라운드 뒤 ARR 70억달러+·YoY 80%+·2027 IPO 창구 접근",
         "ipo": "2027 후보",
         "val": "$190B",
         "round": "50억달러 전략 라운드 (2026-08)·Coatue 리드·2027년 이후 IPO",
@@ -168,10 +169,10 @@ const data = [
       },
       {
         "nm": "Anduril",
-        "rs": "460억달러 밸류 유지 - CCA 차세대 전투기 수주 가이던스, Pentagon FY27 CAPEX 집행 레버리지·Lattice OS 침투 가속",
+        "rs": "610억달러 밸류 유지 - 5월 50억달러 라운드 뒤 2배 스텝업·CCA 수주·Pentagon FY27 CAPEX·Lattice OS 침투 가속",
         "ipo": "단기 아닐(Luckey)",
-        "val": "$46B",
-        "round": "신규 라운드 (2026-11)",
+        "val": "$61B",
+        "round": "50억달러 라운드 (2026-05)",
         "sector": "방산 AI"
       },
       {
