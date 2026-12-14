@@ -16,8 +16,8 @@ const PREDICTION_SCORECARD = [
         "market": "KR",
         "direction": "up",
         "rationale": "직전 거래일 종가 186,900원 +2.5% - 메모리 바스켓 반등 지속·외국인 순매수 복귀·HBM4 양산 cadence·DDR5 ASP 상단 재확인·Micron Q1 FY27 실적 12/17 D-day 기대가 upside 축.",
-        "result": null,
-        "actual": null
+        "result": "hit",
+        "actual": -0.2
       },
       {
         "label": "MU",
@@ -25,8 +25,8 @@ const PREDICTION_SCORECARD = [
         "market": "US",
         "direction": "up",
         "rationale": "직전 거래일 종가 716.53달러 -3.1% - 메모리 바스켓 소화 뒤 Q1 FY27 실적 12/17 D-3 기대·HBM4 LTA 가이던스·Blackwell GB300 램프업 레버리지가 upside 축.",
-        "result": null,
-        "actual": null
+        "result": "hit",
+        "actual": 0.4
       },
       {
         "label": "MSTR",
@@ -34,8 +34,8 @@ const PREDICTION_SCORECARD = [
         "market": "US",
         "direction": "down",
         "rationale": "직전 거래일 종가 65.85달러 -6.1% - BTC 47,596달러 5만달러 하회 확인·레버리지 청산 지속·BTC 트레저리 디스카운트 재확대 공방이 downside 축.",
-        "result": null,
-        "actual": null
+        "result": "miss",
+        "actual": 2.2
       }
     ]
   },
