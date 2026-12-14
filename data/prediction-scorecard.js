@@ -7,6 +7,39 @@
 //   miss — 예측 방향 반대 (|actual| ≥ 0.5%)
 const PREDICTION_SCORECARD = [
   {
+    "date": "2026-12-15",
+    "made": "2026-12-15 07:04 KST",
+    "predictions": [
+      {
+        "label": "삼성전자",
+        "ticker": "005930",
+        "market": "KR",
+        "direction": "up",
+        "rationale": "직전 거래일 종가 175,500원 -0.2% 숨고르기 - 오라클 Q2 FY27 OCI 매출 +146% 구글·메타 42억달러 신규 수주로 AI 인프라 CAPEX 지속성 재확인·Micron 12/17 HBM 가이던스 기대·외국인 반도체 바스켓 복귀 공방이 upside 축.",
+        "result": null,
+        "actual": null
+      },
+      {
+        "label": "ORCL",
+        "ticker": "ORCL",
+        "market": "US",
+        "direction": "up",
+        "rationale": "직전 거래일 종가 100.21달러 +3.1% - 월요일 장 마감 후 Q2 FY27 매출 221억달러 +38%·OCI +146% 컨센 상회·시간외 최대 +6% 서프라이즈 뒤 화요일 정규장 지속성 공방 상단 축.",
+        "result": null,
+        "actual": null
+      },
+      {
+        "label": "MU",
+        "ticker": "MU",
+        "market": "US",
+        "direction": "up",
+        "rationale": "직전 거래일 종가 759.89달러 +0.4% - 12/17 Q1 FY27 실적 D-2 가이던스 매출 615억달러±15억달러·HBM 2027 bit supply 선계약·HBM4 2배 램프업 기대가 upside 축.",
+        "result": null,
+        "actual": null
+      }
+    ]
+  },
+  {
     "date": "2026-12-14",
     "made": "2026-12-11 07:17 KST",
     "predictions": [
@@ -201,39 +234,6 @@ const PREDICTION_SCORECARD = [
         "rationale": "680.44달러 +4.3% 랠리 - 전력·그리드 바스켓 매수 복귀, AI 데이터센터 전력 수요 레버리지, 美 그리드 노후 대체 CAPEX·원자력 PPA 체결 cadence가 upside 축.",
         "result": "hit",
         "actual": 4.2
-      }
-    ]
-  },
-  {
-    "date": "2026-12-02",
-    "made": "2026-12-02 07:35 KST",
-    "predictions": [
-      {
-        "label": "삼성중공업",
-        "ticker": "010140",
-        "market": "KR",
-        "direction": "up",
-        "rationale": "직전 거래일 종가 16,130원 +6.8% 급등 - LNG 컨테이너선·美 함정 수주 cadence 재점화, 조선 바스켓 외국인 매수 복귀 2거래일이 upside 축.",
-        "result": "hit",
-        "actual": 0.4
-      },
-      {
-        "label": "한화",
-        "ticker": "000880",
-        "market": "KR",
-        "direction": "up",
-        "rationale": "직전 거래일 종가 76,900원 +5.6% 강세 - 방산·조선·에너지 자회사 재평가로 지주 할인 축소, 한화시스템·한화오션·한화에어로 자회사 상승 레버리지가 upside 축.",
-        "result": "hit",
-        "actual": 4.2
-      },
-      {
-        "label": "ANET",
-        "ticker": "ANET",
-        "market": "US",
-        "direction": "up",
-        "rationale": "직전 거래일 종가 182.13달러 +4.2% - AI 클러스터 스위칭 수주 재확인, ESUN 오픈 이더넷 표준화·Jericho3-AI Broadcom 실리콘 cadence가 upside 축.",
-        "result": "hit",
-        "actual": -0.2
       }
     ]
   }
