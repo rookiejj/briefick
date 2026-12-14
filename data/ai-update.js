@@ -1,32 +1,32 @@
 const UPDATES = [
   {
-    "date": "2026-12-14 07:18 KST",
-    "summary": "다리오 아모데이 타임 올해의 인물 - 안쓰로픽 965억달러 2027 IPO 창구\n안쓰로픽 리스크 레포트 상향 - 재앙적 오정렬 '매우 낮음→낮음' 전환\nAWS 아마존 에르고 공개 - re:Invent 첫 오픈 웨이트 엔지니어링 모델\nCopilot Workspaces 전면 공개 - Planner Agent 자연어 Q&A 월간\n애플 인텔리전스 중국 월간 - iOS 27.3 Siri 제외 공개",
+    "date": "2026-12-14 19:14 KST",
+    "summary": "구글 Gemini 3 Veo-3 통합 월간 - 비디오 생성 멀티모달 오케스트레이션\nOpenAI Astra 보안 샌드박스 - 사이버 위협 모델 Trusted Tester 확대\nxAI Colossus 2 100만 GPU - 테네시 2단계 클러스터 파워온 가이던스\nMistral Codestral 25.12 공개 - Anthropic 코드 벤치마크 경쟁 재점화\nMeta AI Llama 5 가이던스 - 2027 Q1 프론티어 레이스 복귀 신호",
     "entries": [
       {
-        "time": "2026-12-14 07:18 KST",
-        "type": "리더십·거버넌스",
-        "text": "Anthropic. Dario Amodei 12/10 Time 매거진 2026 올해의 인물 선정·Anthropic Risk Report 12/10 업데이트 재앙적 오정렬 리스크 '매우 낮음'에서 '낮음'으로 상향·12/9 Messages API async tools·Managed Agents 공개·에이전트 느린 툴 콜 중에도 지속 작동·12/8 Sonnet 4.6 모델 셀렉터에서 제거·Opus 5.5·Fable 5.2·Mythos 5.2 라이브·암호 공격 금지 Usage Policy 추가가 축. Claude 4.5 Opus·MCP 생태계·Code Guardian·Agentic Workflow·엔터프라이즈 ARR 60억달러·Amazon·Google 공동 파트너십·Trainium 2·TPU v7 확장이 중기 서사, OpenAI·Google 경쟁·AI CAPEX 둔화 공방·연준 매파 서프라이즈·펀딩 밸류 디레이팅 공방·규제 리스크가 반대 서사. 밸류 렌즈로는 Anthropic 965억달러 1차 밸류 forward 리프라이싱 축·세컨더리 2조달러대 접근, 시나리오 렌즈로는 Claude 5 벤치마크·MCP 생태계·S-1 cadence가 Anthropic 리더십 분수령."
-      },
-      {
-        "time": "2026-12-14 07:18 KST",
+        "time": "2026-12-14 19:14 KST",
         "type": "모델 출시",
-        "text": "Amazon AWS. re:Invent 2026 Amazon Ergo 공개·AWS 첫 오픈 웨이트 모델·소프트웨어 엔지니어링·에이전트 워크플로우 특화·Amazon Bedrock Gateway + smart routing 게이티드 프리뷰·EC2 P7-VeraRubin UltraServers EC2 최고 GPU 성능 배포·Trainium 3·Graviton 5·Nova 모델 업데이트가 축. AWS Bedrock·Trainium 생태계·Amazon Q·Nova 모델·Anthropic·Mistral 공동 파트너십·엔터프라이즈 AI 채택이 중기 서사, Azure OpenAI·Google Cloud Vertex·OpenAI·Anthropic 자체 플랫폼 경쟁·AI CAPEX ROIC 공방·Nova 모델 벤치마크 공방이 반대 서사. 밸류 렌즈로는 AMZN forward P/E 32 재검증 축, 시나리오 렌즈로는 Ergo 채택 cadence·P7 Rubin 수주·Bedrock Gateway ARR이 AWS AI 리더십 분수령."
+        "text": "Google DeepMind. Gemini 3 Veo-3 통합 월간 롤아웃·Vertex AI·AI Studio 비디오 생성·멀티모달 오케스트레이션·Jules 코딩 에이전트 Gemini 3 Advanced 업그레이드·Deep Think 추론 상단·12월 Think Fast 저지연 모드 Enterprise 플랜 배포가 축. Gemini 3 Advanced·Veo-3·Imagen 4·Jules·NotebookLM·Google Cloud TPU v7·Trillium 생태계·Google Workspace 20억 유저 침투가 중기 서사, OpenAI Astra 경쟁·Anthropic Claude 5·연준 매파 서프라이즈·AI CAPEX 둔화 공방·EU·중국 규제 리스크가 반대 서사. 밸류 렌즈로는 GOOGL forward P/E 24 재검증 축, 시나리오 렌즈로는 Gemini 3 멀티모달 벤치마크·Veo-3 채택·Jules 생태계 침투가 Google AI 리더십 분수령."
       },
       {
-        "time": "2026-12-14 07:18 KST",
-        "type": "제품 출시",
-        "text": "Microsoft. 12월 Copilot Workspaces 전면 공개·suggested workspaces + usage pattern 메모리 전 사용자 배포·12/1 Planner Agent 자연어 과제 Q&A·Federated Copilot connectors 외부 서비스 콘텐츠 생성·수정·삭제 확장·Ignite 2026 후속 롤아웃이 축. Azure AI Foundry ARR·Copilot UX 통합·GitHub Copilot 월간 활성 1억명·Azure OpenAI Service 수요·Teams·Office Copilot 침투·Planner Agent·Federated connectors가 중기 서사, OpenAI 재조직 공방·AI CAPEX 둔화·Anthropic·Google Cloud 경쟁·연준 매파 서프라이즈·메가캡 바스켓 디레이팅이 반대 서사. 밸류 렌즈로는 MSFT forward P/E 32 재검증 축, 시나리오 렌즈로는 Copilot Workspaces 채택·Planner Agent monetization·Azure AI Foundry ARR이 Microsoft AI 리더십 분수령."
+        "time": "2026-12-14 19:14 KST",
+        "type": "보안·거버넌스",
+        "text": "OpenAI. Astra 보안 샌드박스 재확인·사이버 위협 모델 Trusted Tester 확대·12월 ChatGPT Business 2억명 돌파·Pro Deep Research 50% 속도 개선·GPT-5.3-Codex 기업 코드 베이스 fine-tune 옵션·Agentic Browser Atlas 12월 월간 유저 1.5억·Sora 3 Enterprise 월간 cadence·IPO 시점 2027 Q1 재조정 공방이 축. ChatGPT Business ARR 250억달러·Pro·Enterprise 침투·Sora 3·Atlas 브라우저·GPT-5.3-Codex·Agentic workflows가 중기 서사, Astra 보안 제약·Anthropic Claude 5·Google Gemini 3·AI CAPEX 둔화·Oracle 3,000억달러 집행 공방·IPO 지연이 반대 서사. 밸류 렌즈로는 OpenAI 세컨더리 5,000억달러·ARR 24조달러 forward 리프라이싱 축, 시나리오 렌즈로는 Astra GA·IPO cadence·Sora 3 monetization이 OpenAI 리더십 분수령."
       },
       {
-        "time": "2026-12-14 07:18 KST",
-        "type": "제품 출시",
-        "text": "Apple. Apple Intelligence 중국 본토 12월 월간 롤아웃·iOS 27.3 업데이트 포함·중국 Siri AI 어시스턴트 제외·Visual Intelligence·Image Playground·Writing Tools 중심 배포·China 대표 파트너십 공방·플랫폼 통합 cadence가 축. Apple Intelligence·Private Cloud Compute·M5 Pro·Vision Pro 2·중국 침투·AppleCare·Services ARR 1,000억달러 접근이 중기 서사, Siri AI 지연·OpenAI·Gemini 통합 공방·중국 GPU 수출 규제·Apple Intelligence 채택 공방·연준 매파 서프라이즈가 반대 서사. 밸류 렌즈로는 AAPL forward P/E 30 재검증 축, 시나리오 렌즈로는 중국 Apple Intelligence 채택·iOS 27.3 안정성·Siri AI 2027 출시가 Apple AI 리더십 분수령."
-      },
-      {
-        "time": "2026-12-14 07:18 KST",
+        "time": "2026-12-14 19:14 KST",
         "type": "인프라",
-        "text": "NVIDIA. AWS re:Invent 2026 EC2 P7-VeraRubin UltraServers 배포 확정·EC2 최고 GPU 성능·Rubin GPU 50 PFLOPS NVFP4 inference·Blackwell 10 PFLOPS 대비 5배·Oracle Vera Rubin OCI 다중 GW 확장 2026-10 발표 cadence 유지·NVIDIA 127.97달러 +0.3% 주간 소화·10-Q 지연 서사 심화 중기 변수가 축. Vera Rubin 샘플 출하·Blackwell GB300 램프업·Rubin Ultra 2027 cadence·CUDA 소프트웨어 lock-in·AI 데이터센터 CAPEX 1.5조달러·HBM4 LTA 서사가 중기 서사, 10-Q 지연·AI CAPEX 둔화 공방·AI 재무 순환 공방·커스텀 ASIC 경쟁·중국 리스크·연준 매파 서프라이즈가 반대 서사. 밸류 렌즈로는 NVDA forward P/E 28 재검증 축·메가캡 바스켓 리밸런싱, 시나리오 렌즈로는 Oracle 12/15·NVDA 10-Q·Vera Rubin 양산·FY27 가이던스가 NVIDIA 리더십 분수령."
+        "text": "xAI. Colossus 2 100만 GPU 테네시 2단계 클러스터 파워온 가이던스·2027 Q1 집행 cadence·Grok 4.5 멀티모달 Enterprise 플랜 배포·Memphis 데이터센터 가스터빈 150MW 추가·X Premium 통합 월간 유저 2억명 돌파가 축. Colossus 2·Grok 4.5·Memphis 350MW·X Premium·Tesla Optimus 통합·Robotaxi 데이터 플라이휠·일론 머스크 전략 집중이 중기 서사, 데이터센터 가스터빈 규제·NVIDIA GB300 cadence 공방·Anthropic·OpenAI 경쟁·Memphis 환경 규제·연준 매파 서프라이즈가 반대 서사. 밸류 렌즈로는 xAI 세컨더리 2,000억달러 forward 리프라이싱 축, 시나리오 렌즈로는 Colossus 2 파워온·Grok 4.5 벤치마크·Tesla Optimus 통합이 xAI 리더십 분수령."
+      },
+      {
+        "time": "2026-12-14 19:14 KST",
+        "type": "모델 출시",
+        "text": "Mistral AI. Codestral 25.12 공개·Anthropic Claude Code·OpenAI GPT-5.3-Codex 벤치마크 경쟁 재점화·Le Chat Enterprise 월간 유저 500만·Mistral Large 3 2027 Q1 티저·EU AI Act 1차 가이드라인 수용·프랑스 국영 데이터센터 파트너십 50MW 추가가 축. Codestral·Le Chat·Mistral Large 3·오픈 웨이트·EU 소버린 AI·프랑스 AMR·독일 Deutsche Telekom 파트너십이 중기 서사, OpenAI·Anthropic·Google 경쟁·AI CAPEX 둔화 공방·EU AI Act 리스크·펀딩 밸류 디레이팅 공방이 반대 서사. 밸류 렌즈로는 Mistral AI 230억달러 forward 리프라이싱 축, 시나리오 렌즈로는 Codestral 25.12 채택·Mistral Large 3·EU 소버린 AI 수요가 Mistral 리더십 분수령."
+      },
+      {
+        "time": "2026-12-14 19:14 KST",
+        "type": "전략·로드맵",
+        "text": "Meta AI. Llama 5 가이던스 2027 Q1·프론티어 레이스 복귀 신호·Reality Labs Orion 2027 양산 cadence·Meta Ray-Ban Display 월간 유저 500만·Hyperion 2GW 데이터센터 루이지애나 파워온·Scale AI 148억달러 인수 통합·Alexandr Wang Meta Superintelligence 조직 재편이 축. Llama 5·Orion AR·Hyperion 2GW·Scale AI·Alexandr Wang Superintelligence·Reality Labs·AI 광고 CPM이 중기 서사, Llama 4 벤치마크 피로·Anthropic·OpenAI 경쟁·AI CAPEX ROIC 공방·Reality Labs 적자·연준 매파 서프라이즈가 반대 서사. 밸류 렌즈로는 META forward P/E 24 재검증 축, 시나리오 렌즈로는 Llama 5 벤치마크·Hyperion 파워온·Orion 양산이 Meta AI 리더십 분수령."
       }
     ]
   }
