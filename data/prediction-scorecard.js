@@ -16,8 +16,8 @@ const PREDICTION_SCORECARD = [
         "market": "KR",
         "direction": "up",
         "rationale": "직전 거래일 종가 175,500원 -0.2% 숨고르기 - 오라클 Q2 FY27 OCI 매출 +146% 구글·메타 42억달러 신규 수주로 AI 인프라 CAPEX 지속성 재확인·Micron 12/17 HBM 가이던스 기대·외국인 반도체 바스켓 복귀 공방이 upside 축.",
-        "result": null,
-        "actual": null
+        "result": "miss",
+        "actual": -1.8
       },
       {
         "label": "ORCL",
@@ -25,8 +25,8 @@ const PREDICTION_SCORECARD = [
         "market": "US",
         "direction": "up",
         "rationale": "직전 거래일 종가 100.21달러 +3.1% - 월요일 장 마감 후 Q2 FY27 매출 221억달러 +38%·OCI +146% 컨센 상회·시간외 최대 +6% 서프라이즈 뒤 화요일 정규장 지속성 공방 상단 축.",
-        "result": null,
-        "actual": null
+        "result": "hit",
+        "actual": 1.5
       },
       {
         "label": "MU",
@@ -34,8 +34,8 @@ const PREDICTION_SCORECARD = [
         "market": "US",
         "direction": "up",
         "rationale": "직전 거래일 종가 759.89달러 +0.4% - 12/17 Q1 FY27 실적 D-2 가이던스 매출 615억달러±15억달러·HBM 2027 bit supply 선계약·HBM4 2배 램프업 기대가 upside 축.",
-        "result": null,
-        "actual": null
+        "result": "miss",
+        "actual": -2.3
       }
     ]
   },
@@ -238,3 +238,4 @@ const PREDICTION_SCORECARD = [
     ]
   }
 ];
+채점 완료: 2026-12-15 기준 변경된 항목 있음
