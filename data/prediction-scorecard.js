@@ -7,6 +7,39 @@
 //   miss — 예측 방향 반대 (|actual| ≥ 0.5%)
 const PREDICTION_SCORECARD = [
   {
+    "date": "2026-12-16",
+    "made": "2026-12-16 07:14 KST",
+    "predictions": [
+      {
+        "label": "삼성전자",
+        "ticker": "005930",
+        "market": "KR",
+        "direction": "up",
+        "rationale": "직전 거래일 종가 171,700원 -2.2% - Micron Q1 FY27 12/17 HBM4 가이던스 대기 반등 공방·외국인 반도체 바스켓 재매수 cadence·금융·유통 매도 바스켓 대비 상대 디커플링이 upside 축.",
+        "result": null,
+        "actual": null
+      },
+      {
+        "label": "ORCL",
+        "ticker": "ORCL",
+        "market": "US",
+        "direction": "up",
+        "rationale": "직전 거래일 종가 107.44달러 +9% - OCI 매출 +146%·구글·메타 420억달러 신규 수주 서프라이즈 모멘텀 연장·멀티 클라우드 AI 재편 서사 상단·OpenAI Stargate 커미트먼트 지지가 upside 축.",
+        "result": null,
+        "actual": null
+      },
+      {
+        "label": "MU",
+        "ticker": "MU",
+        "market": "US",
+        "direction": "up",
+        "rationale": "직전 거래일 종가 756.41달러 +2.3% - 12/17 Q1 FY27 가이던스 상향 기대·HBM4 bit supply LTA·NAND ASP 상단 공방·HBM4 2배 램프업·오라클 OCI 신규 수주 420억달러 후방 지지가 upside 축.",
+        "result": null,
+        "actual": null
+      }
+    ]
+  },
+  {
     "date": "2026-12-15",
     "made": "2026-12-15 07:04 KST",
     "predictions": [
@@ -203,39 +236,5 @@ const PREDICTION_SCORECARD = [
         "actual": -2.2
       }
     ]
-  },
-  {
-    "date": "2026-12-03",
-    "made": "2026-12-03 07:35 KST",
-    "predictions": [
-      {
-        "label": "효성중공업",
-        "ticker": "298040",
-        "market": "KR",
-        "direction": "up",
-        "rationale": "2,116,000원 +6.6% 급등 - AI 데이터센터 변압기 수주 가이던스 재점화, LS일렉트릭·일진전기 동반 전력기기 트리오 리더십, 외국인 매수 복귀 cadence가 upside 축.",
-        "result": "hit",
-        "actual": 13.6
-      },
-      {
-        "label": "CJ ENM",
-        "ticker": "035760",
-        "market": "KR",
-        "direction": "up",
-        "rationale": "55,000원 +8.7% 급등 - 엔터·콘텐츠 바스켓 매수 복귀, 피프스시즌·티빙 모멘텀 재점화, 와이지엔터 동반 K-팝 바스켓 매수 cadence가 upside 축.",
-        "result": "miss",
-        "actual": -1.6
-      },
-      {
-        "label": "PWR",
-        "ticker": "PWR",
-        "market": "US",
-        "direction": "up",
-        "rationale": "680.44달러 +4.3% 랠리 - 전력·그리드 바스켓 매수 복귀, AI 데이터센터 전력 수요 레버리지, 美 그리드 노후 대체 CAPEX·원자력 PPA 체결 cadence가 upside 축.",
-        "result": "hit",
-        "actual": 4.2
-      }
-    ]
   }
 ];
-채점 완료: 2026-12-15 기준 변경된 항목 있음
