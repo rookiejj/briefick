@@ -16,8 +16,8 @@ const PREDICTION_SCORECARD = [
         "market": "KR",
         "direction": "up",
         "rationale": "직전 거래일 종가 171,700원 -2.2% - Micron Q1 FY27 12/17 HBM4 가이던스 대기 반등 공방·외국인 반도체 바스켓 재매수 cadence·금융·유통 매도 바스켓 대비 상대 디커플링이 upside 축.",
-        "result": null,
-        "actual": null
+        "result": "hit",
+        "actual": 1.3
       },
       {
         "label": "ORCL",
@@ -25,8 +25,8 @@ const PREDICTION_SCORECARD = [
         "market": "US",
         "direction": "up",
         "rationale": "직전 거래일 종가 107.44달러 +9% - OCI 매출 +146%·구글·메타 420억달러 신규 수주 서프라이즈 모멘텀 연장·멀티 클라우드 AI 재편 서사 상단·OpenAI Stargate 커미트먼트 지지가 upside 축.",
-        "result": null,
-        "actual": null
+        "result": "hit",
+        "actual": 1.4
       },
       {
         "label": "MU",
@@ -34,8 +34,8 @@ const PREDICTION_SCORECARD = [
         "market": "US",
         "direction": "up",
         "rationale": "직전 거래일 종가 756.41달러 +2.3% - 12/17 Q1 FY27 가이던스 상향 기대·HBM4 bit supply LTA·NAND ASP 상단 공방·HBM4 2배 램프업·오라클 OCI 신규 수주 420억달러 후방 지지가 upside 축.",
-        "result": null,
-        "actual": null
+        "result": "hit",
+        "actual": 3.6
       }
     ]
   },
