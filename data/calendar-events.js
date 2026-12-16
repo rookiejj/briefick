@@ -375,30 +375,9 @@ const fixed = [
 
 
 
+
 // === AUTO-EARNINGS (scripts/fetch-earnings-calendar.js 자동 생성 — 손대지 말 것) ===
 const autoEarnings = [
-  {
-    "cat": "earnings",
-    "impact": 2,
-    "title": "Oracle 실적",
-    "date": "2026-12-14",
-    "desc": "실적 발표 예정",
-    "tickers": [
-      "ORCL"
-    ],
-    "src": "auto-earnings"
-  },
-  {
-    "cat": "earnings",
-    "impact": 2,
-    "title": "Heico 실적",
-    "date": "2026-12-15",
-    "desc": "실적 발표 예정",
-    "tickers": [
-      "HEI"
-    ],
-    "src": "auto-earnings"
-  },
   {
     "cat": "earnings",
     "impact": 2,
@@ -858,6 +837,259 @@ const autoEarnings = [
     "desc": "실적 발표 예정",
     "tickers": [
       "012330"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "HD현대중공업 실적",
+    "date": "2027-01-28",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "329180"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "L3Harris 실적",
+    "date": "2027-01-28",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "LHX"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "LG생활건강 실적",
+    "date": "2027-01-28",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "051900"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "LG에너지솔루션 실적",
+    "date": "2027-01-28",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "373220"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "Mastercard 실적",
+    "date": "2027-01-28",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "MA"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "Mobileye 실적",
+    "date": "2027-01-28",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "MBLY"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "OCI홀딩스 실적",
+    "date": "2027-01-28",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "010060"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "Parker Hannifin 실적",
+    "date": "2027-01-28",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "PH"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "POSCO홀딩스 실적",
+    "date": "2027-01-28",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "005490"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "Regeneron 실적",
+    "date": "2027-01-28",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "REGN"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "Trane Tech 실적",
+    "date": "2027-01-28",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "TT"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "대우건설 실적",
+    "date": "2027-01-28",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "047040"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "삼성SDS 실적",
+    "date": "2027-01-28",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "018260"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "현대로템 실적",
+    "date": "2027-01-28",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "064350"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "현대자동차 실적",
+    "date": "2027-01-28",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "005380"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "현대제철 실적",
+    "date": "2027-01-28",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "004020"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "Air Products 실적",
+    "date": "2027-01-29",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "APD"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "American Express 실적",
+    "date": "2027-01-29",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "AXP"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "Chevron 실적",
+    "date": "2027-01-29",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "CVX"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "ExxonMobil 실적",
+    "date": "2027-01-29",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "XOM"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "LG전자 실적",
+    "date": "2027-01-29",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "066570"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "하나금융 실적",
+    "date": "2027-01-29",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "086790"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "현대위아 실적",
+    "date": "2027-01-29",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "011210"
     ],
     "src": "auto-earnings"
   }
