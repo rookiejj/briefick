@@ -7,6 +7,39 @@
 //   miss — 예측 방향 반대 (|actual| ≥ 0.5%)
 const PREDICTION_SCORECARD = [
   {
+    "date": "2026-12-17",
+    "made": "2026-12-17 07:20 KST",
+    "predictions": [
+      {
+        "label": "현대일렉트릭",
+        "ticker": "267260",
+        "market": "KR",
+        "direction": "up",
+        "rationale": "직전 거래일 종가 529,000원 +4.3% - 전력·그리드 상단 레짐·변압기 공급 병목·북미 그리드 CAPEX·AI 데이터센터 전력 후방 수요·美 전력 바스켓(GEV·VRT·DELL) 랠리 동조가 upside 축.",
+        "result": null,
+        "actual": null
+      },
+      {
+        "label": "DELL",
+        "ticker": "DELL",
+        "market": "US",
+        "direction": "up",
+        "rationale": "직전 거래일 종가 315.14달러 +5.6% - AI 서버 바스켓 폭등·FY27 AI 서버 매출 500억달러 가이던스·AI 백로그 430억달러·HPE 메모리 쇼티지 2027 가이던스·OCI 신규 수주 420억달러 후방 지지가 upside 축.",
+        "result": null,
+        "actual": null
+      },
+      {
+        "label": "GEV",
+        "ticker": "GEV",
+        "market": "US",
+        "direction": "up",
+        "rationale": "직전 거래일 종가 757.90달러 +7.3% - AI 전력 바스켓 폭등·가스터빈 LTA cadence·데이터센터 전력 수요 polarity 상단·Vertiv +5.9%·FFIV +7.2% 동조·OCI 신규 수주 420억달러 후방이 upside 축.",
+        "result": null,
+        "actual": null
+      }
+    ]
+  },
+  {
     "date": "2026-12-16",
     "made": "2026-12-16 07:14 KST",
     "predictions": [
@@ -201,39 +234,6 @@ const PREDICTION_SCORECARD = [
         "rationale": "직전 거래일 종가 130.24달러 -6.2% 급락 - 10-Q 공시 지연·material weakness 자인·SEC 조사 보도가 12/10 Q3 FY27 실적 D-2 분수령 전 downside 압력, 연말 리밸런싱이 downside 축.",
         "result": "hit",
         "actual": -5.7
-      }
-    ]
-  },
-  {
-    "date": "2026-12-07",
-    "made": "2026-12-04 07:30 KST",
-    "predictions": [
-      {
-        "label": "HD현대일렉트릭",
-        "ticker": "267260",
-        "market": "KR",
-        "direction": "up",
-        "rationale": "직전 거래일 종가 592,000원 +20.1% 폭등 - 전력기기 바스켓 리더십, AI DC 변압기 수요 분수령, 외국인 5거래일 매수 집중·美 초고압 LTA 공식화·HVDC 해외 수주 가이던스가 upside 축.",
-        "result": "hit",
-        "actual": 4.7
-      },
-      {
-        "label": "PANW",
-        "ticker": "PANW",
-        "market": "US",
-        "direction": "up",
-        "rationale": "직전 거래일 종가 462.52달러 +14.3% 급등 - 사이버보안 바스켓 리더십, Applied Compute 통합 ARR 재평가, 제로트러스트 침투·AI 에이전트 보안 수요가 upside 축.",
-        "result": "hit",
-        "actual": 1
-      },
-      {
-        "label": "BIIB",
-        "ticker": "BIIB",
-        "market": "US",
-        "direction": "down",
-        "rationale": "직전 거래일 종가 308.97달러 +19% 급등 뒤 mean reversion 압력 - 바이오 바스켓 랠리 뒤 차익실현·연말 유동성 공백·알츠하이머 파이프라인 선반영 매물 소화가 downside 축.",
-        "result": "hit",
-        "actual": -2.2
       }
     ]
   }
