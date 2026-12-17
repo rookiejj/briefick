@@ -7,6 +7,39 @@
 //   miss — 예측 방향 반대 (|actual| ≥ 0.5%)
 const PREDICTION_SCORECARD = [
   {
+    "date": "2026-12-21",
+    "made": "2026-12-18 07:14 KST",
+    "predictions": [
+      {
+        "label": "LG전자",
+        "ticker": "066570",
+        "market": "KR",
+        "direction": "up",
+        "rationale": "직전 거래일 종가 161,500원 +7.8% 랠리 - CES 2027 공개 임박·AI 가전·로봇 cadence·2027 AI Home 플랫폼 로드맵·밸류 리레이팅 축이 upside 모멘텀.",
+        "result": null,
+        "actual": null
+      },
+      {
+        "label": "ARM",
+        "ticker": "ARM",
+        "market": "US",
+        "direction": "up",
+        "rationale": "직전 거래일 종가 183달러 +7.1% 신고가 - 커스텀 ASIC 테마 상단·Vera Rubin cadence·Blackwell Ultra 양산·반도체·WFE 바스켓 광범 재매수 연장이 upside 축.",
+        "result": null,
+        "actual": null
+      },
+      {
+        "label": "VRT",
+        "ticker": "VRT",
+        "market": "US",
+        "direction": "up",
+        "rationale": "직전 거래일 종가 189.9달러 +4.9% - AI 데이터센터 액체냉각 침투·Dell FY27 AI 서버 500억달러 레버리지·Oracle OCI 신규 420억달러 수주 후방 지지가 upside 축.",
+        "result": null,
+        "actual": null
+      }
+    ]
+  },
+  {
     "date": "2026-12-17",
     "made": "2026-12-17 07:20 KST",
     "predictions": [
@@ -204,38 +237,4 @@ const PREDICTION_SCORECARD = [
       }
     ]
   },
-  {
-    "date": "2026-12-08",
-    "made": "2026-12-08 07:25 KST",
-    "predictions": [
-      {
-        "label": "삼성전자",
-        "ticker": "005930",
-        "market": "KR",
-        "direction": "up",
-        "rationale": "직전 거래일 종가 185,500원 -1.7% 숨고르기 - 메모리 바스켓 2주 조정 후 mean reversion, 美 Monday Close NVDA -6.2% 전염에도 외국인 매도 완화 cadence, HBM4 LTA·FOMC 12/9~10 통과 기대가 upside 축.",
-        "result": "hit",
-        "actual": 0.8
-      },
-      {
-        "label": "삼성SDS",
-        "ticker": "018260",
-        "market": "KR",
-        "direction": "down",
-        "rationale": "직전 거래일 종가 262,000원 +10.1% 사상 최고 - AI 클라우드 급등 뒤 mean reversion 압력, 연말 리밸런싱·美 데이터센터 CAPEX 공방·VRT -8.8% 전염 가능성이 downside 축.",
-        "result": "miss",
-        "actual": 5.2
-      },
-      {
-        "label": "NVDA",
-        "ticker": "NVDA",
-        "market": "US",
-        "direction": "down",
-        "rationale": "직전 거래일 종가 130.24달러 -6.2% 급락 - 10-Q 공시 지연·material weakness 자인·SEC 조사 보도가 12/10 Q3 FY27 실적 D-2 분수령 전 downside 압력, 연말 리밸런싱이 downside 축.",
-        "result": "hit",
-        "actual": -5.7
-      }
-    ]
-  }
 ];
-채점 완료: 2026-12-17 기준 변경된 항목 있음
