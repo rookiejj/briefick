@@ -16,8 +16,8 @@ const PREDICTION_SCORECARD = [
         "market": "KR",
         "direction": "up",
         "rationale": "직전 거래일 종가 529,000원 +4.3% - 전력·그리드 상단 레짐·변압기 공급 병목·북미 그리드 CAPEX·AI 데이터센터 전력 후방 수요·美 전력 바스켓(GEV·VRT·DELL) 랠리 동조가 upside 축.",
-        "result": null,
-        "actual": null
+        "result": "hit",
+        "actual": 4
       },
       {
         "label": "DELL",
@@ -25,8 +25,8 @@ const PREDICTION_SCORECARD = [
         "market": "US",
         "direction": "up",
         "rationale": "직전 거래일 종가 315.14달러 +5.6% - AI 서버 바스켓 폭등·FY27 AI 서버 매출 500억달러 가이던스·AI 백로그 430억달러·HPE 메모리 쇼티지 2027 가이던스·OCI 신규 수주 420억달러 후방 지지가 upside 축.",
-        "result": null,
-        "actual": null
+        "result": "hit",
+        "actual": 8.2
       },
       {
         "label": "GEV",
@@ -34,8 +34,8 @@ const PREDICTION_SCORECARD = [
         "market": "US",
         "direction": "up",
         "rationale": "직전 거래일 종가 757.90달러 +7.3% - AI 전력 바스켓 폭등·가스터빈 LTA cadence·데이터센터 전력 수요 polarity 상단·Vertiv +5.9%·FFIV +7.2% 동조·OCI 신규 수주 420억달러 후방이 upside 축.",
-        "result": null,
-        "actual": null
+        "result": "hit",
+        "actual": 8.6
       }
     ]
   },
@@ -238,3 +238,4 @@ const PREDICTION_SCORECARD = [
     ]
   }
 ];
+채점 완료: 2026-12-17 기준 변경된 항목 있음
