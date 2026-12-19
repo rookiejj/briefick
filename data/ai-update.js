@@ -1,22 +1,22 @@
 const UPDATES = [
   {
-    "date": "2026-12-18 19:10 KST",
-    "summary": "엔비디아 135달러 -2% 조정 - BofA·웰스파고 하향 소화, Vera Rubin cadence 지지\nAI 데이터센터 되돌림 - DELL -5%·VRT -3% 포지션 재조정 피로\n크립토 바스켓 숨고르기 - ETH 재진입 공방, MSTR 56달러 지지\nOpenAI·Anthropic 엔터프라이즈 경쟁 확대 - MCP 2.0·Codex cadence 분화\nMicrosoft Copilot 에이전트 2.0 - 엔터프라이즈 라이선스 cadence 가속",
+    "date": "2026-12-19 19:10 KST",
+    "summary": "엔비디아 136달러 보합 - 주말 레벨링, Vera Rubin cadence 공방 지속\nOpenAI Codex·Anthropic Claude 엔터프라이즈 침투 cadence 분화\nMeta Llama 4.5 공개 임박 - 멀티모달 추론 벤치마크 재점검\nxAI Grok 5 티저 - X 에이전트 통합·실시간 검색 cadence 가속\n다음 주 크리스마스 - AI 플랫폼 2027 로드맵·OCI 수주 후속 cadence 공방",
     "entries": [
       {
-        "time": "2026-12-18 19:10 KST",
-        "type": "인프라",
-        "text": "NVIDIA·Vera Rubin·GPU 캐파. AI 가속기 바스켓 되돌림·NVDA 134.95달러 -2%·BofA·웰스파고 엔비디아 하향 소화·Blackwell Ultra 양산·Vera Rubin cadence 유지·Micron Q1 FY27 CAPEX 500억달러 가이던스 상향 소화·HBM4 LTA·AI 추론 수요 폭증·연준 매파(4.00~4.25%) 뒤 하이퍼스케일러 CAPEX 가이던스 유지·커스텀 ASIC 분화(TPU v7·MTIA 2·Trainium 3)·연말 리밸런싱이 축. Vera Rubin cadence·Blackwell Ultra 양산·HBM4 LTA·AI 데이터센터 CAPEX·AI 추론 수요 폭증·커스텀 ASIC 분화·TPU v7 트레이닝·MTIA 2 침투·Trainium 3 cadence가 중기 서사, BofA·웰스파고 하향 소화·커스텀 ASIC 분화·AI CAPEX ROIC 공방·Micron CAPEX 부담·연준 매파 기조·Nscale 파이낸싱 균열·연말 리밸런싱이 반대 서사. 밸류 렌즈로는 NVDA forward P/E 25 재검증 축, 플로우 렌즈로는 AI 가속기 바스켓 포지션 재조정 축, 시나리오 렌즈로는 Vera Rubin cadence·HBM4 램프업·커스텀 ASIC 분화가 AI 가속기 리더십 분수령."
+        "time": "2026-12-19 19:10 KST",
+        "type": "모델 출시 예정",
+        "text": "Meta·Llama 4.5·멀티모달 추론. Meta Llama 4.5 공개 임박·멀티모달 추론 벤치마크 재점검·Vision·Audio·에이전트 cadence 통합·오픈웨이트 라이선스 확대·Hugging Face 통합·엔터프라이즈 침투·Microsoft Azure AI Foundry 호스팅·AWS Bedrock Managed Agents 라이선스가 축. Llama 4.5 멀티모달·오픈웨이트·Meta AI 어시스턴트 ARPU·Microsoft·AWS 라이선스 침투·엔터프라이즈 Fabric 통합·추론 성능 벤치마크·메타 AI 데이터센터 CAPEX·Reality Labs 통합 cadence가 중기 서사, 오픈웨이트 상업화 공방·엔터프라이즈 라이선스 vs 폐쇄 모델 경쟁·연준 매파 기조·AI CAPEX ROIC 공방·연말 리밸런싱이 반대 서사. 밸류 렌즈로는 Meta forward P/E 22·AI 기여 ARPU 리프라이싱 축, 플로우 렌즈로는 오픈웨이트 모델 생태계 침투 축, 시나리오 렌즈로는 Llama 4.5·멀티모달·엔터프라이즈 Fabric cadence가 Meta AI 리더십 분수령."
       },
       {
-        "time": "2026-12-18 19:10 KST",
-        "type": "모델 출시",
-        "text": "OpenAI·Anthropic·엔터프라이즈 경쟁. GPT-5.3 Codex vs Claude Opus 4.8 duel 연장·OpenAI Codex 에이전트 코딩 성능 상향·Anthropic Claude Managed Agents for Amazon Bedrock preview·Model Context Protocol 2.0 베타 엔터프라이즈 라이선스 cadence·Microsoft Copilot 에이전트 2.0·Google Gemini 3·OpenAI Dev Day cadence·Anthropic $100B Nvidia·Microsoft 커미트먼트·엔터프라이즈 Pro 라이선스 침투가 축. Claude Opus 4.8·GPT-5.3 Codex·Gemini 3·Copilot 에이전트 2.0·MCP 2.0·Bedrock Managed Agents·엔터프라이즈 Pro·Agentic Workflow·멀티 클라우드 채택이 중기 서사, OpenAI vs Anthropic 가격 경쟁·커스텀 ASIC 분화·엔터프라이즈 SaaS 바스켓 디레이팅·연준 매파 기조·세컨더리 밸류 디레이팅 공방이 반대 서사. 밸류 렌즈로는 Anthropic 세컨더리 3,500억달러·OpenAI 세컨더리 1.1조달러 forward 리프라이싱 축, 플로우 렌즈로는 엔터프라이즈 Pro 라이선스 침투 축, 시나리오 렌즈로는 Claude Opus 4.8·GPT-5.3 Codex·MCP 2.0·Bedrock Managed Agents·Copilot 2.0 cadence가 모델 리더십 분수령."
+        "time": "2026-12-19 19:10 KST",
+        "type": "모델 출시 예정",
+        "text": "xAI·Grok 5·X 통합. xAI Grok 5 티저·X 에이전트 통합·실시간 검색 cadence 가속·Memphis Colossus 2 트레이닝 cluster·NVIDIA 100K H200 cluster·Elon Musk CEO 선언·Tesla Robotaxi 추론 스택·X Premium+ 번들링·Diamond 라이선스 ARPU 상향이 축. Grok 5·X 에이전트·실시간 검색·Colossus 2·Robotaxi 추론·X Premium+·Diamond 라이선스·엔터프라이즈 침투 cadence가 중기 서사, xAI 트레이닝 데이터 공방·X 콘텐츠 품질·연준 매파 기조·AI CAPEX ROIC 공방·세컨더리 밸류 디레이팅 공방이 반대 서사. 밸류 렌즈로는 xAI 세컨더리 2,000억달러 forward 리프라이싱 축, 플로우 렌즈로는 X Premium+ 번들링 ARPU 축, 시나리오 렌즈로는 Grok 5·Colossus 2·Robotaxi 추론 cadence가 xAI 리더십 분수령."
       },
       {
-        "time": "2026-12-18 19:10 KST",
+        "time": "2026-12-19 19:10 KST",
         "type": "플랫폼",
-        "text": "Microsoft·Google·AWS. 하이퍼스케일러 AI 플랫폼 경쟁·Microsoft Copilot 에이전트 2.0·Google Cloud TPU v7 트레이닝 파트너십·AWS Bedrock Managed Agents preview·AI 에이전트 라이선스 ARPU 상향·엔터프라이즈 Pro 침투·멀티 클라우드 Fabric·AI 개발자 플랫폼 cadence·연준 매파 뒤 플랫폼 바스켓 분화·OCI 신규 420억달러 수주 후방 레버리지가 축. Copilot 에이전트 2.0·TPU v7·Bedrock Managed Agents·AI 에이전트 ARPU·엔터프라이즈 Pro·멀티 클라우드 Fabric·AI 개발자 플랫폼·OCI 신규 420억달러가 중기 서사, AI CAPEX ROIC 공방·Nscale 파이낸싱 균열·엔터프라이즈 SaaS 디레이팅·연준 매파 기조·커스텀 ASIC 분화가 반대 서사. 밸류 렌즈로는 MSFT forward P/E 32·GOOGL 22·AMZN 35 재검증 축, 플로우 렌즈로는 하이퍼스케일러 AI 플랫폼 바스켓 광범 재매수 축, 시나리오 렌즈로는 Copilot 2.0·TPU v7·Bedrock Managed Agents·멀티 클라우드 Fabric cadence가 하이퍼스케일러 AI 플랫폼 리더십 분수령."
+        "text": "OpenAI·Anthropic·엔터프라이즈 침투. Codex vs Claude Opus 4.8 엔터프라이즈 침투 cadence 분화·OpenAI Codex ARR 가이던스 상향·Anthropic Claude Managed Agents for Amazon Bedrock preview·MCP 2.0 베타·Google Gemini 3·Microsoft Copilot 에이전트 2.0·엔터프라이즈 Pro 라이선스 침투·다음 주 Dev Day 2027 티저 로드맵이 축. Codex ARR·Claude Opus 4.8 엔터프라이즈·MCP 2.0·Bedrock Managed Agents·Copilot 에이전트 2.0·Gemini 3·엔터프라이즈 Pro·Dev Day 2027 로드맵이 중기 서사, OpenAI vs Anthropic 가격 경쟁·커스텀 ASIC 분화·엔터프라이즈 SaaS 디레이팅·연준 매파 기조·세컨더리 밸류 디레이팅 공방이 반대 서사. 밸류 렌즈로는 OpenAI 세컨더리 1.1조달러·Anthropic 3,500억달러 forward 리프라이싱 축, 플로우 렌즈로는 엔터프라이즈 Pro 라이선스 침투 축, 시나리오 렌즈로는 Dev Day 2027·Claude Opus 4.8·MCP 2.0·Bedrock Managed Agents cadence가 엔터프라이즈 AI 리더십 분수령."
       }
     ]
   }
