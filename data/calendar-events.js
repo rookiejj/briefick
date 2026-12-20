@@ -379,19 +379,9 @@ const fixed = [
 
 
 
+
 // === AUTO-EARNINGS (scripts/fetch-earnings-calendar.js 자동 생성 — 손대지 말 것) ===
 const autoEarnings = [
-  {
-    "cat": "earnings",
-    "impact": 2,
-    "title": "Micron 실적",
-    "date": "2026-12-17",
-    "desc": "실적 발표 예정",
-    "tickers": [
-      "MU"
-    ],
-    "src": "auto-earnings"
-  },
   {
     "cat": "earnings",
     "impact": 2,
@@ -945,17 +935,6 @@ const autoEarnings = [
   {
     "cat": "earnings",
     "impact": 2,
-    "title": "Regeneron 실적",
-    "date": "2027-01-28",
-    "desc": "실적 발표 예정",
-    "tickers": [
-      "REGN"
-    ],
-    "src": "auto-earnings"
-  },
-  {
-    "cat": "earnings",
-    "impact": 2,
     "title": "Trane Tech 실적",
     "date": "2027-01-28",
     "desc": "실적 발표 예정",
@@ -1077,6 +1056,17 @@ const autoEarnings = [
   {
     "cat": "earnings",
     "impact": 2,
+    "title": "Regeneron 실적",
+    "date": "2027-01-29",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "REGN"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
     "title": "하나금융 실적",
     "date": "2027-01-29",
     "desc": "실적 발표 예정",
@@ -1093,6 +1083,259 @@ const autoEarnings = [
     "desc": "실적 발표 예정",
     "tickers": [
       "011210"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "Palantir 실적",
+    "date": "2027-02-01",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "PLTR"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "AMD 실적",
+    "date": "2027-02-02",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "AMD"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "AMETEK 실적",
+    "date": "2027-02-02",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "AME"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "Chipotle 실적",
+    "date": "2027-02-02",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "CMG"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "Eaton 실적",
+    "date": "2027-02-02",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "ETN"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "Emerson Elec 실적",
+    "date": "2027-02-02",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "EMR"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "Enphase 실적",
+    "date": "2027-02-02",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "ENPH"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "Hubbell 실적",
+    "date": "2027-02-02",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "HUBB"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "Merck 실적",
+    "date": "2027-02-02",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "MRK"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "PayPal 실적",
+    "date": "2027-02-02",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "PYPL"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "Pentair 실적",
+    "date": "2027-02-02",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "PNR"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "TransDigm 실적",
+    "date": "2027-02-02",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "TDG"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "삼성SDI 실적",
+    "date": "2027-02-02",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "006400"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "한온시스템 실적",
+    "date": "2027-02-02",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "018880"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "AbbVie 실적",
+    "date": "2027-02-03",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "ABBV"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "Alphabet 실적",
+    "date": "2027-02-03",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "GOOGL"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "Eli Lilly 실적",
+    "date": "2027-02-03",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "LLY"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "Johnson Controls 실적",
+    "date": "2027-02-03",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "JCI"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "Lennox Intl 실적",
+    "date": "2027-02-03",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "LII"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "Modine 실적",
+    "date": "2027-02-03",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "MOD"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "Novo Nordisk 실적",
+    "date": "2027-02-03",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "NVO"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "Uber 실적",
+    "date": "2027-02-03",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "UBER"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "한화오션 실적",
+    "date": "2027-02-03",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "042660"
     ],
     "src": "auto-earnings"
   }
