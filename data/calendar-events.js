@@ -333,6 +333,9 @@ const fixed = [
   { cat:'macro', impact:1, title:'미국 10월 S&P/Case-Shiller 주택가격 지수', date:'2026-12-29', desc:'20대 대도시 주택가격 YoY·주거 비용 CPI 선행' },
   { cat:'macro', impact:2, title:'미국 11월 잠정주택판매·시카고 PMI', date:'2026-12-30', desc:'잠정주택판매 pending home sales·시카고 지역 PMI·연말 경제 활동' },
   { cat:'macro', impact:2, title:'중국 12월 공식 제조업·비제조업 PMI', date:'2026-12-31', desc:'국가통계국 공식 PMI·중국 Q4 경기·춘절 전 활동 지표' },
+  { cat:'policy', impact:3, title:'미국·한국 증시 휴장 (신정)', date:'2027-01-01', desc:'NYSE·나스닥·KRX 전면 휴장·2027 새해 첫 날' },
+  { cat:'conf', impact:3, title:'CES 2027 개막 (라스베이거스)', date:'2027-01-06', desc:'Samsung·LG·Hyundai·NVIDIA 키노트·AI Home·SDV·로봇 공개 윈도우·2027 가전·모빌리티 로드맵 분수령' },
+  { cat:'conf', impact:2, title:'CES 2027 마감', date:'2027-01-09', desc:'CES 2027 폐막·AI·반도체·자동차 신제품 roundup' },
 ];
 
 // 외부에서 접근할 변수명 (다른 update.js와 일관성)
