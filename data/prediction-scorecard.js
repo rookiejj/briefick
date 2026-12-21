@@ -16,8 +16,8 @@ const PREDICTION_SCORECARD = [
         "market": "KR",
         "direction": "up",
         "rationale": "직전 거래일 종가 161,500원 +7.8% 랠리 - CES 2027 공개 임박·AI 가전·로봇 cadence·2027 AI Home 플랫폼 로드맵·밸류 리레이팅 축이 upside 모멘텀.",
-        "result": null,
-        "actual": null
+        "result": "hit",
+        "actual": 0.1
       },
       {
         "label": "ARM",
@@ -25,8 +25,8 @@ const PREDICTION_SCORECARD = [
         "market": "US",
         "direction": "up",
         "rationale": "직전 거래일 종가 183달러 +7.1% 신고가 - 커스텀 ASIC 테마 상단·Vera Rubin cadence·Blackwell Ultra 양산·반도체·WFE 바스켓 광범 재매수 연장이 upside 축.",
-        "result": null,
-        "actual": null
+        "result": "hit",
+        "actual": 1.4
       },
       {
         "label": "VRT",
@@ -34,8 +34,8 @@ const PREDICTION_SCORECARD = [
         "market": "US",
         "direction": "up",
         "rationale": "직전 거래일 종가 189.9달러 +4.9% - AI 데이터센터 액체냉각 침투·Dell FY27 AI 서버 500억달러 레버리지·Oracle OCI 신규 420억달러 수주 후방 지지가 upside 축.",
-        "result": null,
-        "actual": null
+        "result": "hit",
+        "actual": 0.8
       }
     ]
   },
@@ -236,5 +236,6 @@ const PREDICTION_SCORECARD = [
         "actual": 9.6
       }
     ]
-  },
+  }
 ];
+채점 완료: 2026-12-21 기준 변경된 항목 있음
