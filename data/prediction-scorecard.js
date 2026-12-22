@@ -7,6 +7,39 @@
 //   miss — 예측 방향 반대 (|actual| ≥ 0.5%)
 const PREDICTION_SCORECARD = [
   {
+    "date": "2026-12-22",
+    "made": "2026-12-22 19:30 KST",
+    "predictions": [
+      {
+        "label": "한국항공우주",
+        "ticker": "047810",
+        "market": "KR",
+        "direction": "up",
+        "rationale": "장중 108,000원 +8.4% 급등 - 방산 바스켓 외국인 매수 집중·KF-21 수출 가시성·FA-50M·사우디 PGM cadence 상단 지속이 upside 축.",
+        "result": null,
+        "actual": null
+      },
+      {
+        "label": "SK하이닉스",
+        "ticker": "000660",
+        "market": "KR",
+        "direction": "up",
+        "rationale": "장중 1,195,000원 -4.2% 약세 - 메모리 바스켓 연말 리밸런싱·HBM4 LTA·Vera Rubin cadence 복귀 공방이 과매도 반등 축.",
+        "result": null,
+        "actual": null
+      },
+      {
+        "label": "NET",
+        "ticker": "NET",
+        "market": "US",
+        "direction": "down",
+        "rationale": "장중 398달러 +6.2% 랠리 확장 - AI 에지 바스켓 상단 과매수·forward P/E 85·연말 리밸런싱 뒤 되돌림 공방이 downside 축.",
+        "result": null,
+        "actual": null
+      }
+    ]
+  },
+  {
     "date": "2026-12-21",
     "made": "2026-12-18 07:14 KST",
     "predictions": [
@@ -203,39 +236,5 @@ const PREDICTION_SCORECARD = [
         "actual": 2.1
       }
     ]
-  },
-  {
-    "date": "2026-12-09",
-    "made": "2026-12-09 07:22 KST",
-    "predictions": [
-      {
-        "label": "SK하이닉스",
-        "ticker": "000660",
-        "market": "KR",
-        "direction": "up",
-        "rationale": "직전 거래일 종가 1,270,000원 +2.9% - 외국인 코스피 4거래일 연속 순매수·HBM4 LTA cadence·FOMC 12/10 D-1 리스크온·美 메가캡 overnight 복원이 upside 축.",
-        "result": "miss",
-        "actual": -2
-      },
-      {
-        "label": "ORCL",
-        "ticker": "ORCL",
-        "market": "US",
-        "direction": "up",
-        "rationale": "직전 거래일 종가 96.60달러 +1.9% - 12/9 Q2 FY27 분기 실적 D-데이 OCI ARR cadence·Stargate 3,000억달러 커미트먼트·메가캡 바스켓 복원 동행이 upside 축.",
-        "result": "hit",
-        "actual": 2.5
-      },
-      {
-        "label": "FTNT",
-        "ticker": "FTNT",
-        "market": "US",
-        "direction": "down",
-        "rationale": "직전 거래일 종가 182.21달러 +8.2% 급반등 - 전날 사이버보안 바스켓 디레이팅 되돌림 폭 과대, FOMC D-1 변동성·연말 리밸런싱이 mean reversion downside 축.",
-        "result": "miss",
-        "actual": 9.6
-      }
-    ]
   }
 ];
-채점 완료: 2026-12-21 기준 변경된 항목 있음
