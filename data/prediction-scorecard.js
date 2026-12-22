@@ -7,6 +7,39 @@
 //   miss — 예측 방향 반대 (|actual| ≥ 0.5%)
 const PREDICTION_SCORECARD = [
   {
+    "date": "2026-12-23",
+    "made": "2026-12-23 07:25 KST",
+    "predictions": [
+      {
+        "label": "한국항공우주",
+        "ticker": "047810",
+        "market": "KR",
+        "direction": "up",
+        "rationale": "직전 거래일 종가 106,500원 +6.9% 랠리 2일차 - 방산·우주 바스켓 외국인 집중 streak·KF-21 수출·사우디 PGM·美 Navy 300척 cadence 상단이 upside 모멘텀.",
+        "result": null,
+        "actual": null
+      },
+      {
+        "label": "삼성SDI",
+        "ticker": "006400",
+        "market": "KR",
+        "direction": "up",
+        "rationale": "직전 거래일 종가 441,000원 -6.2% 약세 2일차 - 2차전지 바스켓 되돌림 뒤 과매도 반등·46파이·BMW 2027 LTA 중기 축이 upside 반전 축.",
+        "result": null,
+        "actual": null
+      },
+      {
+        "label": "AMAT",
+        "ticker": "AMAT",
+        "market": "US",
+        "direction": "up",
+        "rationale": "직전 거래일 종가 294.5달러 -7.3% 폭락 - WFE 바스켓 매도 집중 뒤 과매도·HBM4·EUV 수주·2027 CAPEX 상단 중기 축이 upside 반전 축.",
+        "result": null,
+        "actual": null
+      }
+    ]
+  },
+  {
     "date": "2026-12-22",
     "made": "2026-12-22 19:30 KST",
     "predictions": [
@@ -16,8 +49,8 @@ const PREDICTION_SCORECARD = [
         "market": "KR",
         "direction": "up",
         "rationale": "장중 108,000원 +8.4% 급등 - 방산 바스켓 외국인 매수 집중·KF-21 수출 가시성·FA-50M·사우디 PGM cadence 상단 지속이 upside 축.",
-        "result": null,
-        "actual": null
+        "result": "hit",
+        "actual": 6.9
       },
       {
         "label": "SK하이닉스",
@@ -25,8 +58,8 @@ const PREDICTION_SCORECARD = [
         "market": "KR",
         "direction": "up",
         "rationale": "장중 1,195,000원 -4.2% 약세 - 메모리 바스켓 연말 리밸런싱·HBM4 LTA·Vera Rubin cadence 복귀 공방이 과매도 반등 축.",
-        "result": null,
-        "actual": null
+        "result": "miss",
+        "actual": -5.2
       },
       {
         "label": "NET",
@@ -34,8 +67,8 @@ const PREDICTION_SCORECARD = [
         "market": "US",
         "direction": "down",
         "rationale": "장중 398달러 +6.2% 랠리 확장 - AI 에지 바스켓 상단 과매수·forward P/E 85·연말 리밸런싱 뒤 되돌림 공방이 downside 축.",
-        "result": null,
-        "actual": null
+        "result": "hit",
+        "actual": -2
       }
     ]
   },
@@ -203,38 +236,6 @@ const PREDICTION_SCORECARD = [
         "actual": 2.2
       }
     ]
-  },
-  {
-    "date": "2026-12-10",
-    "made": "2026-12-10 07:25 KST",
-    "predictions": [
-      {
-        "label": "삼성전자",
-        "ticker": "005930",
-        "market": "KR",
-        "direction": "up",
-        "rationale": "직전 거래일 종가 182,400원 -2.5% - 메모리 바스켓 3거래일 조정 소진, HBM4 LTA·DDR5 상단 가이던스·Micron Q1 FY26 실적 D-1 기대·외국인 저점 매수 복귀가 upside 축.",
-        "result": "hit",
-        "actual": 2.5
-      },
-      {
-        "label": "COIN",
-        "ticker": "COIN",
-        "market": "US",
-        "direction": "up",
-        "rationale": "직전 거래일 종가 107.63달러 +0.2% - 비트코인 50,069달러 +5.9% 5만달러 돌파·크립토 바스켓 리스크온 전염·spot ETF 월간 유입 재점화·거래대금·스테이킹 ARR 레버리지가 upside 축.",
-        "result": "miss",
-        "actual": -4.3
-      },
-      {
-        "label": "삼성바이오로직스",
-        "ticker": "207940",
-        "market": "KR",
-        "direction": "up",
-        "rationale": "직전 거래일 종가 1,430,000원 +4.8% - CDMO 수주 cadence 가속·4공장 가동률 상향·5공장 램프업 가이던스·바이오시밀러 신규 승인·외국인 바이오 바스켓 매수 복귀가 upside 축.",
-        "result": "hit",
-        "actual": 2.1
-      }
-    ]
   }
 ];
+채점 완료: 2026-12-22 기준 변경된 항목 있음
