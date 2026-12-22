@@ -99,7 +99,7 @@ const data = [
       },
       {
         "nm": "Databricks",
-        "rs": "$190B 밸류 - Coatue 리드 50억달러 전략 라운드 뒤 ARR 70억달러+·YoY 80%+·2027 IPO 창구 접근",
+        "rs": "1,900억달러 밸류 유지 - ARR 70억달러·엔터프라이즈 AI·SaaS 침투 cadence·2027 IPO 창구 접근",
         "ipo": "2027 후보",
         "val": "$190B",
         "round": "50억달러 전략 라운드 (2026-08)·Coatue 리드·2027년 이후 IPO",
@@ -169,7 +169,7 @@ const data = [
       },
       {
         "nm": "Anduril",
-        "rs": "610억달러 밸류 유지 - 5월 50억달러 라운드 뒤 2배 스텝업·CCA 수주·Pentagon FY27 CAPEX·Lattice OS 침투 가속",
+        "rs": "610억달러 밸류 유지 - 英 Apache 무인 wingman·Pentagon FY27 CAPEX·Lattice OS 침투 가속",
         "ipo": "단기 아닐(Luckey)",
         "val": "$61B",
         "round": "50억달러 라운드 (2026-05)",
