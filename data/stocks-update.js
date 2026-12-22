@@ -1,31 +1,31 @@
 const updates = [
   {
-    "date": "2026-12-21 19:05 KST",
-    "summary": "나스닥 24,888 +5.5% - Mag7 리더십 복귀 교정 탈출 재점화\n엔비디아 141달러 +2.5% - Vera Rubin cadence 2027 CAPEX 재검증\n팔란티어·테슬라 +4%대 - 성장 바스켓 산타랠리 공방 재점화\n마이크론 HBM4 매진 Q2 마진 숨고르기 - 메모리 피크아웃 공방\n12/24 단축·12/25 휴장 - 연말 포지션 재조정 분수령",
+    "date": "2026-12-22 19:10 KST",
+    "summary": "Detroit 3 자동차 급등 - GM·STLA·Ford 동반 랠리 CAFE 완화 공방\nAST SpaceMobile 32.8달러 +16.7% - 위성·D2D 바스켓 상단\n리비안 13.9달러 +10.3% - D2 자율주행 레퍼런스·Uber 2028 파트너십\nVistra·NET +6%대 - AI 데이터센터 전력·에지 바스켓 재점화\n크립토 채굴주 급락 - MARA·CLSK 비트코인 공방 재부각",
     "changes": [
       {
-        "time": "2026-12-21 19:05 KST",
-        "type": "Mag7 - Vera Rubin cadence 2027 CAPEX 재검증",
+        "time": "2026-12-22 19:10 KST",
+        "type": "자동차 - Detroit 3 CAFE 완화·EV 재점화 랠리",
+        "sector": "자동차·모빌리티",
+        "detail": "General Motors(GM)·Stellantis(STLA)·Ford(F)·Rivian(RIVN). 91.4달러·3.09달러·12.5달러·13.86달러 (장중 기준) - Detroit 3 랠리 (+7.4%·+7.7%·+5.4%·+10.3%)·CAFE 기준 완화 공방·美 하이브리드 판매 호조·EV 바스켓 재점화·IRA 세액공제 유지 레짐·리비안 D2 자율주행 레퍼런스·Uber 2028 쉐어링 파트너십·Brampton 공장 재가동 cadence가 축. CAFE 완화·美 하이브리드 판매·EV 재점화·Uber 파트너십·D2 자율주행·2027 EV 라인업·IRA 유지가 중기 서사, EV 수요 피크아웃 공방·중국 EV 점유율 압박·연준 매파·연말 리밸런싱·강달러 환율이 반대 서사. 밸류 렌즈로는 GM forward P/E 7·Ford 9·STLA 5·RIVN EV/Sales 1.5 재검증 축, 플로우 렌즈로는 자동차 바스켓 재매수 축, 시나리오 렌즈로는 CAFE 완화·D2 자율주행·Uber 2028 cadence가 자동차 리더십 분수령."
+      },
+      {
+        "time": "2026-12-22 19:10 KST",
+        "type": "우주 - D2D·위성 바스켓 AST 리더십",
+        "sector": "우주",
+        "detail": "AST SpaceMobile(ASTS)·Rocket Lab(RKLB)·Planet Labs(PL)·BlackSky(BKSY). 32.83달러·61.12달러·14.14달러·19.8달러 (장중 기준) - 위성·D2D 바스켓 상단 (+16.7%·+2.0%·+6.9%·+7.0%)·T-Mobile 상업 서비스 2027 로드맵·FirstNet 테스트 cadence·Planet 위성 영상 SaaS·BlackSky 국방 영상 수주·Rocket Lab Neutron·SDA 수주·우주 섹터 자금 재평가·우주 CAPEX 상단이 축. T-Mobile D2D·FirstNet·위성 영상 SaaS·국방 영상 수주·Neutron·SDA 수주·2027 우주 CAPEX·LEO 네트워크 cadence가 중기 서사, D2D 상용화 지연·연준 매파·우주 CAPEX 공방·연말 리밸런싱이 반대 서사. 밸류 렌즈로는 ASTS EV/Sales 20·RKLB 25·PL 8·BKSY 5 재검증 축, 플로우 렌즈로는 우주 바스켓 재매수 축, 시나리오 렌즈로는 D2D 상용·Neutron·위성 영상 cadence가 우주 리더십 분수령."
+      },
+      {
+        "time": "2026-12-22 19:10 KST",
+        "type": "AI 전력·에지 - Vistra·NET 바스켓 재점화",
         "sector": "AI 플랫폼",
-        "detail": "NVIDIA(NVDA)·Microsoft(MSFT)·Alphabet(GOOGL)·Meta(META). 141달러 +2.5%·452달러 +2.9%·282달러 +0.9%·712달러 +1.2% - Mag7 리더십 복귀·Vera Rubin cadence·2027 CAPEX 상단·HBM4 공급 규율·AI 데이터센터 수요·Mag7 2027 가이던스 공방·에비디아 블랙웰·룰빈 전환·메타 라마4 양산·MSFT Azure 수주 cadence·구글 Gemini 2.5 상용화·연말 리밸런싱 뒤 Mag7 재매수가 축. Vera Rubin·Mag7 2027 가이던스·AI CAPEX ROIC·에비디아 블랙웰·룰빈 전환·메타 라마4·MSFT Azure·구글 Gemini 2.5 cadence가 중기 서사, 메모리 피크아웃 공방·연준 매파·AI CAPEX 공방·연말 리밸런싱·VIX 저점 뒤 리버설 공방이 반대 서사. 밸류 렌즈로는 NVDA forward P/E 30·MSFT 32·GOOGL 22·META 25 재검증 축, 플로우 렌즈로는 Mag7 바스켓 재매수 축, 시나리오 렌즈로는 Vera Rubin·Mag7 가이던스·2027 CAPEX cadence가 Mag7 리더십 분수령."
+        "detail": "Vistra(VST)·Cloudflare(NET)·Constellation(CEG)·Vertiv(VRT). 148.9달러·398달러·280.7달러·195달러 (장중 기준) - AI 전력·에지 바스켓 재점화 (+6.5%·+6.2%·+2.6%·+1.7%)·AI 데이터센터 PPA 수요·원전·전력 재점화·Workers AI·Zero Trust ARR cadence·냉각·전력 CAPEX 상단·2027 데이터센터 CAPEX 재검증·Mag7 리더십 공명이 축. AI 데이터센터 PPA 수요·원전·전력·Workers AI·Zero Trust ARR·냉각·전력 CAPEX·2027 데이터센터 CAPEX cadence가 중기 서사, AI CAPEX ROIC 공방·연준 매파·연말 리밸런싱·전력 CAPEX 공방이 반대 서사. 밸류 렌즈로는 VST forward P/E 25·NET 85·CEG 25·VRT 35 재검증 축, 플로우 렌즈로는 AI 전력·에지 바스켓 재매수 축, 시나리오 렌즈로는 데이터센터 PPA·Workers AI·냉각 CAPEX cadence가 AI 인프라 리더십 분수령."
       },
       {
-        "time": "2026-12-21 19:05 KST",
-        "type": "성장 바스켓 - 팔란티어·테슬라 산타랠리 공방",
-        "sector": "AI 플랫폼",
-        "detail": "Palantir(PLTR)·Tesla(TSLA)·AMD·Broadcom(AVGO). 204달러 +4.9%·393달러 +4.6%·512달러 +1.1%·391달러 +0.5% - 성장 바스켓 산타랠리 공방 재점화·팔란티어 美 국방·상업 AI 수주 cadence·테슬라 FSD v13·로보택시·사이버트럭 램프·AMD MI350 데이터센터·Broadcom VMware 통합·연말 리밸런싱 뒤 Mag7·성장 바스켓 복귀·VIX 10월말 이후 저점·연고점 재탈환 공방이 축. 팔란티어 美 국방 수주·상업 AIP·테슬라 FSD v13·로보택시·AMD MI350·Broadcom VMware·2027 CAPEX cadence가 중기 서사, 성장 밸류 디레이팅 공방·연준 매파·AI CAPEX ROIC·연말 리밸런싱·레버리지 공방이 반대 서사. 밸류 렌즈로는 PLTR forward P/E 180·TSLA 90·AMD 40·AVGO 35 재검증 축, 플로우 렌즈로는 성장 바스켓 산타랠리 재매수 축, 시나리오 렌즈로는 팔란티어 수주·FSD v13·MI350 cadence가 성장 리더십 분수령."
-      },
-      {
-        "time": "2026-12-21 19:05 KST",
-        "type": "메모리 반도체 - 마이크론 HBM4 매진 Q2 마진 숨고르기",
-        "sector": "반도체",
-        "detail": "Micron(MU)·Western Digital·Marvell(MRVL). 마이크론 fiscal Q1 뒤 HBM4 2027 공급 완판 가이던스·Q2 gross margin 가이던스 숨고르기·메모리 바스켓 피크아웃 공방·DRAM·NAND ASP 유지·Marvell OCI 수주 후속 cadence·엔비디아 Vera Rubin cadence·2027 CAPEX 상단·연준 매파 기조(4.00~4.25%) 뒤 밸류 디레이팅 공방·메모리 리레이팅 지속이 축. HBM4 공급 규율·Vera Rubin·DRAM·NAND ASP 유지·2027 CAPEX 상단·AI 데이터센터 수요·OCI 수주 후속이 중기 서사, 메모리 피크아웃 공방·연준 매파·AI CAPEX ROIC·Nscale 파이낸싱 균열·연말 리밸런싱이 반대 서사. 밸류 렌즈로는 Micron forward P/E 12·Marvell 25 재검증 축, 플로우 렌즈로는 메모리 바스켓 되돌림 축, 시나리오 렌즈로는 Micron HBM4 매진·Vera Rubin cadence·OCI 수주 후속이 반도체 리더십 분수령."
-      },
-      {
-        "time": "2026-12-21 19:05 KST",
-        "type": "크립토 프록시 - 비트코인 44K 레버리지 재조정",
+        "time": "2026-12-22 19:10 KST",
+        "type": "크립토 프록시 - 채굴주 급락 공방",
         "sector": "양자·크립토",
-        "detail": "MicroStrategy(MSTR)·Coinbase(COIN)·Marathon Digital(MARA)·Hut 8(HUT). 크립토 프록시 되돌림 지속·비트코인 44K 숨고르기·레버리지 포지션 재조정·ETH 스테이킹 ETF 승인 대기·SEC 승인 cadence·spot ETF 월간 유출 공방·연준 매파(4.00~4.25%) 뒤 리스크 자산 포지션 재편·Hut 8 HPC 피벗 레짐·美 가상자산 입법 지연이 축. BTC 50K 재테스트·ETH 스테이킹 ETF·spot ETF 유입 복귀·채굴주 HPC 피벗·MicroStrategy BTC 홀딩·Coinbase 거래 수수료·Hut 8 AI 데이터센터가 중기 서사, 美 가상자산 입법 지연·연준 매파·채굴주 전력 재계약·레버리지 공방·연말 유동성 공백이 반대 서사. 밸류 렌즈로는 MSTR mNAV 1.8·COIN forward P/E 25·MARA EV/Sales 5·HUT EV/Sales 8 재검증 축, 플로우 렌즈로는 크립토 프록시 바스켓 레버리지 되돌림 축, 시나리오 렌즈로는 BTC 50K 재테스트·ETH 스테이킹 ETF·HPC 피벗 cadence가 크립토 프록시 리더십 분수령."
+        "detail": "Marathon Digital(MARA)·CleanSpark(CLSK)·Bitdeer(BTDR)·MicroStrategy(MSTR)·Coinbase(COIN). 4.57달러·5.11달러·3.12달러·57.98달러·96.83달러 (장중 기준) - 채굴주 급락 (-9.3%·-7.1%·-9.0%·-2.0%·+3.4%)·비트코인 공방·spot ETF 월간 유출 공방·연준 매파(4.00~4.25%) 뒤 리스크 자산 포지션 재편·美 가상자산 입법 지연·채굴주 전력 재계약 공방·HPC 피벗 공방이 축. BTC 재테스트·spot ETF 유입 복귀·ETH 스테이킹 ETF·HPC 피벗·Coinbase 거래 수수료·MicroStrategy BTC 홀딩이 중기 서사, 美 가상자산 입법 지연·연준 매파·채굴주 전력 재계약·레버리지 공방·연말 유동성 공백이 반대 서사. 밸류 렌즈로는 MSTR mNAV 1.8·COIN forward P/E 25·MARA EV/Sales 5·CLSK EV/Sales 6 재검증 축, 플로우 렌즈로는 크립토 프록시 바스켓 레버리지 되돌림 축, 시나리오 렌즈로는 BTC 재테스트·ETH 스테이킹 ETF·HPC 피벗 cadence가 크립토 프록시 리더십 분수령."
       }
     ]
   }
