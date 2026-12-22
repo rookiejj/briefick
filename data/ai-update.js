@@ -1,22 +1,22 @@
 const UPDATES = [
   {
-    "date": "2026-12-22 19:15 KST",
-    "summary": "구글 Gemini 4 Live 상업 공개 - Search Live·에이전트 침투 cadence\nOpenAI Codex IDE 2.0 - JetBrains·Neovim 확장 엔터프라이즈 침투\nMeta Llama 4.5 공개 임박 - 멀티모달 추론·오픈웨이트 라이선스 확대\n엔비디아 Vera Rubin 샘플 - 2027 CAPEX 상단 재검증\n크리스마스 주간 cadence - AI 플랫폼 2027 로드맵 공방",
+    "date": "2026-12-23 07:15 KST",
+    "summary": "엔비디아 Vera Rubin 전면 양산 - 2027 CAPEX 1.2조달러 페이싱 공방\nOpenAI 데이터센터 가용성 완화 - 2027 RPO 집중 리스크 공방\n마이크론 HBM4 2027 본격 출하 - HBM3E 추월 cadence 확인\nAnthropic 분기 런레이트 810억달러 - 엔터프라이즈 침투 cadence\n구글 Gemini 4 Live 침투 - Workspace·AI Overview 수익화",
     "entries": [
       {
-        "time": "2026-12-22 19:15 KST",
-        "type": "모델 출시",
-        "text": "Google·Gemini 4 Live·Search Live. 구글 Gemini 4 Live 상업 공개·Search Live 통합·에이전트 침투 cadence·멀티모달 추론·실시간 비디오·음성 대화 침투·구글 I/O 2027 로드맵 cadence·Workspace Gemini·AI Overview 수익화·YouTube Shorts 생성 AI 통합·Android 에이전트 모드가 축. Gemini 4 Live·Search Live·에이전트 침투·Workspace 수익화·AI Overview·Android 에이전트·YouTube 생성 AI·구글 Cloud Vertex AI cadence가 중기 서사, 광고 수익화 공방·Search Live 콘텐츠 파트너십·연준 매파 기조·AI CAPEX ROIC 공방·연말 리밸런싱이 반대 서사. 밸류 렌즈로는 Alphabet forward P/E 22·AI 기여 ARPU 리프라이싱 축, 플로우 렌즈로는 Gemini 4 Live 에이전트 침투 축, 시나리오 렌즈로는 Gemini 4 Live·Search Live·Workspace 수익화 cadence가 구글 AI 리더십 분수령."
-      },
-      {
-        "time": "2026-12-22 19:15 KST",
-        "type": "제품 출시",
-        "text": "OpenAI·Codex IDE 2.0·JetBrains·Neovim 확장. OpenAI Codex IDE 2.0 확장 공개·JetBrains·Neovim 베타·엔터프라이즈 침투·Codex ARR 가이던스 상향·ChatGPT Work 통합·Deep Research 침투·GPT-6.3 Astra 추론 스택·Microsoft Azure OpenAI 수주·엔터프라이즈 Pro 라이선스·크리스마스 주간 티저 로드맵이 축. Codex IDE 2.0·JetBrains·Neovim·ChatGPT Work·Deep Research·GPT-6.3 Astra·Azure OpenAI 수주·엔터프라이즈 Pro·Dev Day 2027 로드맵 cadence가 중기 서사, OpenAI vs Anthropic 가격 경쟁·커스텀 ASIC 분화·엔터프라이즈 SaaS 디레이팅·연준 매파 기조·세컨더리 밸류 디레이팅이 반대 서사. 밸류 렌즈로는 OpenAI 세컨더리 1.1조달러 forward 리프라이싱 축, 플로우 렌즈로는 Codex IDE·엔터프라이즈 Pro 침투 축, 시나리오 렌즈로는 Codex IDE 2.0·GPT-6.3 Astra·Dev Day 2027 cadence가 OpenAI 리더십 분수령."
-      },
-      {
-        "time": "2026-12-22 19:15 KST",
+        "time": "2026-12-23 07:15 KST",
         "type": "인프라",
-        "text": "NVIDIA·Vera Rubin·2027 CAPEX. NVIDIA Vera Rubin 샘플 시드·엔지니어링 샘플 cadence·2027 CAPEX 상단 재검증·HBM4 공급 규율·엔터프라이즈 AI 수요·Microsoft·Google·AWS·Meta·Oracle 2027 CAPEX 재검증·Blackwell Ultra 양산·Rubin Ultra 2028 가이던스·NVLink 생태계 확장·엔비디아 에지 cadence가 축. Vera Rubin·HBM4 공급 규율·2027 CAPEX·Blackwell Ultra·Rubin Ultra 2028·NVLink 생태계·에지 cadence가 중기 서사, 메모리 피크아웃 공방·AI CAPEX ROIC·커스텀 ASIC 분화·연준 매파 기조·세컨더리 밸류 디레이팅이 반대 서사. 밸류 렌즈로는 NVIDIA forward P/E 30 재검증 축, 플로우 렌즈로는 하이퍼스케일러 2027 CAPEX 재검증 축, 시나리오 렌즈로는 Vera Rubin·Blackwell Ultra·Rubin Ultra 2028 cadence가 AI 인프라 리더십 분수령."
+        "text": "NVIDIA·Vera Rubin·전면 양산. 엔비디아 Vera Rubin NVL72 전면 양산 cadence·Jensen Huang GTC 공지·Dell·HPE·Lenovo·Supermicro 시스템 빌더 양산 라인·2H 2026 볼륨 램프업 완료·2027 하이퍼스케일러 CAPEX 1.2조달러(+30% YoY) 페이싱 공방·Blackwell Ultra 양산·Rubin Ultra 2028 가이던스·NVLink 생태계 확장·HBM4 공급 규율이 축. Vera Rubin·Blackwell Ultra·Rubin Ultra 2028·NVLink 생태계·HBM4 공급·엔터프라이즈 AI·CES 2027 로드맵 cadence가 중기 서사, 2027 AI CAPEX 페이싱·하이퍼스케일러 지출 둔화·커스텀 ASIC 분화·연준 매파·연말 밸류 디레이팅이 반대 서사. 밸류 렌즈로는 NVIDIA forward P/E 27 재검증 축, 플로우 렌즈로는 하이퍼스케일러 2027 CAPEX 1.2조달러 재평가 축, 시나리오 렌즈로는 Vera Rubin·Blackwell Ultra·Rubin Ultra 2028 cadence가 AI 인프라 리더십 분수령."
+      },
+      {
+        "time": "2026-12-23 07:15 KST",
+        "type": "펀딩",
+        "text": "OpenAI·데이터센터 가용성·Anthropic 런레이트. Sam Altman 데이터센터 가용성 완화 발언·Stargate CAPEX 집행 페이싱·OpenAI 2027 ARR 2,400억달러 가이던스 공방·Anthropic 분기 런레이트 810억달러 cadence·엔터프라이즈 Pro 침투·Claude 4.5 Sonnet·Microsoft Azure OpenAI 수주·커스텀 ASIC 분화·RPO 집중 리스크(OpenAI+Anthropic 하이퍼스케일러 RPO 40% 집중)가 축. OpenAI Stargate·Anthropic 런레이트·엔터프라이즈 Pro·Claude 4.5·Codex IDE 2.0·Dev Day 2027·GPT-6.3 Astra·Azure OpenAI·2028 IPO 파이프라인이 중기 서사, RPO 집중 리스크·AI CAPEX ROIC 공방·연준 매파·세컨더리 밸류 디레이팅·커스텀 ASIC 분화가 반대 서사. 밸류 렌즈로는 OpenAI 세컨더리 1.1조달러·Anthropic 2,500억달러 forward 리프라이싱 축, 플로우 렌즈로는 하이퍼스케일러 RPO 40% 집중 리스크 축, 시나리오 렌즈로는 Stargate 집행·런레이트 cadence·Dev Day 2027이 OpenAI·Anthropic 리더십 분수령."
+      },
+      {
+        "time": "2026-12-23 07:15 KST",
+        "type": "모델 출시",
+        "text": "Micron·HBM4 출하·Google Gemini 4 Live. 마이크론 HBM4 출하가 2027 초 HBM3E 추월 cadence·엔비디아 Blackwell Ultra 공급·메모리 공급 규율 2028까지 유지 가이던스·CAPEX 500억달러·Idaho One 2027 mid 가동·커스텀 HBM5 첫 계약 확보·구글 Gemini 4 Live 상업 공개·Search Live 통합·Workspace Gemini·AI Overview 수익화·Android 에이전트 모드가 축. HBM4·HBM5·Idaho One·Vera Rubin 공급·커스텀 HBM·Gemini 4 Live·Search Live·Workspace 수익화·AI Overview·Android 에이전트 cadence가 중기 서사, 메모리 공급 공방·CAPEX ROIC·광고 수익화 공방·Search Live 콘텐츠 파트너십·연준 매파·연말 리밸런싱이 반대 서사. 밸류 렌즈로는 Micron forward P/E 11·Alphabet forward P/E 22 재검증 축, 플로우 렌즈로는 HBM4 추월·Gemini 4 Live 침투 축, 시나리오 렌즈로는 HBM4 양산·Gemini 4 Live·Workspace 수익화 cadence가 AI 생태계 리더십 분수령."
       }
     ]
   }
