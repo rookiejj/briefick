@@ -16,8 +16,8 @@ const PREDICTION_SCORECARD = [
         "market": "KR",
         "direction": "up",
         "rationale": "직전 거래일 종가 106,500원 +6.9% 랠리 2일차 - 방산·우주 바스켓 외국인 집중 streak·KF-21 수출·사우디 PGM·美 Navy 300척 cadence 상단이 upside 모멘텀.",
-        "result": null,
-        "actual": null
+        "result": "hit",
+        "actual": 3.6
       },
       {
         "label": "삼성SDI",
@@ -25,8 +25,8 @@ const PREDICTION_SCORECARD = [
         "market": "KR",
         "direction": "up",
         "rationale": "직전 거래일 종가 441,000원 -6.2% 약세 2일차 - 2차전지 바스켓 되돌림 뒤 과매도 반등·46파이·BMW 2027 LTA 중기 축이 upside 반전 축.",
-        "result": null,
-        "actual": null
+        "result": "hit",
+        "actual": 0.2
       },
       {
         "label": "AMAT",
@@ -34,8 +34,8 @@ const PREDICTION_SCORECARD = [
         "market": "US",
         "direction": "up",
         "rationale": "직전 거래일 종가 294.5달러 -7.3% 폭락 - WFE 바스켓 매도 집중 뒤 과매도·HBM4·EUV 수주·2027 CAPEX 상단 중기 축이 upside 반전 축.",
-        "result": null,
-        "actual": null
+        "result": "hit",
+        "actual": 0.3
       }
     ]
   },
@@ -238,4 +238,3 @@ const PREDICTION_SCORECARD = [
     ]
   }
 ];
-채점 완료: 2026-12-22 기준 변경된 항목 있음
