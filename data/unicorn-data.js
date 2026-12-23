@@ -99,10 +99,10 @@ const data = [
       },
       {
         "nm": "Databricks",
-        "rs": "1,900억달러 밸류 유지 - ARR 70억달러·엔터프라이즈 AI·SaaS 침투 cadence·2027 IPO 창구 접근",
+        "rs": "2,360억달러 리프라이싱 - ARR 80억달러(+70% YoY), Unity Ontology·Genie 에이전트 CAPEX 집행",
         "ipo": "2027 후보",
-        "val": "$190B",
-        "round": "50억달러 전략 라운드 (2026-08)·Coatue 리드·2027년 이후 IPO",
+        "val": "$236B",
+        "round": "40억달러 전략 라운드 (2026-12-16)·TPG·Clearlake 리드·2027년 이전 IPO 없음",
         "sector": "AI 데이터 플랫폼"
       },
       {
