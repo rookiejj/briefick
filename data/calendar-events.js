@@ -383,13 +383,14 @@ const fixed = [
 
 
 
+
 // === AUTO-EARNINGS (scripts/fetch-earnings-calendar.js 자동 생성 — 손대지 말 것) ===
 const autoEarnings = [
   {
     "cat": "earnings",
     "impact": 2,
     "title": "Delta Air Lines 실적",
-    "date": "2027-01-13",
+    "date": "2027-01-12",
     "desc": "실적 발표 예정",
     "tickers": [
       "DAL"
@@ -1339,6 +1340,391 @@ const autoEarnings = [
     "desc": "실적 발표 예정",
     "tickers": [
       "042660"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "Amazon 실적",
+    "date": "2027-02-04",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "AMZN"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "Bloom Energy 실적",
+    "date": "2027-02-04",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "BE"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "Carrier 실적",
+    "date": "2027-02-04",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "CARR"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "CJ ENM 실적",
+    "date": "2027-02-04",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "035760"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "ConocoPhillips 실적",
+    "date": "2027-02-04",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "COP"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "DL이앤씨 실적",
+    "date": "2027-02-04",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "000210"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "Fortinet 실적",
+    "date": "2027-02-04",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "FTNT"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "GS리테일 실적",
+    "date": "2027-02-04",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "007070"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "HDC현대산업개발 실적",
+    "date": "2027-02-04",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "294870"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "Huntington Ingalls 실적",
+    "date": "2027-02-04",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "HII"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "KB금융 실적",
+    "date": "2027-02-04",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "105560"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "KT&G 실적",
+    "date": "2027-02-04",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "033780"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "LG유플러스 실적",
+    "date": "2027-02-04",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "032640"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "LG화학 실적",
+    "date": "2027-02-04",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "051910"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "Linde 실적",
+    "date": "2027-02-04",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "LIN"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "Rockwell Auto 실적",
+    "date": "2027-02-04",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "ROK"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "SK바이오팜 실적",
+    "date": "2027-02-04",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "326030"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "SK텔레콤 실적",
+    "date": "2027-02-04",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "017670"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "Strategy 실적",
+    "date": "2027-02-04",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "MSTR"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "Toyota 실적",
+    "date": "2027-02-04",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "TM"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "넷마블 실적",
+    "date": "2027-02-04",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "251270"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "셀트리온 실적",
+    "date": "2027-02-04",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "068270"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "신한지주 실적",
+    "date": "2027-02-04",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "055550"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "에코프로비엠 실적",
+    "date": "2027-02-04",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "247540"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "포스코퓨처엠 실적",
+    "date": "2027-02-04",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "003670"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "한국타이어 실적",
+    "date": "2027-02-04",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "161390"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "한미약품 실적",
+    "date": "2027-02-04",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "128940"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "한화솔루션 실적",
+    "date": "2027-02-04",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "009830"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "현대건설 실적",
+    "date": "2027-02-04",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "000720"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "HD현대일렉트릭 실적",
+    "date": "2027-02-05",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "267260"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "NAVER 실적",
+    "date": "2027-02-05",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "035420"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "롯데쇼핑 실적",
+    "date": "2027-02-05",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "023530"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "아모레퍼시픽 실적",
+    "date": "2027-02-05",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "090430"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "우리금융 실적",
+    "date": "2027-02-05",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "316140"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "한미반도체 실적",
+    "date": "2027-02-05",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "042700"
     ],
     "src": "auto-earnings"
   }
