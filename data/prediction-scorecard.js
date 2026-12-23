@@ -7,6 +7,39 @@
 //   miss — 예측 방향 반대 (|actual| ≥ 0.5%)
 const PREDICTION_SCORECARD = [
   {
+    "date": "2026-12-24",
+    "made": "2026-12-24 07:28 KST",
+    "predictions": [
+      {
+        "label": "현대건설",
+        "ticker": "000720",
+        "market": "KR",
+        "direction": "up",
+        "rationale": "직전 거래일 종가 91,400원 +8.6% 리더 - 건설 바스켓 외국인 집중 매수·중동 EPC·원전 EPC·연말 재정 선집행 cadence 상단이 upside 모멘텀.",
+        "result": null,
+        "actual": null
+      },
+      {
+        "label": "두산에너빌리티",
+        "ticker": "034020",
+        "market": "KR",
+        "direction": "up",
+        "rationale": "직전 거래일 종가 55,900원 +7.7% 원전 랠리 2일차 - 체코·폴란드 APR1400 수주 집행·AI 전력 수요·HVDC cadence 상단이 upside 모멘텀.",
+        "result": null,
+        "actual": null
+      },
+      {
+        "label": "UUUU",
+        "ticker": "UUUU",
+        "market": "US",
+        "direction": "up",
+        "rationale": "직전 거래일 종가 6.41달러 +5.3% 우라늄 급등 - AI 데이터센터 전력 후방·SMR 2028 상용화·IRA 세액공제 cadence 상단이 upside 모멘텀.",
+        "result": null,
+        "actual": null
+      }
+    ]
+  },
+  {
     "date": "2026-12-23",
     "made": "2026-12-23 07:25 KST",
     "predictions": [
@@ -201,39 +234,6 @@ const PREDICTION_SCORECARD = [
         "rationale": "직전 거래일 종가 759.89달러 +0.4% - 12/17 Q1 FY27 실적 D-2 가이던스 매출 615억달러±15억달러·HBM 2027 bit supply 선계약·HBM4 2배 램프업 기대가 upside 축.",
         "result": "miss",
         "actual": -2.3
-      }
-    ]
-  },
-  {
-    "date": "2026-12-14",
-    "made": "2026-12-11 07:17 KST",
-    "predictions": [
-      {
-        "label": "삼성전자",
-        "ticker": "005930",
-        "market": "KR",
-        "direction": "up",
-        "rationale": "직전 거래일 종가 186,900원 +2.5% - 메모리 바스켓 반등 지속·외국인 순매수 복귀·HBM4 양산 cadence·DDR5 ASP 상단 재확인·Micron Q1 FY27 실적 12/17 D-day 기대가 upside 축.",
-        "result": "hit",
-        "actual": -0.2
-      },
-      {
-        "label": "MU",
-        "ticker": "MU",
-        "market": "US",
-        "direction": "up",
-        "rationale": "직전 거래일 종가 716.53달러 -3.1% - 메모리 바스켓 소화 뒤 Q1 FY27 실적 12/17 D-3 기대·HBM4 LTA 가이던스·Blackwell GB300 램프업 레버리지가 upside 축.",
-        "result": "hit",
-        "actual": 0.4
-      },
-      {
-        "label": "MSTR",
-        "ticker": "MSTR",
-        "market": "US",
-        "direction": "down",
-        "rationale": "직전 거래일 종가 65.85달러 -6.1% - BTC 47,596달러 5만달러 하회 확인·레버리지 청산 지속·BTC 트레저리 디스카운트 재확대 공방이 downside 축.",
-        "result": "miss",
-        "actual": 2.2
       }
     ]
   }
