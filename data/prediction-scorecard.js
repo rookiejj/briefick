@@ -7,6 +7,39 @@
 //   miss — 예측 방향 반대 (|actual| ≥ 0.5%)
 const PREDICTION_SCORECARD = [
   {
+    "date": "2026-12-28",
+    "made": "2026-12-25 07:14 KST",
+    "predictions": [
+      {
+        "label": "삼성전자",
+        "ticker": "005930",
+        "market": "KR",
+        "direction": "up",
+        "rationale": "직전 거래일 종가 183,700원 +1.6% 외국인 재매수 streak 3일차 - 美中 6개월 트루스 연장·HBM4 2027 양산·Vera Rubin cadence 상단이 upside 모멘텀.",
+        "result": null,
+        "actual": null
+      },
+      {
+        "label": "LG이노텍",
+        "ticker": "011070",
+        "market": "KR",
+        "direction": "up",
+        "rationale": "직전 거래일 종가 369,000원 +7.4% 애플향 분기 매출 레코드 - 美中 트루스 연장·카메라·FC-BGA 수주 확대 cadence 상단이 upside 모멘텀.",
+        "result": null,
+        "actual": null
+      },
+      {
+        "label": "MSFT",
+        "ticker": "MSFT",
+        "market": "US",
+        "direction": "up",
+        "rationale": "직전 거래일 종가 464.28달러 +0.9% 랠리 - Santa 랠리 창구 개시·美中 6개월 트루스 연장·Azure OpenAI 매출 가속·Copilot ARR cadence 상단이 upside 모멘텀.",
+        "result": null,
+        "actual": null
+      }
+    ]
+  },
+  {
     "date": "2026-12-24",
     "made": "2026-12-24 07:28 KST",
     "predictions": [
@@ -201,39 +234,6 @@ const PREDICTION_SCORECARD = [
         "rationale": "직전 거래일 종가 756.41달러 +2.3% - 12/17 Q1 FY27 가이던스 상향 기대·HBM4 bit supply LTA·NAND ASP 상단 공방·HBM4 2배 램프업·오라클 OCI 신규 수주 420억달러 후방 지지가 upside 축.",
         "result": "hit",
         "actual": 3.6
-      }
-    ]
-  },
-  {
-    "date": "2026-12-15",
-    "made": "2026-12-15 07:04 KST",
-    "predictions": [
-      {
-        "label": "삼성전자",
-        "ticker": "005930",
-        "market": "KR",
-        "direction": "up",
-        "rationale": "직전 거래일 종가 175,500원 -0.2% 숨고르기 - 오라클 Q2 FY27 OCI 매출 +146% 구글·메타 42억달러 신규 수주로 AI 인프라 CAPEX 지속성 재확인·Micron 12/17 HBM 가이던스 기대·외국인 반도체 바스켓 복귀 공방이 upside 축.",
-        "result": "miss",
-        "actual": -1.8
-      },
-      {
-        "label": "ORCL",
-        "ticker": "ORCL",
-        "market": "US",
-        "direction": "up",
-        "rationale": "직전 거래일 종가 100.21달러 +3.1% - 월요일 장 마감 후 Q2 FY27 매출 221억달러 +38%·OCI +146% 컨센 상회·시간외 최대 +6% 서프라이즈 뒤 화요일 정규장 지속성 공방 상단 축.",
-        "result": "hit",
-        "actual": 1.5
-      },
-      {
-        "label": "MU",
-        "ticker": "MU",
-        "market": "US",
-        "direction": "up",
-        "rationale": "직전 거래일 종가 759.89달러 +0.4% - 12/17 Q1 FY27 실적 D-2 가이던스 매출 615억달러±15억달러·HBM 2027 bit supply 선계약·HBM4 2배 램프업 기대가 upside 축.",
-        "result": "miss",
-        "actual": -2.3
       }
     ]
   }
