@@ -16,8 +16,8 @@ const PREDICTION_SCORECARD = [
         "market": "KR",
         "direction": "up",
         "rationale": "직전 거래일 종가 91,400원 +8.6% 리더 - 건설 바스켓 외국인 집중 매수·중동 EPC·원전 EPC·연말 재정 선집행 cadence 상단이 upside 모멘텀.",
-        "result": null,
-        "actual": null
+        "result": "miss",
+        "actual": -0.5
       },
       {
         "label": "두산에너빌리티",
@@ -25,8 +25,8 @@ const PREDICTION_SCORECARD = [
         "market": "KR",
         "direction": "up",
         "rationale": "직전 거래일 종가 55,900원 +7.7% 원전 랠리 2일차 - 체코·폴란드 APR1400 수주 집행·AI 전력 수요·HVDC cadence 상단이 upside 모멘텀.",
-        "result": null,
-        "actual": null
+        "result": "miss",
+        "actual": -1.8
       },
       {
         "label": "UUUU",
@@ -34,8 +34,8 @@ const PREDICTION_SCORECARD = [
         "market": "US",
         "direction": "up",
         "rationale": "직전 거래일 종가 6.41달러 +5.3% 우라늄 급등 - AI 데이터센터 전력 후방·SMR 2028 상용화·IRA 세액공제 cadence 상단이 upside 모멘텀.",
-        "result": null,
-        "actual": null
+        "result": "miss",
+        "actual": -2.4
       }
     ]
   },
