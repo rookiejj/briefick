@@ -9,7 +9,7 @@ const data = [
         "p2": "118",
         "r1": "282",
         "r2": "325",
-        "rs": "458.50달러 +0.1% 보합 - FOMC 소화 메가캡 숨고르기, Azure OpenAI 매출 가속·Copilot ARR 중기 서사",
+        "rs": "464.28달러 +0.9% 랠리 - 美中 6개월 트루스 연장, Azure OpenAI 매출 가속·Copilot ARR 서사",
         "tk": "MSFT"
       },
       {
@@ -18,7 +18,7 @@ const data = [
         "p2": "148",
         "r1": "403",
         "r2": "455",
-        "rs": "283.83달러 +0.5% 안정 - Gemini 3 Deep Think Ultra 전개·TPU v7 외부 공급 레퍼런스 확대",
+        "rs": "291.50달러 +0.7% 랠리 - Gemini Helium API GA·Workspace AI Overview 수익화 가속",
         "tk": "GOOGL"
       },
       {
@@ -27,7 +27,7 @@ const data = [
         "p2": "72",
         "r1": "201",
         "r2": "235",
-        "rs": "653.30달러 +0.3% 안정 - FOMC 소화 숨고르기, Google TPU 다변화·AI 광고 ARR·Llama 5 cadence 중기 서사",
+        "rs": "731.06달러 +0.1% 상단 유지 - Llama 5 2027 Q1 로드맵·AI Glasses·Reels AI 광고 cadence",
         "tk": "META"
       },
       {
@@ -78,7 +78,7 @@ const data = [
         "p2": "192",
         "r1": "216",
         "r2": "337",
-        "rs": "134달러 숨고르기 - Blackwell 중국 수출 18개월 금지 공방, Vera Rubin cadence 지지 유지",
+        "rs": "140.22달러 -0.4% 반등 뒤 숨고르기 - Blackwell 수출 통제 공방 소강, Vera Rubin 양산 cadence",
         "tk": "NVDA"
       },
       {
@@ -87,7 +87,7 @@ const data = [
         "p2": "34",
         "r1": "64",
         "r2": "88",
-        "rs": "390달러 +0.3% 안정 - 맞춤형 ASIC 바스켓 복원, 하이퍼스케일러 FY27 CAPEX 가이던스 중기 축",
+        "rs": "400.24달러 +0.1% 안정 - 맞춤형 ASIC 바스켓 복원, 하이퍼스케일러 FY27 CAPEX 1.2조달러 중기 축",
         "tk": "AVGO"
       },
       {
@@ -96,7 +96,7 @@ const data = [
         "p2": "70",
         "r1": "117",
         "r2": "153",
-        "rs": "338.7달러 -2.4% 약세 리드 - 美 수출법 후방·중국 매출 디레이팅 공방이 축",
+        "rs": "350.77달러 +0.3% 반등 - 美中 트루스 연장, N2·CoWoS 캐파 증설·HBM4 패키징 cadence 축",
         "tk": "TSM"
       },
       {
@@ -123,7 +123,7 @@ const data = [
         "p2": "23",
         "r1": "37",
         "r2": "79",
-        "rs": "823달러 - Q1 FY27 가이던스 상단·HBM3E·HBM4 공급 규율, 2027 양산 cadence 지지",
+        "rs": "767.40달러 -0.5% 숨고르기 - FY27 상단·HBM4 공급 규율, Vera Rubin 양산 cadence 지지",
         "tk": "MU"
       },
       {
@@ -132,7 +132,7 @@ const data = [
         "p2": "5.5",
         "r1": "26",
         "r2": "34",
-        "rs": "480달러 +0.9% 반등 - AI 가속기 바스켓 저가매수 복귀, MI400 램프업·OpenAI 공급 중기 축",
+        "rs": "485.50달러 -0.4% 상단 유지 - AI 가속기 바스켓 안정, MI400 램프업·OpenAI 공급 cadence 중기 축",
         "tk": "AMD"
       }
     ]
