@@ -261,10 +261,10 @@ const data = [
       },
       {
         "nm": "Ripple",
-        "rs": "7/6 룩셈부르크 CSSF 전면 MiCA CASP 승인 - EEA 30개국 크립토·스테이블코인 자유 이동·RLUSD 유럽 진출·Open USD 컨소시엄 앵커",
+        "rs": "세컨더리 150억달러 재평가 - MiCA CASP·美 입법 지연 공방, RLUSD 유럽 침투·BTC 5만달러 재테스트 cadence",
         "ipo": "IPO 미정 (경영진 부정)",
-        "val": "$40B",
-        "round": "$500M (Citadel·Fortress)",
+        "val": "$150B",
+        "round": "세컨더리 (2026-12)",
         "sector": "블록체인 결제"
       },
       {
