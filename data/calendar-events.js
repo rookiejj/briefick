@@ -385,6 +385,7 @@ const fixed = [
 
 
 
+
 // === AUTO-EARNINGS (scripts/fetch-earnings-calendar.js 자동 생성 — 손대지 말 것) ===
 const autoEarnings = [
   {
@@ -1726,6 +1727,215 @@ const autoEarnings = [
     "desc": "실적 발표 예정",
     "tickers": [
       "042700"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "Arista 실적",
+    "date": "2027-02-09",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "ANET"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "Cloudflare 실적",
+    "date": "2027-02-09",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "NET"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "Ecolab 실적",
+    "date": "2027-02-09",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "ECL"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "SpaceX 실적",
+    "date": "2027-02-09",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "SPCX"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "Xylem 실적",
+    "date": "2027-02-09",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "XYL"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "Zebra Tech 실적",
+    "date": "2027-02-09",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "ZBRA"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "Albemarle 실적",
+    "date": "2027-02-10",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "ALB"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "Centrus 실적",
+    "date": "2027-02-10",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "LEU"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "Cisco 실적",
+    "date": "2027-02-10",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "CSCO"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "Cognex 실적",
+    "date": "2027-02-10",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "CGNX"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "Equinix 실적",
+    "date": "2027-02-10",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "EQIX"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "Fiserv 실적",
+    "date": "2027-02-10",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "FI"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "Ford 실적",
+    "date": "2027-02-10",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "F"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "Generac 실적",
+    "date": "2027-02-10",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "GNRC"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "KT 실적",
+    "date": "2027-02-10",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "030200"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "Vertiv 실적",
+    "date": "2027-02-10",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "VRT"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "Watts Water 실적",
+    "date": "2027-02-10",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "WTS"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "에스엠 실적",
+    "date": "2027-02-10",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "041510"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "카카오게임즈 실적",
+    "date": "2027-02-10",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "293490"
     ],
     "src": "auto-earnings"
   }
