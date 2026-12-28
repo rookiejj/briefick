@@ -6,8 +6,15 @@
     <description>한국·미국 주식, AI 기업, 원자재·크립토, 유니콘 5개 도메인의 일일 헤드라인. 매일 KST 07시·19시 자동 업데이트.</description>
     <language>ko-KR</language>
     <atom:link href="https://briefick.com/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 28 Dec 2026 10:18:01 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 22:19:53 GMT</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title>2026년 12월 29일 (화) 시황 — 미국·한국 주식·AI·원자재·유니콘</title>
+      <link>https://briefick.com/daily/2026-12-29</link>
+      <guid isPermaLink="true">https://briefick.com/daily/2026-12-29</guid>
+      <pubDate>Mon, 28 Dec 2026 22:00:00 GMT</pubDate>
+      <description>안랩 410,000원 +14.5% 폭등 - LG엔솔 해킹·AI 보안 플랫폼 수요 폭발 사이버보안 리더십 · 엔비디아 140.35달러 -1% 메가캡 streak 이탈 - AI 랠리 되돌림·Santa 창구 중반 단절 · 천연가스 2.73달러 -12.6% 폭락 - 美 북동부 포근 레짐 심화, 난방 수요 공방 집중</description>
+    </item>
     <item>
       <title>2026년 12월 28일 (월) 시황 — 미국·한국 주식·AI·원자재·유니콘</title>
       <link>https://briefick.com/daily/2026-12-28</link>
@@ -420,13 +427,6 @@
       <guid isPermaLink="true">https://briefick.com/daily/2026-10-21</guid>
       <pubDate>Tue, 20 Oct 2026 22:00:00 GMT</pubDate>
       <description>코스피 5,552선 - AI 신용 우려·외국인 1.6조 매도 연장 · 나스닥 반등 - AI 칩 리더십 복귀, FOMC 10/28 D-7 선반영 · 금 4,210달러 사상 최고권 - KR 급락 환경 안전자산 유입 가속</description>
-    </item>
-    <item>
-      <title>2026년 10월 20일 (화) 시황 — 미국·한국 주식·AI·원자재·유니콘</title>
-      <link>https://briefick.com/daily/2026-10-20</link>
-      <guid isPermaLink="true">https://briefick.com/daily/2026-10-20</guid>
-      <pubDate>Mon, 19 Oct 2026 22:00:00 GMT</pubDate>
-      <description>Q3 실적 주간 개막 - 삼성바이오·현대차 D-2·D-4 2연쇄 임박 · Q3 어닝 피크 주간 - 테슬라·메타·구글 수요일부터 3연쇄 분수령 · 금 4,199달러 사상 최고 - 중앙은행 매수 지속, 지정학 리스크 유지</description>
     </item>
   </channel>
 </rss>
