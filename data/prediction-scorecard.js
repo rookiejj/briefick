@@ -7,6 +7,39 @@
 //   miss — 예측 방향 반대 (|actual| ≥ 0.5%)
 const PREDICTION_SCORECARD = [
   {
+    "date": "2026-12-29",
+    "made": "2026-12-29 07:00 KST",
+    "predictions": [
+      {
+        "label": "안랩",
+        "ticker": "053800",
+        "market": "KR",
+        "direction": "up",
+        "rationale": "직전 거래일 종가 410,000원 +14.5% 폭등 - LG엔솔 사이버 공격·AhnLab AI PLUS·코스닥 시총 103→9위 모멘텀, 사이버보안 수요 폭발·배당락 수급 공백 수혜가 upside 모멘텀.",
+        "result": null,
+        "actual": null
+      },
+      {
+        "label": "셀트리온",
+        "ticker": "068270",
+        "market": "KR",
+        "direction": "up",
+        "rationale": "직전 거래일 종가 222,000원 +4.7% 바이오 리더십 - 짐펜트라 PBM·CT-P53 임상 3상 리더십·CDMO 생물보안법 반사이익 cadence, 메가캡 차익실현 자금 바이오 로테이션이 upside 모멘텀.",
+        "result": null,
+        "actual": null
+      },
+      {
+        "label": "ASML",
+        "ticker": "ASML",
+        "market": "US",
+        "direction": "up",
+        "rationale": "직전 거래일 종가 1,380.78달러 +2.7% 급등 - EUV·High-NA 수주 cadence 부각·장비주 상대 선호 재가동, FY27 매출 상단 가이던스 분기점이 upside 모멘텀.",
+        "result": null,
+        "actual": null
+      }
+    ]
+  },
+  {
     "date": "2026-12-28",
     "made": "2026-12-25 07:14 KST",
     "predictions": [
@@ -201,39 +234,6 @@ const PREDICTION_SCORECARD = [
         "rationale": "직전 거래일 종가 757.90달러 +7.3% - AI 전력 바스켓 폭등·가스터빈 LTA cadence·데이터센터 전력 수요 polarity 상단·Vertiv +5.9%·FFIV +7.2% 동조·OCI 신규 수주 420억달러 후방이 upside 축.",
         "result": "hit",
         "actual": 8.6
-      }
-    ]
-  },
-  {
-    "date": "2026-12-16",
-    "made": "2026-12-16 07:14 KST",
-    "predictions": [
-      {
-        "label": "삼성전자",
-        "ticker": "005930",
-        "market": "KR",
-        "direction": "up",
-        "rationale": "직전 거래일 종가 171,700원 -2.2% - Micron Q1 FY27 12/17 HBM4 가이던스 대기 반등 공방·외국인 반도체 바스켓 재매수 cadence·금융·유통 매도 바스켓 대비 상대 디커플링이 upside 축.",
-        "result": "hit",
-        "actual": 1.3
-      },
-      {
-        "label": "ORCL",
-        "ticker": "ORCL",
-        "market": "US",
-        "direction": "up",
-        "rationale": "직전 거래일 종가 107.44달러 +9% - OCI 매출 +146%·구글·메타 420억달러 신규 수주 서프라이즈 모멘텀 연장·멀티 클라우드 AI 재편 서사 상단·OpenAI Stargate 커미트먼트 지지가 upside 축.",
-        "result": "hit",
-        "actual": 1.4
-      },
-      {
-        "label": "MU",
-        "ticker": "MU",
-        "market": "US",
-        "direction": "up",
-        "rationale": "직전 거래일 종가 756.41달러 +2.3% - 12/17 Q1 FY27 가이던스 상향 기대·HBM4 bit supply LTA·NAND ASP 상단 공방·HBM4 2배 램프업·오라클 OCI 신규 수주 420억달러 후방 지지가 upside 축.",
-        "result": "hit",
-        "actual": 3.6
       }
     ]
   }
