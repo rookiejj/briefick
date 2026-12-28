@@ -16,8 +16,8 @@ const PREDICTION_SCORECARD = [
         "market": "KR",
         "direction": "up",
         "rationale": "직전 거래일 종가 183,700원 +1.6% 외국인 재매수 streak 3일차 - 美中 6개월 트루스 연장·HBM4 2027 양산·Vera Rubin cadence 상단이 upside 모멘텀.",
-        "result": null,
-        "actual": null
+        "result": "miss",
+        "actual": -1.7
       },
       {
         "label": "LG이노텍",
@@ -25,8 +25,8 @@ const PREDICTION_SCORECARD = [
         "market": "KR",
         "direction": "up",
         "rationale": "직전 거래일 종가 369,000원 +7.4% 애플향 분기 매출 레코드 - 美中 트루스 연장·카메라·FC-BGA 수주 확대 cadence 상단이 upside 모멘텀.",
-        "result": null,
-        "actual": null
+        "result": "miss",
+        "actual": -6.4
       },
       {
         "label": "MSFT",
@@ -34,8 +34,8 @@ const PREDICTION_SCORECARD = [
         "market": "US",
         "direction": "up",
         "rationale": "직전 거래일 종가 464.28달러 +0.9% 랠리 - Santa 랠리 창구 개시·美中 6개월 트루스 연장·Azure OpenAI 매출 가속·Copilot ARR cadence 상단이 upside 모멘텀.",
-        "result": null,
-        "actual": null
+        "result": "hit",
+        "actual": 1.4
       }
     ]
   },
