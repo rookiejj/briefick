@@ -1,37 +1,37 @@
 const updates = [
   {
-    "date": "2026-12-29 19:00 KST",
-    "summary": "ASML 1,402달러 +4.3% 랠리 연장 - EUV·High-NA 수주 cadence 재점화, 장비주 상대 선호 지속\n양자 IONQ·RGTI·QBTS 일제 -4~5%대 - 디레이팅 지속·세금 손실 매매 연말 리밸런싱\nMRNA 234.82달러 -6.4% 급락 - 바이오 바스켓 매도 집중, 디펜시브 로테이션 재가동\n리테일 DLTR·DG·LULU +3~4%대 - 홀리데이 재고 소진·2027 신제품 cadence 저가매수\nMSTR·COIN -3%대 되돌림 - BTC 49,000달러 횡보, 트레저리·거래대금 공방 지속",
+    "date": "2026-12-30 07:00 KST",
+    "summary": "IONQ 33.47달러 +13.2% 급반등 - 양자 바스켓 일제 반등, 세금 손실 매도 종결\n반도체 장비 ASML·LRCX·AMAT -1~2%대 되돌림 - 월요일 랠리 뒤 차익 실현, 중기 축 유지\nNVIDIA 142달러 보합 유지 - AI 가속기 바스켓 안정, 수출법 D-2 공방 지속\n메가캡 Alphabet -0.9% 조정 - Santa 창구 공방, MSFT·META·AMZN 소폭 혼조\nMRNA 242.48달러 +3.3% 반등 - 바이오 바스켓 저가매수, mRNA 면역항암 재조명",
     "changes": [
       {
-        "time": "2026-12-29 19:00 KST",
-        "type": "지수 - 월요일 메가캡 되돌림·장비주 랠리 상대 강세",
+        "time": "2026-12-30 07:00 KST",
+        "type": "지수 - 12/29(화) 혼조 마감·양자 급반등·장비주 되돌림",
         "sector": "AI 플랫폼",
-        "detail": "S&P 500·Dow·Nasdaq. 12/28(월) 종가 - 메가캡 streak 이탈 지속, MSFT 463.73달러 -0.6%·GOOGL 290.16달러 -0.9%·META 729.11달러 -1.1%·AMZN 274.04달러 -0.1% 소폭 조정, 반면 반도체 장비 바스켓 ASML +4.3%·LRCX +3.8%·AMAT +2.2%·KLAC +2.3%·TER +3.5% 일제 랠리, 美 수출통제 법안 1/1 트럼프 서명 D-3 공방 지속, 美中 트루스 7/10 연장 선반영 소화, Santa 창구 중반 공방·연말 리밸런싱. 美中 트루스·Santa 랠리 잔여 창구·AI CAPEX 1.2조달러 상단·수출법 서명 1/1 cadence가 중기 서사, 메가캡 streak 이탈·연준 매파(4.00~4.25%)·연말 리밸런싱·밸류 디레이팅 공방이 반대 서사. 밸류 렌즈로는 MSFT forward P/E 33·GOOGL 24·META 26·AMZN 36 재검증, 플로우 렌즈로는 성장주→장비주 로테이션 재가동, 시나리오 렌즈로는 수출법 서명·Vera Rubin·EUV 수주 cadence가 반도체 분수령."
+        "detail": "S&P 500·Dow·Nasdaq. 12/29(화) 종가 - 메가캡 혼조 마감, MSFT 462.62달러 -0.2%·GOOGL 287.63달러 -0.9%·META 727.74달러 -0.2%·AMZN 273.18달러 -0.3% 소폭 조정, 양자 바스켓 IONQ +13.2%·RGTI +7.5%·QBTS +5.2%·QUBT +3.8% 급반등 주도, 반면 반도체 장비 ASML -1.2%·LRCX -1.8%·AMAT -1.1%·KLAC -1.3%·TER -3.4% 되돌림, 美 수출통제 법안 1/1 트럼프 서명 D-2 공방, 美中 트루스 7/10 연장 선반영 소화, Santa 창구 말미 공방·연말 리밸런싱 종반. 美中 트루스·Santa 창구·AI CAPEX 1.2조달러 상단·수출법 서명 1/1 cadence가 중기 서사, 메가캡 혼조·장비주 되돌림·연준 매파(4.00~4.25%)·연말 리밸런싱이 반대 서사. 밸류 렌즈로는 MSFT forward P/E 33·GOOGL 24·META 26·AMZN 36 재검증, 플로우 렌즈로는 장비주→양자 로테이션 전환, 시나리오 렌즈로는 수출법 서명·Vera Rubin·CES 2027·Q4 실적 cadence가 2027 초 분수령."
       },
       {
-        "time": "2026-12-29 19:00 KST",
-        "type": "반도체 장비 - ASML +4.3%·LRCX +3.8%·AMAT +2.2% 랠리",
-        "sector": "반도체",
-        "detail": "ASML·Lam Research(LRCX)·Applied Materials(AMAT)·KLA(KLAC)·Teradyne(TER)·Intel(INTC). 1,402.11달러 +4.3%·185.93달러 +3.8%·303.99달러 +2.2%·141.76달러 +2.3%·228.06달러 +3.5%·58.44달러 +2.4% - 반도체 장비 바스켓 일제 랠리, EUV·High-NA 수주 cadence 재점화, HBM4 TC본딩·Vera Rubin 양산 CAPEX 가이던스 상단 재검증, 2027 글로벌 WFE 지출 8% YoY 성장 전망·sovereign AI FAB 수주 집중, Intel 20A 수율·TSMC 수주 모멘텀 강세, AI 가속기 바스켓 NVDA 141.85달러 보합·AMD 484.13달러 +0.6% 저가매수 복귀. EUV·High-NA·HBM4 TC본딩·Vera Rubin·sovereign AI·2027 WFE 성장이 중기 서사, 수출법 서명·중국 보복·연준 매파·연말 밸류 공방이 반대 서사. 밸류 렌즈로는 ASML forward P/E 32·LRCX 24·AMAT 23·KLAC 25 재검증, 플로우 렌즈로는 장비주 상대 선호 집중, 시나리오 렌즈로는 EUV 수주·HBM4·Vera Rubin cadence가 반도체 분수령."
-      },
-      {
-        "time": "2026-12-29 19:00 KST",
-        "type": "양자 - IONQ·RGTI·QBTS·QUBT 일제 -4~5%대 디레이팅 지속",
+        "time": "2026-12-30 07:00 KST",
+        "type": "양자 - IONQ +13.2%·RGTI +7.5%·QBTS +5.2%·QUBT +3.8% 급반등",
         "sector": "양자·크립토",
-        "detail": "IonQ(IONQ)·Rigetti(RGTI)·D-Wave(QBTS)·Quantum Computing(QUBT). 29.57달러 -4.7%·10.23달러 -5.1%·8.72달러 -5.0%·5.25달러 -5.2% - 양자 바스켓 디레이팅 2일째 지속, 테마주 밸류 재검증 집중, 연말 리밸런싱·세금 손실 매매 종결 매도, 2026 IBM·구글 양자 마일스톤 cadence 유지되지만 수익 가시성 공방, NISQ 양자 어드밴티지 데모 지연, 상용화 시점 공방 심화. IBM Condor·Google Willow·양자 어드밴티지 데모·NSF 자금 지원 cadence가 중기 서사, 상용화 지연·수익 가시성 공백·연말 매도·연준 매파·테마주 변동성이 반대 서사. 밸류 렌즈로는 IONQ NM·RGTI NM·QBTS NM 전무 재검증, 시나리오 렌즈로는 Condor 마일스톤·양자 어드밴티지 데모 cadence가 양자 분수령."
+        "detail": "IonQ(IONQ)·Rigetti(RGTI)·D-Wave(QBTS)·Quantum Computing(QUBT). 33.47달러 +13.2%·10.99달러 +7.5%·9.17달러 +5.2%·5.45달러 +3.8% - 양자 바스켓 일제 급반등, 세금 손실 매매·연말 리밸런싱 종결 저가매수 복귀, NVIDIA 양자 가속 센터·IonQ Superion 256 배치 cadence 재조명, 상무부 1억달러 초전도 양자 협약·CES 2027 양자 세션 기대감, 2027 IBM Condor·구글 Willow 마일스톤 cadence가 축. IBM Condor·Google Willow·양자 어드밴티지 데모·NVIDIA 양자 센터·NSF 자금 지원·CES 2027 cadence가 중기 서사, 상용화 지연·수익 가시성 공백·연말 변동성·연준 매파·테마주 밸류 공방이 반대 서사. 밸류 렌즈로는 IONQ NM·RGTI NM·QBTS NM 전무 재검증, 시나리오 렌즈로는 Condor 마일스톤·양자 어드밴티지 데모·CES 2027 cadence가 양자 분수령."
       },
       {
-        "time": "2026-12-29 19:00 KST",
-        "type": "리테일 - DLTR·DG·LULU +3~4%대 반등·홀리데이 재고 소진",
-        "sector": "소비·리테일",
-        "detail": "Dollar Tree(DLTR)·Dollar General(DG)·Lululemon(LULU)·Target(TGT)·Costco(COST)·Walmart(WMT). 153.58달러 +4.3%·144.42달러 +3.5%·99.08달러 +3.0%·162.17달러 +2.7%·1,053달러 +0.1%·124.33달러 -0.3% - 리테일 바스켓 저가매수 복귀, DLTR·DG 디스카운터 Q4 성과 재평가, LULU 홀리데이 재고 소진·2027 신제품 cadence, TGT 사이버먼데이 리테일 데이터 소화 뒤 반등, 성장주 리스크 오프 자금 디펜시브 리테일 로테이션. 사이버먼데이·블랙프라이데이·AI 커머스·공급망 안정·관세 완화 cadence가 중기 서사, 소비자 신뢰·연준 매파·연말 밸류 공방이 반대 서사. 밸류 렌즈로는 WMT forward P/E 32·COST 55·TGT 15 재검증, 플로우 렌즈로는 성장주 차익 자금 디펜시브 로테이션, 시나리오 렌즈로는 Q4 리테일 데이터·2027 신제품 cadence가 리테일 분수령."
+        "time": "2026-12-30 07:00 KST",
+        "type": "반도체 장비 - ASML -1.2%·LRCX -1.8%·AMAT -1.1% 되돌림",
+        "sector": "반도체",
+        "detail": "ASML·Lam Research(LRCX)·Applied Materials(AMAT)·KLA(KLAC)·Teradyne(TER)·Intel(INTC). 1,385.56달러 -1.2%·182.55달러 -1.8%·300.76달러 -1.1%·139.85달러 -1.3%·220.24달러 -3.4%·57.91달러 -0.9% - 반도체 장비 바스켓 월요일 랠리 뒤 되돌림, EUV·High-NA 수주 cadence는 중기 축 유지, HBM4 TC본딩·Vera Rubin 양산 CAPEX 가이던스 상단 재검증, 2027 글로벌 WFE 지출 8% YoY 성장 전망·sovereign AI FAB 수주 집중, Intel 20A 수율·TSMC 수주 모멘텀, AI 가속기 바스켓 NVDA 142.07달러 +0.2% 보합·AMD 481.60달러 -0.5% 혼조. EUV·High-NA·HBM4 TC본딩·Vera Rubin·sovereign AI·2027 WFE 성장이 중기 서사, 수출법 서명·중국 보복·연준 매파·연말 밸류 공방·장비주 차익 실현이 반대 서사. 밸류 렌즈로는 ASML forward P/E 32·LRCX 24·AMAT 23·KLAC 25 재검증, 플로우 렌즈로는 장비주→양자 로테이션 전환, 시나리오 렌즈로는 EUV 수주·HBM4·Vera Rubin cadence가 반도체 분수령."
       },
       {
-        "time": "2026-12-29 19:00 KST",
-        "type": "크립토 인접 - MSTR·COIN -3%대 되돌림·BTC 49,000달러 횡보",
+        "time": "2026-12-30 07:00 KST",
+        "type": "바이오·헬스케어 - MRNA +3.3%·NVO -1.1% 혼조",
+        "sector": "바이오·헬스케어",
+        "detail": "Moderna(MRNA)·Novo Nordisk(NVO)·Eli Lilly(LLY). 242.48달러 +3.3%·40.10달러 -1.1%·1,341.78달러 -0.3% - 바이오 바스켓 혼조, MRNA 전일 -6.4% 급락 뒤 저가매수 복귀, mRNA 면역항암·개인화 신항원 파이프라인 재조명, NVO 비만약 GLP-1 경쟁 공방 지속, LLY 레타트루티드 FDA 승인 cadence·CagriSema 데이터 공방이 축. mRNA 면역항암·개인화 신항원·GLP-1 비만약·레타트루티드·CagriSema cadence가 중기 서사, 메디케어 재협상·바이오 ROIC 공방·연준 매파·연말 밸류 공방이 반대 서사. 밸류 렌즈로는 LLY forward P/E 55·NVO 25·MRNA NM 재검증, 플로우 렌즈로는 성장주 차익 자금 디펜시브 바이오 로테이션 복귀, 시나리오 렌즈로는 레타트루티드·CagriSema·GLP-1 경쟁 cadence가 바이오 분수령."
+      },
+      {
+        "time": "2026-12-30 07:00 KST",
+        "type": "크립토 인접 - MSTR -1.7%·COIN -1.2% 약세 지속·BTC 47,900달러",
         "sector": "핀테크·결제",
-        "detail": "Strategy(MSTR)·Coinbase(COIN)·Robinhood(HOOD)·Marathon Digital(MARA)·Riot(RIOT)·Bitdeer(BTDR). 63.60달러 -3.5%·98.08달러 -3.6%·73.83달러 -3.7%·4.95달러 +1.0%·18.15달러 +2.9%·3.61달러 +4.6% - 크립토 인접 바스켓 양극화, BTC 48,928달러 49,000달러 횡보 지속, MSTR 보유 BTC 트레저리 디스카운트 재확대 공방, spot ETF 월간 유출 공방 지속, 채굴주 RIOT·BTDR 재가동·해시 가격 반등, 美 가상자산 입법 1월 공방, Stablecoin GENIUS Act 가이드라인·SEC Atkins 체제 cadence가 축. HOOD 암호화폐 수수료·MSTR BTC 트레저리·COIN 거래 수수료·ETH ETF·crypto 입법 cadence가 중기 서사, 美 입법 지연·연준 매파·spot ETF 유출·BTC 변동성이 반대 서사. 밸류 렌즈로는 HOOD forward P/E 32·MSTR NAV 프리미엄·COIN 38 재검증, 시나리오 렌즈로는 BTC 5만달러·ETH ETF·crypto 입법 cadence가 크립토 분수령."
+        "detail": "Strategy(MSTR)·Coinbase(COIN)·Robinhood(HOOD)·Marathon Digital(MARA)·Riot(RIOT)·Bitdeer(BTDR). 62.54달러 -1.7%·96.93달러 -1.2%·73.16달러 -0.9%·MARA·RIOT·BTDR 혼조 - 크립토 인접 바스켓 약세 지속, BTC 47,938달러 -2.1% 조정 심화, MSTR 보유 BTC 트레저리 디스카운트 재확대 공방, spot ETF 월간 유출 공방 지속, 채굴주 해시 가격 공방, 美 가상자산 입법 1월 공방, Stablecoin GENIUS Act 가이드라인·SEC Atkins 체제 cadence가 축. HOOD 암호화폐 수수료·MSTR BTC 트레저리·COIN 거래 수수료·ETH ETF·crypto 입법 cadence가 중기 서사, 美 입법 지연·연준 매파·spot ETF 유출·BTC 변동성이 반대 서사. 밸류 렌즈로는 HOOD forward P/E 32·MSTR NAV 프리미엄·COIN 38 재검증, 시나리오 렌즈로는 BTC 48,000달러 지지·ETH ETF·crypto 입법 cadence가 크립토 분수령."
       }
     ]
   }
