@@ -16,8 +16,8 @@ const PREDICTION_SCORECARD = [
         "market": "KR",
         "direction": "up",
         "rationale": "직전 거래일 종가 410,000원 +14.5% 폭등 - LG엔솔 사이버 공격·AhnLab AI PLUS·코스닥 시총 103→9위 모멘텀, 사이버보안 수요 폭발·배당락 수급 공백 수혜가 upside 모멘텀.",
-        "result": null,
-        "actual": null
+        "result": "miss",
+        "actual": -2.3
       },
       {
         "label": "셀트리온",
@@ -25,8 +25,8 @@ const PREDICTION_SCORECARD = [
         "market": "KR",
         "direction": "up",
         "rationale": "직전 거래일 종가 222,000원 +4.7% 바이오 리더십 - 짐펜트라 PBM·CT-P53 임상 3상 리더십·CDMO 생물보안법 반사이익 cadence, 메가캡 차익실현 자금 바이오 로테이션이 upside 모멘텀.",
-        "result": null,
-        "actual": null
+        "result": "hit",
+        "actual": 0.5
       },
       {
         "label": "ASML",
@@ -34,8 +34,8 @@ const PREDICTION_SCORECARD = [
         "market": "US",
         "direction": "up",
         "rationale": "직전 거래일 종가 1,380.78달러 +2.7% 급등 - EUV·High-NA 수주 cadence 부각·장비주 상대 선호 재가동, FY27 매출 상단 가이던스 분기점이 upside 모멘텀.",
-        "result": null,
-        "actual": null
+        "result": "hit",
+        "actual": 4.3
       }
     ]
   },
