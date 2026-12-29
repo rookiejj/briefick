@@ -7,6 +7,39 @@
 //   miss — 예측 방향 반대 (|actual| ≥ 0.5%)
 const PREDICTION_SCORECARD = [
   {
+    "date": "2026-12-30",
+    "made": "2026-12-30 07:17 KST",
+    "predictions": [
+      {
+        "label": "삼성전자",
+        "ticker": "005930",
+        "market": "KR",
+        "direction": "up",
+        "rationale": "직전 거래일 종가 181,100원 +1.7% 반등 - 배당락 뒤 반도체 바스켓 복귀 매수·외국인 순매수 재가동, 2026 최종 거래일 cadence·1월 말 Q4 잠정실적 D-1개월 catalyst가 upside 모멘텀.",
+        "result": null,
+        "actual": null
+      },
+      {
+        "label": "IONQ",
+        "ticker": "IONQ",
+        "market": "US",
+        "direction": "down",
+        "rationale": "직전 거래일 종가 33.47달러 +13.2% 급반등 - 세금 손실 매도 종결 bounce·NVIDIA Superion 256 재조명 cadence, 단일 세션 과열 뒤 평균회귀·연말 리밸런싱 잔여 매도 압력이 downside 모멘텀.",
+        "result": null,
+        "actual": null
+      },
+      {
+        "label": "MSTR",
+        "ticker": "MSTR",
+        "market": "US",
+        "direction": "down",
+        "rationale": "직전 거래일 종가 62.54달러 -1.7% 되돌림 - BTC 47,939달러 -2.1% 조정·48,000달러 지지 하향 이탈, 보유 BTC 트레저리 디스카운트 재확대·spot ETF 유출 잔여 공방이 downside 모멘텀.",
+        "result": null,
+        "actual": null
+      }
+    ]
+  },
+  {
     "date": "2026-12-29",
     "made": "2026-12-29 07:00 KST",
     "predictions": [
@@ -201,39 +234,6 @@ const PREDICTION_SCORECARD = [
         "rationale": "직전 거래일 종가 189.9달러 +4.9% - AI 데이터센터 액체냉각 침투·Dell FY27 AI 서버 500억달러 레버리지·Oracle OCI 신규 420억달러 수주 후방 지지가 upside 축.",
         "result": "hit",
         "actual": 0.8
-      }
-    ]
-  },
-  {
-    "date": "2026-12-17",
-    "made": "2026-12-17 07:20 KST",
-    "predictions": [
-      {
-        "label": "현대일렉트릭",
-        "ticker": "267260",
-        "market": "KR",
-        "direction": "up",
-        "rationale": "직전 거래일 종가 529,000원 +4.3% - 전력·그리드 상단 레짐·변압기 공급 병목·북미 그리드 CAPEX·AI 데이터센터 전력 후방 수요·美 전력 바스켓(GEV·VRT·DELL) 랠리 동조가 upside 축.",
-        "result": "hit",
-        "actual": 4
-      },
-      {
-        "label": "DELL",
-        "ticker": "DELL",
-        "market": "US",
-        "direction": "up",
-        "rationale": "직전 거래일 종가 315.14달러 +5.6% - AI 서버 바스켓 폭등·FY27 AI 서버 매출 500억달러 가이던스·AI 백로그 430억달러·HPE 메모리 쇼티지 2027 가이던스·OCI 신규 수주 420억달러 후방 지지가 upside 축.",
-        "result": "hit",
-        "actual": 8.2
-      },
-      {
-        "label": "GEV",
-        "ticker": "GEV",
-        "market": "US",
-        "direction": "up",
-        "rationale": "직전 거래일 종가 757.90달러 +7.3% - AI 전력 바스켓 폭등·가스터빈 LTA cadence·데이터센터 전력 수요 polarity 상단·Vertiv +5.9%·FFIV +7.2% 동조·OCI 신규 수주 420억달러 후방이 upside 축.",
-        "result": "hit",
-        "actual": 8.6
       }
     ]
   }
