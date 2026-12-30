@@ -391,6 +391,7 @@ const fixed = [
 
 
 
+
 // === AUTO-EARNINGS (scripts/fetch-earnings-calendar.js 자동 생성 — 손대지 말 것) ===
 const autoEarnings = [
   {
@@ -555,6 +556,17 @@ const autoEarnings = [
     "desc": "실적 발표 예정",
     "tickers": [
       "BA"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "Johnson Controls 실적",
+    "date": "2027-01-26",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "JCI"
     ],
     "src": "auto-earnings"
   },
@@ -1287,17 +1299,6 @@ const autoEarnings = [
   {
     "cat": "earnings",
     "impact": 2,
-    "title": "Johnson Controls 실적",
-    "date": "2027-02-03",
-    "desc": "실적 발표 예정",
-    "tickers": [
-      "JCI"
-    ],
-    "src": "auto-earnings"
-  },
-  {
-    "cat": "earnings",
-    "impact": 2,
     "title": "Lennox Intl 실적",
     "date": "2027-02-03",
     "desc": "실적 발표 예정",
@@ -1941,6 +1942,160 @@ const autoEarnings = [
     "desc": "실적 발표 예정",
     "tickers": [
       "293490"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "Coinbase 실적",
+    "date": "2027-02-11",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "COIN"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "Digital Realty 실적",
+    "date": "2027-02-11",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "DLR"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "HD한국조선해양 실적",
+    "date": "2027-02-11",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "009540"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "Iridium 실적",
+    "date": "2027-02-11",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "IRDM"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "Rivian 실적",
+    "date": "2027-02-11",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "RIVN"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "Vertex Pharma 실적",
+    "date": "2027-02-11",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "VRTX"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "카카오 실적",
+    "date": "2027-02-11",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "035720"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "한화 실적",
+    "date": "2027-02-11",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "000880"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "Cameco 실적",
+    "date": "2027-02-12",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "CCJ"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "CJ제일제당 실적",
+    "date": "2027-02-12",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "097950"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "엔씨소프트 실적",
+    "date": "2027-02-12",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "036570"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "위메이드 실적",
+    "date": "2027-02-12",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "112040"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "카카오페이 실적",
+    "date": "2027-02-12",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "377300"
+    ],
+    "src": "auto-earnings"
+  },
+  {
+    "cat": "earnings",
+    "impact": 2,
+    "title": "한화에어로스페이스 실적",
+    "date": "2027-02-12",
+    "desc": "실적 발표 예정",
+    "tickers": [
+      "012450"
     ],
     "src": "auto-earnings"
   }
