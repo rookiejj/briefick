@@ -7,6 +7,39 @@
 //   miss — 예측 방향 반대 (|actual| ≥ 0.5%)
 const PREDICTION_SCORECARD = [
   {
+    "date": "2026-12-31",
+    "made": "2026-12-31 07:13 KST",
+    "predictions": [
+      {
+        "label": "NVDA",
+        "ticker": "NVDA",
+        "market": "US",
+        "direction": "up",
+        "rationale": "직전 거래일 종가 137.43달러 -1.9% 이틀 연속 되돌림 - 1/1 수출법 자동 발효 D-1 소화·메가캡 혼조 바닥 다지기, 1/6 CES 2027 Jensen Huang 키노트·Vera Rubin 양산 cadence 임박이 upside 모멘텀.",
+        "result": null,
+        "actual": null
+      },
+      {
+        "label": "OKTA",
+        "ticker": "OKTA",
+        "market": "US",
+        "direction": "down",
+        "rationale": "직전 거래일 종가 261.77달러 +7.9% 폭등 - 사이버보안 섹터 로테이션 리더, 단일 세션 과열·연말 모멘텀 소진·Q4 실적 1월 셋째 주 cadence 간극이 downside 평균회귀 압력.",
+        "result": null,
+        "actual": null
+      },
+      {
+        "label": "삼성바이오로직스",
+        "ticker": "207940",
+        "market": "KR",
+        "direction": "up",
+        "rationale": "직전 거래일 종가 1,591,000원 +8.5% 폭등 - CDMO 생물보안법 반사이익·1월 JPM 헬스케어 임박 cadence, 2027 수주 파이프라인 재점화·바이오 로테이션 지속이 upside 모멘텀 유지.",
+        "result": null,
+        "actual": null
+      }
+    ]
+  },
+  {
     "date": "2026-12-30",
     "made": "2026-12-30 07:17 KST",
     "predictions": [
@@ -201,39 +234,6 @@ const PREDICTION_SCORECARD = [
         "rationale": "장중 398달러 +6.2% 랠리 확장 - AI 에지 바스켓 상단 과매수·forward P/E 85·연말 리밸런싱 뒤 되돌림 공방이 downside 축.",
         "result": "hit",
         "actual": -2
-      }
-    ]
-  },
-  {
-    "date": "2026-12-21",
-    "made": "2026-12-18 07:14 KST",
-    "predictions": [
-      {
-        "label": "LG전자",
-        "ticker": "066570",
-        "market": "KR",
-        "direction": "up",
-        "rationale": "직전 거래일 종가 161,500원 +7.8% 랠리 - CES 2027 공개 임박·AI 가전·로봇 cadence·2027 AI Home 플랫폼 로드맵·밸류 리레이팅 축이 upside 모멘텀.",
-        "result": "hit",
-        "actual": 0.1
-      },
-      {
-        "label": "ARM",
-        "ticker": "ARM",
-        "market": "US",
-        "direction": "up",
-        "rationale": "직전 거래일 종가 183달러 +7.1% 신고가 - 커스텀 ASIC 테마 상단·Vera Rubin cadence·Blackwell Ultra 양산·반도체·WFE 바스켓 광범 재매수 연장이 upside 축.",
-        "result": "hit",
-        "actual": 1.4
-      },
-      {
-        "label": "VRT",
-        "ticker": "VRT",
-        "market": "US",
-        "direction": "up",
-        "rationale": "직전 거래일 종가 189.9달러 +4.9% - AI 데이터센터 액체냉각 침투·Dell FY27 AI 서버 500억달러 레버리지·Oracle OCI 신규 420억달러 수주 후방 지지가 upside 축.",
-        "result": "hit",
-        "actual": 0.8
       }
     ]
   }
