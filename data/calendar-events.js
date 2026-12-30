@@ -340,6 +340,8 @@ const fixed = [
   { cat:'other', impact:2, title:'Santa 랠리 창구 종료 (NYSE 거래일 5)', date:'2027-01-05', desc:'12/24~1/5 Santa 랠리 창구 마감·2026년 창구 수익률 집계·2027 1월 효과(January Effect) 전환 분수령' },
   { cat:'conf', impact:3, title:'CES 2027 개막 (라스베이거스)', date:'2027-01-06', desc:'Samsung·LG·Hyundai·NVIDIA 키노트·AI Home·SDV·로봇 공개 윈도우·2027 가전·모빌리티 로드맵 분수령' },
   { cat:'conf', impact:2, title:'CES 2027 마감', date:'2027-01-09', desc:'CES 2027 폐막·AI·반도체·자동차 신제품 roundup' },
+  { cat:'macro', impact:2, title:'미국 12월 ISM 제조업 PMI', date:'2027-01-04', desc:'ISM 제조업 PMI·2027 새해 첫 매크로 지표·공장 경기·CAPEX 선행' },
+  { cat:'macro', impact:3, title:'미국 12월 NFP 비농업 고용', date:'2027-01-08', desc:'12월 고용 시그널·첫 FOMC(1월) 직전 매크로·시간당 임금·실업률 공방' },
 ];
 
 // 외부에서 접근할 변수명 (다른 update.js와 일관성)

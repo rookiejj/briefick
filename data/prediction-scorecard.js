@@ -16,8 +16,8 @@ const PREDICTION_SCORECARD = [
         "market": "KR",
         "direction": "up",
         "rationale": "직전 거래일 종가 181,100원 +1.7% 반등 - 배당락 뒤 반도체 바스켓 복귀 매수·외국인 순매수 재가동, 2026 최종 거래일 cadence·1월 말 Q4 잠정실적 D-1개월 catalyst가 upside 모멘텀.",
-        "result": null,
-        "actual": null
+        "result": "miss",
+        "actual": -3
       },
       {
         "label": "IONQ",
@@ -25,8 +25,8 @@ const PREDICTION_SCORECARD = [
         "market": "US",
         "direction": "down",
         "rationale": "직전 거래일 종가 33.47달러 +13.2% 급반등 - 세금 손실 매도 종결 bounce·NVIDIA Superion 256 재조명 cadence, 단일 세션 과열 뒤 평균회귀·연말 리밸런싱 잔여 매도 압력이 downside 모멘텀.",
-        "result": null,
-        "actual": null
+        "result": "miss",
+        "actual": 8.4
       },
       {
         "label": "MSTR",
@@ -34,8 +34,8 @@ const PREDICTION_SCORECARD = [
         "market": "US",
         "direction": "down",
         "rationale": "직전 거래일 종가 62.54달러 -1.7% 되돌림 - BTC 47,939달러 -2.1% 조정·48,000달러 지지 하향 이탈, 보유 BTC 트레저리 디스카운트 재확대·spot ETF 유출 잔여 공방이 downside 모멘텀.",
-        "result": null,
-        "actual": null
+        "result": "hit",
+        "actual": -1.6
       }
     ]
   },
