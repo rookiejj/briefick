@@ -342,6 +342,8 @@ const fixed = [
   { cat:'conf', impact:2, title:'CES 2027 마감', date:'2027-01-09', desc:'CES 2027 폐막·AI·반도체·자동차 신제품 roundup' },
   { cat:'macro', impact:2, title:'미국 12월 ISM 제조업 PMI', date:'2027-01-04', desc:'ISM 제조업 PMI·2027 새해 첫 매크로 지표·공장 경기·CAPEX 선행' },
   { cat:'macro', impact:3, title:'미국 12월 NFP 비농업 고용', date:'2027-01-08', desc:'12월 고용 시그널·첫 FOMC(1월) 직전 매크로·시간당 임금·실업률 공방' },
+  { cat:'conf', impact:3, title:'JPMorgan 헬스케어 컨퍼런스 2027 개막', date:'2027-01-11', desc:'45주년·전통적 바이오·헬스케어 IR·L/O 협약 분수령·삼성바이오·셀트리온 포함 K-바이오·GLP-1·CDMO·AI 신약 cadence 재조명' },
+  { cat:'conf', impact:2, title:'JPMorgan 헬스케어 컨퍼런스 2027 마감', date:'2027-01-14', desc:'4일간 IR 라운드 종료·L/O 발표 marathon·CDMO·AI 바이오 유니콘(Xaira·Isomorphic) 재평가 분기점' },
 ];
 
 // 외부에서 접근할 변수명 (다른 update.js와 일관성)

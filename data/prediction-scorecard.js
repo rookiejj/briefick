@@ -16,8 +16,8 @@ const PREDICTION_SCORECARD = [
         "market": "US",
         "direction": "up",
         "rationale": "직전 거래일 종가 137.43달러 -1.9% 이틀 연속 되돌림 - 1/1 수출법 자동 발효 D-1 소화·메가캡 혼조 바닥 다지기, 1/6 CES 2027 Jensen Huang 키노트·Vera Rubin 양산 cadence 임박이 upside 모멘텀.",
-        "result": null,
-        "actual": null
+        "result": "miss",
+        "actual": -2.5
       },
       {
         "label": "OKTA",
@@ -25,8 +25,8 @@ const PREDICTION_SCORECARD = [
         "market": "US",
         "direction": "down",
         "rationale": "직전 거래일 종가 261.77달러 +7.9% 폭등 - 사이버보안 섹터 로테이션 리더, 단일 세션 과열·연말 모멘텀 소진·Q4 실적 1월 셋째 주 cadence 간극이 downside 평균회귀 압력.",
-        "result": null,
-        "actual": null
+        "result": "miss",
+        "actual": 4.8
       },
       {
         "label": "삼성바이오로직스",
@@ -34,8 +34,8 @@ const PREDICTION_SCORECARD = [
         "market": "KR",
         "direction": "up",
         "rationale": "직전 거래일 종가 1,591,000원 +8.5% 폭등 - CDMO 생물보안법 반사이익·1월 JPM 헬스케어 임박 cadence, 2027 수주 파이프라인 재점화·바이오 로테이션 지속이 upside 모멘텀 유지.",
-        "result": null,
-        "actual": null
+        "result": "hit",
+        "actual": 8.5
       }
     ]
   },
