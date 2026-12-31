@@ -344,6 +344,8 @@ const fixed = [
   { cat:'macro', impact:3, title:'미국 12월 NFP 비농업 고용', date:'2027-01-08', desc:'12월 고용 시그널·첫 FOMC(1월) 직전 매크로·시간당 임금·실업률 공방' },
   { cat:'conf', impact:3, title:'JPMorgan 헬스케어 컨퍼런스 2027 개막', date:'2027-01-11', desc:'45주년·전통적 바이오·헬스케어 IR·L/O 협약 분수령·삼성바이오·셀트리온 포함 K-바이오·GLP-1·CDMO·AI 신약 cadence 재조명' },
   { cat:'conf', impact:2, title:'JPMorgan 헬스케어 컨퍼런스 2027 마감', date:'2027-01-14', desc:'4일간 IR 라운드 종료·L/O 발표 marathon·CDMO·AI 바이오 유니콘(Xaira·Isomorphic) 재평가 분기점' },
+  { cat:'macro', impact:3, title:'미국 12월 CPI 소비자물가지수', date:'2027-01-13', desc:'12월 CPI·헤드라인·core·1월 FOMC 직전 매크로·실질금리 공방·채권·달러·메타 민감도 최대 지표' },
+  { cat:'macro', impact:2, title:'미국 12월 PPI 생산자물가지수', date:'2027-01-14', desc:'12월 PPI·헤드라인·core·CPI 다음날 발표·PCE 선행 시그널·FOMC 매파 수위 재검증' },
 ];
 
 // 외부에서 접근할 변수명 (다른 update.js와 일관성)

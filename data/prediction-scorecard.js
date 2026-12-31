@@ -7,6 +7,39 @@
 //   miss — 예측 방향 반대 (|actual| ≥ 0.5%)
 const PREDICTION_SCORECARD = [
   {
+    "date": "2027-01-04",
+    "made": "2027-01-01 07:35 KST",
+    "predictions": [
+      {
+        "label": "AMD",
+        "ticker": "AMD",
+        "market": "US",
+        "direction": "up",
+        "rationale": "12/31 조기 폐장 종가 466.25달러 -1.4% 되돌림 - 1/5 Lisa Su CES 2027 키노트 D-4 임박, Instinct MI400·EPYC Turin 양산 cadence·AI DC 커스텀 가속기 리더십 재조명이 upside 모멘텀.",
+        "result": null,
+        "actual": null
+      },
+      {
+        "label": "하이브",
+        "ticker": "352820",
+        "market": "KR",
+        "direction": "up",
+        "rationale": "직전 거래일 종가 191,700원 +8.9% 랠리 유지 - BTS 완전체 복귀 2027 투어 티켓링·멀티 아티스트 IP 사이클·2027 1월 K-POP 투어 라인업 발표 cadence 임박이 upside 지속 모멘텀.",
+        "result": null,
+        "actual": null
+      },
+      {
+        "label": "MRNA",
+        "ticker": "MRNA",
+        "market": "US",
+        "direction": "up",
+        "rationale": "12/31 조기 폐장 종가 259.11달러 -0.3% 보합 - 1/12~1/15 JPM 헬스케어 컨퍼런스 D-11 임박·mRNA 면역항암·개인화 신항원 파이프라인 IR cadence 재조명이 upside 트리거.",
+        "result": null,
+        "actual": null
+      }
+    ]
+  },
+  {
     "date": "2026-12-31",
     "made": "2026-12-31 07:13 KST",
     "predictions": [
@@ -201,39 +234,6 @@ const PREDICTION_SCORECARD = [
         "rationale": "직전 거래일 종가 294.5달러 -7.3% 폭락 - WFE 바스켓 매도 집중 뒤 과매도·HBM4·EUV 수주·2027 CAPEX 상단 중기 축이 upside 반전 축.",
         "result": "hit",
         "actual": 0.3
-      }
-    ]
-  },
-  {
-    "date": "2026-12-22",
-    "made": "2026-12-22 19:30 KST",
-    "predictions": [
-      {
-        "label": "한국항공우주",
-        "ticker": "047810",
-        "market": "KR",
-        "direction": "up",
-        "rationale": "장중 108,000원 +8.4% 급등 - 방산 바스켓 외국인 매수 집중·KF-21 수출 가시성·FA-50M·사우디 PGM cadence 상단 지속이 upside 축.",
-        "result": "hit",
-        "actual": 6.9
-      },
-      {
-        "label": "SK하이닉스",
-        "ticker": "000660",
-        "market": "KR",
-        "direction": "up",
-        "rationale": "장중 1,195,000원 -4.2% 약세 - 메모리 바스켓 연말 리밸런싱·HBM4 LTA·Vera Rubin cadence 복귀 공방이 과매도 반등 축.",
-        "result": "miss",
-        "actual": -5.2
-      },
-      {
-        "label": "NET",
-        "ticker": "NET",
-        "market": "US",
-        "direction": "down",
-        "rationale": "장중 398달러 +6.2% 랠리 확장 - AI 에지 바스켓 상단 과매수·forward P/E 85·연말 리밸런싱 뒤 되돌림 공방이 downside 축.",
-        "result": "hit",
-        "actual": -2
       }
     ]
   }

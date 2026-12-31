@@ -21,7 +21,7 @@ const UPDATES = [
       {
         "time": "2027-01-01 07:20 KST",
         "type": "인프라",
-        "text": "NVIDIA·AMD·AVGO CES 2027 키노트 D-4 cadence 임박. NVDA 136.64달러·AMD 470.35달러·AVGO 393.69달러 12/30 폐장 유지 - 메가캡 바스켓 되돌림 종가 유지, 1/5 Jensen Huang CES 2027 키노트·Vera Rubin 양산·Blackwell Ultra·2027 AI DC CAPEX 1.2조달러 공방 재점화 분수령, 1/5 Lisa Su AMD CES 2027 키노트·Instinct MI400·EPYC Turin 양산 cadence, AVGO 커스텀 ASIC·VMware 소프트웨어·sovereign AI 2027 리더십, CoWoS·N2·HBM4 패키징 이슈 재검증, 1/4 Samsung First Look HBM4·HBM4E 공방 cadence, 1/1 美 수출법 자동 발효 - NVDA·AMD 중국 매출 리스크 공식 트랙 재개. Vera Rubin·Blackwell Ultra·CoWoS·HBM4·FY27 CAPEX·AVGO 커스텀 ASIC·sovereign AI·CES 2027 cadence가 중기 서사, 美 수출법 발효·중국 매출 디레이팅·AI CAPEX 페이싱·연준 매파가 반대 서사. 밸류 렌즈로는 NVDA forward P/E 27·AMD 32·AVGO 42 재검증, 시나리오 렌즈로는 CES 2027·수출법 발효·Vera Rubin·AVGO 커스텀 ASIC cadence가 AI 인프라 분수령."
+        "text": "NVIDIA·AMD·AVGO CES 2027 키노트 D-4 cadence 임박. NVDA 135.64달러·AMD 466.25달러·AVGO 389.97달러 12/31 조기 폐장 종가 - 메가캡 바스켓 되돌림 종가 유지, 1/5 Jensen Huang CES 2027 키노트·Vera Rubin 양산·Blackwell Ultra·2027 AI DC CAPEX 1.2조달러 공방 재점화 분수령, 1/5 Lisa Su AMD CES 2027 키노트·Instinct MI400·EPYC Turin 양산 cadence, AVGO 커스텀 ASIC·VMware 소프트웨어·sovereign AI 2027 리더십, CoWoS·N2·HBM4 패키징 이슈 재검증, 1/4 Samsung First Look HBM4·HBM4E 공방 cadence, 1/1 美 수출법 자동 발효 - NVDA·AMD 중국 매출 리스크 공식 트랙 재개. Vera Rubin·Blackwell Ultra·CoWoS·HBM4·FY27 CAPEX·AVGO 커스텀 ASIC·sovereign AI·CES 2027 cadence가 중기 서사, 美 수출법 발효·중국 매출 디레이팅·AI CAPEX 페이싱·연준 매파가 반대 서사. 밸류 렌즈로는 NVDA forward P/E 27·AMD 32·AVGO 42 재검증, 시나리오 렌즈로는 CES 2027·수출법 발효·Vera Rubin·AVGO 커스텀 ASIC cadence가 AI 인프라 분수령."
       }
     ]
   }
