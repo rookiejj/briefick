@@ -6,8 +6,15 @@
     <description>한국·미국 주식, AI 기업, 원자재·크립토, 유니콘 5개 도메인의 일일 헤드라인. 매일 KST 07시·19시 자동 업데이트.</description>
     <language>ko-KR</language>
     <atom:link href="https://briefick.com/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 31 Dec 2026 10:16:44 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 22:17:35 GMT</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title>2027년 1월 1일 (금) 시황 — 미국·한국 주식·AI·원자재·유니콘</title>
+      <link>https://briefick.com/daily/2027-01-01</link>
+      <guid isPermaLink="true">https://briefick.com/daily/2027-01-01</guid>
+      <pubDate>Thu, 31 Dec 2026 22:00:00 GMT</pubDate>
+      <description>코스피 1/1 신정 휴장 - 12/30 폐장 종가 유지, 1/4(월) 2027 첫 개장 D-3 외국인 수급 분수령 · 뉴욕증시 1/1 신정 휴장 - 1/4(월) 2027 첫 세션 재개, 메가캡 되돌림 소화 후 리더십 공방 재개 · 비트코인 51,384달러 - 12/30 종가 유지, 50,000달러 저항선 안착 공방 2027 초 축</description>
+    </item>
     <item>
       <title>2026년 12월 31일 (목) 시황 — 미국·한국 주식·AI·원자재·유니콘</title>
       <link>https://briefick.com/daily/2026-12-31</link>
@@ -420,13 +427,6 @@
       <guid isPermaLink="true">https://briefick.com/daily/2026-10-24</guid>
       <pubDate>Fri, 23 Oct 2026 22:00:00 GMT</pubDate>
       <description>삼성바이오 1,466,000원 +7.7% 신고가 - CDMO 수주 모멘텀 재점화·바이오 리더십 복귀 · ROP +9.7% 급등·PH -6.8% 급락 - 산업재 Q3 어닝 교차, 소프트웨어 믹스 승자독식 재확인 · 비트코인 83,500달러대 - FOMC 25bp 인하 선반영, 핵심 지지선 재확인</description>
-    </item>
-    <item>
-      <title>2026년 10월 23일 (금) 시황 — 미국·한국 주식·AI·원자재·유니콘</title>
-      <link>https://briefick.com/daily/2026-10-23</link>
-      <guid isPermaLink="true">https://briefick.com/daily/2026-10-23</guid>
-      <pubDate>Thu, 22 Oct 2026 22:00:00 GMT</pubDate>
-      <description>코스피 10/29 양사 Q3 D-데이 - 삼성·SK하이닉스 동시 공시 앞 포지션 재조정 · 엔비디아 212달러 보합권 - AI 액셀러레이터 과매도 소강, Vera Rubin 램프업 모멘텀 지지 · 비트코인 83,459달러 완만 반등 - FOMC 10/28 25bp 인하 선반영, 지지선 재확인</description>
     </item>
   </channel>
 </rss>
