@@ -346,6 +346,9 @@ const fixed = [
   { cat:'conf', impact:2, title:'JPMorgan 헬스케어 컨퍼런스 2027 마감', date:'2027-01-14', desc:'4일간 IR 라운드 종료·L/O 발표 marathon·CDMO·AI 바이오 유니콘(Xaira·Isomorphic) 재평가 분기점' },
   { cat:'macro', impact:3, title:'미국 12월 CPI 소비자물가지수', date:'2027-01-13', desc:'12월 CPI·헤드라인·core·1월 FOMC 직전 매크로·실질금리 공방·채권·달러·메타 민감도 최대 지표' },
   { cat:'macro', impact:2, title:'미국 12월 PPI 생산자물가지수', date:'2027-01-14', desc:'12월 PPI·헤드라인·core·CPI 다음날 발표·PCE 선행 시그널·FOMC 매파 수위 재검증' },
+  { cat:'product', impact:3, title:'NVIDIA Jensen Huang CES 2027 키노트', date:'2027-01-05', desc:'Jensen Huang CES 2027 키노트·Vera Rubin 풀양산·Blackwell Ultra·2027 AI DC 로드맵 공개·AMD Lisa Su 키노트 동일 윈도우' },
+  { cat:'macro', impact:2, title:'미국 주간 신규 실업수당 청구', date:'2027-01-07', desc:'주간 신규 실업수당 청구·NFP 선행 시그널·1월 FOMC 매파 수위 재검증·노동시장 균형' },
+  { cat:'earnings', impact:3, title:'삼성전자·SK하이닉스 Q4 잠정실적 윈도우', date:'2027-01-12', desc:'4Q 2026 잠정실적 발표 윈도우·HBM4 양산 가이던스·2027 CAPEX·메모리 가격 반등 cadence 분수령' },
 ];
 
 // 외부에서 접근할 변수명 (다른 update.js와 일관성)
